@@ -1,9 +1,280 @@
 {
-  "generated_at": "2026-11-28T19:28:20.871543+00:00",
-  "date": "2026-11-28",
+  "generated_at": "2026-11-29T08:23:27.157094+00:00",
+  "date": "2026-11-29",
   "keep_days": 7,
-  "count": 259,
+  "count": 265,
   "items": [
+    {
+      "id": "8b253476442dc07ccb897206941839b1c73746834d17dc1c5d67dc9a4d32b855",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen3.8-27b-merged-Qwopus-Thinkingcap-Swift1.5-GGUF：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 RiderJones/Qwen3.8-27b-merged-Qwopus-Thinkingcap-Swift1.5-GGUF，8,423 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/RiderJones/Qwen3.8-27b-merged-Qwopus-Thinkingcap-Swift1.5-GGUF",
+      "publishedAt": "2026-11-29T08:22:24+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 8423,
+        "likes": 1
+      }
+    },
+    {
+      "id": "b43877629b1c468443460529a23304a9fc300819282bd2747471e83c9773523c",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "minimax_h3-tyc-zs05-ltxqnorm-int8-convrot：image-to-video 模型更新",
+      "summary": "HuggingFace 主流 image-to-video 模型 yichengup/minimax_h3-tyc-zs05-ltxqnorm-int8-convrot，2,431 下载，8 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/yichengup/minimax_h3-tyc-zs05-ltxqnorm-int8-convrot",
+      "publishedAt": "2026-11-29T08:20:44+00:00",
+      "tags": [
+        "huggingface",
+        "image-to-video",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2431,
+        "likes": 8
+      }
+    },
+    {
+      "id": "48b57cf298aae298f07e4f62f7184b696ea935ceb213f8e4ae1d021ca8347cb4",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "d1-Omni-2B-Paretrix-GGUF：audio-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 audio-text-to-text 模型 Soulfate24/d1-Omni-2B-Paretrix-GGUF，1,650 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Soulfate24/d1-Omni-2B-Paretrix-GGUF",
+      "publishedAt": "2026-11-29T08:12:02+00:00",
+      "tags": [
+        "huggingface",
+        "audio-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1650,
+        "likes": 1
+      }
+    },
+    {
+      "id": "488086cdcc607b5881749232b3076add8fb37311525f126d07cd02df41ef9966",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "weight-noise-writers：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 bde31/weight-noise-writers，45,884 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/bde31/weight-noise-writers",
+      "publishedAt": "2026-11-29T08:08:51+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 45884,
+        "likes": 1
+      }
+    },
+    {
+      "id": "2c9aee0c2ae2e35823aaa5d699d95b383b93ac6791abfcee756058705332e981",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "d1-2B-Paretrix-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 Soulfate24/d1-2B-Paretrix-GGUF，1,811 下载，2 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Soulfate24/d1-2B-Paretrix-GGUF",
+      "publishedAt": "2026-11-29T08:06:03+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1811,
+        "likes": 2
+      }
+    },
+    {
+      "id": "aea8f379a621aae5945817f804ba7ff68b467fbb91c9ca42abb303b4f451f826",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Inkling-2-Mini-8Q-RCO-GPTQ：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 Wa1k3r/Inkling-2-Mini-8Q-RCO-GPTQ，1,484 下载，4 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Wa1k3r/Inkling-2-Mini-8Q-RCO-GPTQ",
+      "publishedAt": "2026-11-29T08:03:51+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1484,
+        "likes": 4
+      }
+    },
+    {
+      "id": "e5cab0fe15e5ad1c12f5c1e590533a588931377d11897457533b2e81ccfe3d94",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "summary": "",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513721.html",
+      "publishedAt": "2026-11-29T06:48:54+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "bf71e236a660d96c2039a9ee7207f6876a1ce339f61fcc6303f71d3541497332",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "summary": "",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513695.html",
+      "publishedAt": "2026-11-29T06:37:47+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "9872371a0083468a0226ce91e67717627a0fa6424bc4ad2d50554dd5c1eb9cfe",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "summary": "",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513654.html",
+      "publishedAt": "2026-11-29T04:53:48+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "a36f9f5f1c74f070e9c181b130592dc92fce1de12393058753ca2872c1e4c66c",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+      "summary": "让安全训练持续获得新的挑战与反馈",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513642.html",
+      "publishedAt": "2026-11-29T04:23:23+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "0d24ce3fb2a16b3d95cdaba8df8eff82c62d5d80dcb56bbbb0d96bfbb13aa1a3",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "summary": "怕是要被Claude给搅黄了",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513627.html",
+      "publishedAt": "2026-11-29T04:20:03+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "ceb5eb214da2bf204a772c821e73b00358385026deadf8a8b7711551e6909e1e",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "summary": "马斯克：亟需反内鬼机制",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513611.html",
+      "publishedAt": "2026-11-29T03:30:12+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "dba6c93c4fad8d21847153ad40086089c0e6b783e5014f6373067230419127cf",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "publishedAt": "2026-11-28T20:45:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "20e13f351d65a0a8efba5e4a6e9453f3f75145ce51f0a4e0d686c303d9928013",
       "module": "ai",
@@ -5467,149 +5738,6 @@
       "source": "The Verge",
       "sourceUrl": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
       "publishedAt": "2026-11-22T13:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "9b8312b5a1ca6ccef9ec25db9c1002cadfb09b1f37489a62a93fc099baf8abc5",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "comfyui-colab-flash：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 ramusgill/comfyui-colab-flash，66,672 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/ramusgill/comfyui-colab-flash",
-      "publishedAt": "2026-11-22T07:35:34+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 66672,
-        "likes": 0
-      }
-    },
-    {
-      "id": "72e44842109d3a72a6f74b2cbe6337cdae12265743fa53989e80723d9d3d8366",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Nature：糖尿病大鼠成功恢复正常血糖！用电刺激迷走神经控糖",
-      "summary": "用葡萄糖发电控制血糖。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/11/511904.html",
-      "publishedAt": "2026-11-22T06:21:47+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "a958e23fb9afb624cbb7ee4a87360e5a6cc442f740cd1aeb1bc0cb114a8124f3",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "A社数学家用Claude又证明另一千禧难题，逼出一份写了12年的940页纯人类手稿",
-      "summary": "",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/11/511870.html",
-      "publishedAt": "2026-11-22T06:03:54+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "5476c7a828fb6ad6ee8c27ac18c30ee1357178f8c7f7d7698f8fdb66bc8d48a7",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "这就是S19云顶最强阵容11级打怪兽",
-      "summary": "UP主 疾风丁 · 146播放 · 0:32",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117658028608747",
-      "publishedAt": "2026-11-22T03:48:11+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "疾风丁",
-        "play": 146,
-        "bvid": "BV1Pjy3zTEv9",
-        "duration": "0:32"
-      }
-    },
-    {
-      "id": "8ee2e33aef22c116b0c178a6ce9fb0b72ee750961ef50ee8dcee604e50b27ada",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-      "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "publishedAt": "2026-11-21T21:37:10+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "2036907ce3f5aab9204c5a21dca7da09dfdfa57b61fae395088393e4427bf315",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "A tale of two Nvidias",
-      "summary": "We got two very different pictures of Nvidia —  the company’s latest earnings report vs. the tech executives loudly call",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-      "publishedAt": "2026-11-21T21:07:42+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "b26ed29d824ce49472716d1bc4eff719bb8c1ae1024f0e0c0a3d610744fab2d5",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "The UN fails to agree on rules regulating ‘killer robots’",
-      "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "publishedAt": "2026-11-21T20:03:37+00:00",
       "tags": [
         "ai-news",
         "The Verge"
