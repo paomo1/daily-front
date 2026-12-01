@@ -1,9 +1,664 @@
 {
-  "generated_at": "2026-11-30T09:32:34.491890+00:00",
-  "date": "2026-11-30",
+  "generated_at": "2026-12-01T00:50:03.715322+00:00",
+  "date": "2026-12-01",
   "keep_days": 7,
-  "count": 287,
+  "count": 284,
   "items": [
+    {
+      "id": "ed4aee244caa4d6bb4a620ca19c1b061b1c47db3a8ba20c425080e02d7d469db",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Wan-Animate-2-14B-quants：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 Teriks/Wan-Animate-2-14B-quants，8,011 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Teriks/Wan-Animate-2-14B-quants",
+      "publishedAt": "2026-12-01T00:48:42+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 8011,
+        "likes": 1
+      }
+    },
+    {
+      "id": "206f7ff4399225bdfca92484706189b53e58db90398e27d8276258c4e5d7ae06",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "hdit-plus-512px-edit：text-to-image 模型更新",
+      "summary": "HuggingFace 主流 text-to-image 模型 SimpleTuner/hdit-plus-512px-edit，3,203 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/SimpleTuner/hdit-plus-512px-edit",
+      "publishedAt": "2026-12-01T00:44:12+00:00",
+      "tags": [
+        "huggingface",
+        "text-to-image",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3203,
+        "likes": 0
+      }
+    },
+    {
+      "id": "7f2755b957e2497d37324ec341112d51c2ee543f0b81a91e8a1b1aee7ab4cd71",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Nemotron-Labs-Image-30B-A3B：text-to-image 模型更新",
+      "summary": "HuggingFace 主流 text-to-image 模型 nvidia/Nemotron-Labs-Image-30B-A3B，2,688 下载，510 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "publishedAt": "2026-12-01T00:39:40+00:00",
+      "tags": [
+        "huggingface",
+        "text-to-image",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2688,
+        "likes": 510
+      }
+    },
+    {
+      "id": "2358097834efb828e21dd53f3d7da9abc5a0c43884034d0accf135f76c5eaae1",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "kv_cache_fp8-e2e：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 nm-testing/kv_cache_fp8-e2e，1,000 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/nm-testing/kv_cache_fp8-e2e",
+      "publishedAt": "2026-12-01T00:38:24+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1000,
+        "likes": 0
+      }
+    },
+    {
+      "id": "a778571078c87b3e35dd63f2c60cffc934c6739f83231e57ef5a5d0041120fbf",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "OmniEVIE-4B：feature-extraction 模型更新",
+      "summary": "HuggingFace 主流 feature-extraction 模型 tencent/OmniEVIE-4B，1,227 下载，109 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/tencent/OmniEVIE-4B",
+      "publishedAt": "2026-12-01T00:37:51+00:00",
+      "tags": [
+        "huggingface",
+        "feature-extraction",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1227,
+        "likes": 109
+      }
+    },
+    {
+      "id": "17dfb8398c089562e16c7f23e4ca2cb8df817597276786853d918bef10121180",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Ivis-N1.2-Omni：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 nepetai/Ivis-N1.2-Omni，2,859 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/nepetai/Ivis-N1.2-Omni",
+      "publishedAt": "2026-12-01T00:37:23+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2859,
+        "likes": 1
+      }
+    },
+    {
+      "id": "346a205035e16b438df25f3f7ac4142fd0255cb2ce0e3afc9600c15392fb0f24",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen3.8-Flash-Next-Gyro-Coder-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 agentionai/Qwen3.8-Flash-Next-Gyro-Coder-GGUF，60,874 下载，91 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/agentionai/Qwen3.8-Flash-Next-Gyro-Coder-GGUF",
+      "publishedAt": "2026-12-01T00:36:49+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 60874,
+        "likes": 91
+      }
+    },
+    {
+      "id": "666ca7456410e39c451822dd4b51de1fe8ac2409642d1cd0eed927f1e4aac7a6",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cr",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "publishedAt": "2026-11-30T23:06:28+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "933a9384545c2c98895994b3f871ea0636aac9356916e62e51eb204c6a4febe0",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "publishedAt": "2026-11-30T22:19:21+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "e675c3936a140c441ab420a030cd9a5d3b27878feb7399083d96837479f88b6f",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": "",
+      "source": "HuggingFace Blog",
+      "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "publishedAt": "2026-11-30T22:15:02+00:00",
+      "tags": [
+        "ai-news",
+        "HuggingFace Blog"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "4db330e05fd9be6f1b6ef613580a8eaf4ad81990cfc879cd7d2f8fdb6a61be5f",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "publishedAt": "2026-11-30T22:07:30+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "a1a3ec8430eb1905cad4f587077fc91d85423598edbbb1ac8a95c881020e7abf",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for li",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "publishedAt": "2026-11-30T21:17:40+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "8fcd835bcd77d13b60e457e48c3c496ffdf01a48ed79700102760ceaa290ae11",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and pr",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "publishedAt": "2026-11-30T20:32:52+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "f2e512612807e525ba9eb689a9c76c14d9075bd27ca45c4da98b81c62add7f1d",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "publishedAt": "2026-11-30T20:13:36+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "d3195db9a867b0192e70c5929b70f55ca930348b51da02aef55c4b76c25efe59",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "publishedAt": "2026-11-30T20:09:28+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "7ff4aad0ab8cb57f41ba77f85733df2fe9337f097b1a6a5117bd48233b194b38",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that App",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "publishedAt": "2026-11-30T19:14:07+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "041f21f11e0320fa30bcf5a7f3b465be1a7ab756ad368f395db666954c956fa0",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "publishedAt": "2026-11-30T17:22:08+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "243177da276f6fe3b1e6c3ced29bc5949f6b899d2b504b6c901a67c9cb2aabc6",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automat",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "publishedAt": "2026-11-30T17:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "ae04e5e3561cb388dca94d0d771250e0c2c8cbdb2daa041a93d26d1c3e53d167",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Google backtracks on controversial AI training policy",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practice",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "publishedAt": "2026-11-30T16:44:41+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "ed11411c3d081ae7af8636d30610d32b2ef2d6787163d4d45bc49ca3488b0724",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "",
+      "source": "HuggingFace Blog",
+      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "publishedAt": "2026-11-30T16:17:39+00:00",
+      "tags": [
+        "ai-news",
+        "HuggingFace Blog"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "cbb8f8e1990e5aa0e0dbf33ffdfec0b7ede0eb35861ab36ac730cd4f2f3815a0",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "publishedAt": "2026-11-30T16:15:45+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "d9cedc29536b3036933abad31c3405082fed4de8e1c570d5ed66394d0ebe4a77",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "publishedAt": "2026-11-30T15:59:45+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "b4e46b962ce963bc389be1f50dfce5ad750fccd9ee861762b50c5ed663d92835",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "publishedAt": "2026-11-30T15:45:19+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "6760194235bf160753cb38c512ed7c9c8affb04b0bc06d912daba99980b3e22a",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "publishedAt": "2026-11-30T15:15:41+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "1aec1289913f90756c27f5d37ae0bb61fe3bdaf7a52e64ae07e9ce524cd2865c",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to rele",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "publishedAt": "2026-11-30T15:10:04+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "5a3040608991abfb33ba7ea56d3395d403e327dbe1831a7293623ccf7da0ac2e",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "",
+      "source": "HuggingFace Blog",
+      "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "publishedAt": "2026-11-30T15:10:01+00:00",
+      "tags": [
+        "ai-news",
+        "HuggingFace Blog"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "03f3f65ec3fdd181158513f4ba61e11b8d186bcea035c173a6be0b5ea50df96d",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brand",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "publishedAt": "2026-11-30T15:05:53+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "d00942c21db6fe08b458324834ab24e29e9e397436572b79dda1296cbcca7122",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations proces",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "publishedAt": "2026-11-30T15:03:11+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "2492056f0ec33cb114fad2895c79c789baf224c796615468d658e72d2af6a886",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+      "summary": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513962.html",
+      "publishedAt": "2026-11-30T14:43:33+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "fbe826a30f701bc5b16330f749f22073bd51ce9de40b31a29d488c5c05d3388e",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "publishedAt": "2026-11-30T14:40:03+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "50f5622686c7537cb2cb7757ca3d63a5e9823014e78541a243be867936420cf9",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": "",
+      "source": "HuggingFace Blog",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/autofa",
+      "publishedAt": "2026-11-30T13:56:10+00:00",
+      "tags": [
+        "ai-news",
+        "HuggingFace Blog"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "2aae41416e1dd60482f85ea342d3874d720cc5c6a98355459eabe764832bdb0e",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to cha",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "publishedAt": "2026-11-30T13:14:30+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "c42ec4015fd9bc7d8be93c7ff04ee7fd1e47954666a59a27d9faeeb50c9faf44",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Edge AI in wonderland",
+      "summary": "",
+      "source": "HuggingFace Blog",
+      "sourceUrl": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "publishedAt": "2026-11-30T11:16:32+00:00",
+      "tags": [
+        "ai-news",
+        "HuggingFace Blog"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "f933b8399f99363274308031ee11f114583836e1eaa309e83172d8abb1a7a8e9",
       "module": "ai",
@@ -120,6 +775,25 @@
       }
     },
     {
+      "id": "32a9abe7f919a4dbd10c18cc73c6181d8a3552337aeee8fd89ab5a199a3838bd",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+      "summary": "",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/11/513919.html",
+      "publishedAt": "2026-11-30T08:52:41+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
       "id": "d6e910cab0e8623c5ec0d58b799341a1e6bab90dc975b5cd34192d33778782b3",
       "module": "ai",
       "seg": null,
@@ -156,6 +830,31 @@
       "points": [],
       "live": false,
       "extra": {}
+    },
+    {
+      "id": "587f9ce6e169a203e4532c6e63b51d20e25cff2a904c84d20d5b46bcf804ab4a",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "云顶s19最强阵容合奏十七",
+      "summary": "UP主 GxATi · 259播放 · 38:25",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117704132527297",
+      "publishedAt": "2026-11-30T07:15:57+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "GxATi",
+        "play": 259,
+        "bvid": "BV1o91DzMEWM",
+        "duration": "38:25"
+      }
     },
     {
       "id": "56a6f56eecdaa092bbf621f80c2333653d25c7c049abbf7b560048aa3ab2d59b",
@@ -5463,861 +6162,6 @@
       "source": "量子位",
       "sourceUrl": "https://www.qbitai.com/2026/11/512305.html",
       "publishedAt": "2026-11-24T03:21:12+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "5a06655d96ea05b8f42ce8a1ea64e5c2e5f3fc55a0a37976dcae794c30faa0a5",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Nemotron-3.5-Rerank-8B-BF16：text-ranking 模型更新",
-      "summary": "HuggingFace 主流 text-ranking 模型 nvidia/Nemotron-3.5-Rerank-8B-BF16，8,491 下载，54 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-8B-BF16",
-      "publishedAt": "2026-11-23T23:12:52+00:00",
-      "tags": [
-        "huggingface",
-        "text-ranking",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 8491,
-        "likes": 54
-      }
-    },
-    {
-      "id": "fccd6330eb8c9794518a989bc260e68bf2b85e79e0fa71457bbaaf2666a905ee",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "SilentVision-52M：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 srmortal/SilentVision-52M，10,193 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/srmortal/SilentVision-52M",
-      "publishedAt": "2026-11-23T23:04:46+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 10193,
-        "likes": 1
-      }
-    },
-    {
-      "id": "6faaf9267439e147e904c2983bc86837f49a0c26597923290cd32ded7707d247",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Trump engineered a risky comeback for Jensen Huang",
-      "summary": "After Nvidia's board accepted Jensen Huang's resignation as CEO, following reports that Huang had an affair with an alle",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-      "publishedAt": "2026-11-23T22:25:12+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "7b218f9f247615e249de27cbbf614da58b490867512ab39be798d33065dfd3ba",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Nvidia CEO Jensen Huang is back. What happens next?",
-      "summary": "After the leather-jacketed CEO, president, and co-founder of Nvidia, Jensen Huang, acknowledged an affair with Megaspeed",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-      "publishedAt": "2026-11-23T22:10:32+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "b220739856dc2edd9da9f06a66ba3ab8dabfa7f71b8b7a8b71b4d42d53afbd93",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Welcome to elite impunity, Jensen Huang",
-      "summary": "I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basica",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-      "publishedAt": "2026-11-23T22:09:26+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "5bfb421985aec8392117f6c009dd317b881044761d5152607cfde521733d43a4",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents han",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "publishedAt": "2026-11-23T22:05:50+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "f53df443e24b2683e3ff2b8787e5792c901c73dc1567321571abe9de2eb67168",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without havin",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-      "publishedAt": "2026-11-23T22:02:05+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "09ebcd2d92b230bd240f881b69cb2c3ea4ca9dd1e9b81b8c24ecb20ba0cbd813",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-      "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-      "publishedAt": "2026-11-23T21:47:41+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "bc44fe1783c7e996dc670a3e5edddb728195a4284825defe3b4ea22950a8a987",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-      "summary": "X says every Grok output is screened, but state AGs say Grok is still making CSAM.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-      "publishedAt": "2026-11-23T21:30:44+00:00",
-      "tags": [
-        "ai-news",
-        "Ars Technica"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "9cb3fbabc2c81cd9de4177a703d6d2b7d08e4fe261616b027e63eda1beeafc5b",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Megaspeed, the company at the center of the Jensen Huang scandal, appears headed for a US blacklist",
-      "summary": "Megaspeed, which was previously led by Alice Huang, would be barred from doing business with U.S. companies unless those",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/",
-      "publishedAt": "2026-11-23T21:25:42+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "3736e5ee66a3f21ae6172e03f35965b4e71220cebca730572d82c70d388e3d99",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "AI data centers throw another wrench into chaotic UN climate talks",
-      "summary": "The clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surgi",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-      "publishedAt": "2026-11-23T21:09:37+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "b714a7c8211afbd75070c5a3ff3d5a9bc2d2d98d043607c4aeae25f87abd64b3",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ",
-      "summary": "\"I'm going to be a better CEO the second time around,\" Huang told employees.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
-      "publishedAt": "2026-11-23T20:38:53+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "3930f150a2a7819e17a2c59f10694d094ac644c9116bb9e833a5c181513ca39f",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Claude AI can review pull requests and ship fixes on its own now",
-      "summary": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship pr",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-      "publishedAt": "2026-11-23T20:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "f567ccf8a124d18e9cf3552a90f4af969381760636966f22bee48d523b7f6c36",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "How Jensen Huang ended up as Nvidia CEO again",
-      "summary": "The Jensen Huang era of Nvidia nearly came to an end this month. Huang, who three decades ago cofounded what's come to b",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-      "publishedAt": "2026-11-23T19:57:18+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "f63cbe8b525b88c7e9a8eacecd5174c675cae76a7b78d337861995e41753fdc6",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of us",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "publishedAt": "2026-11-23T19:14:46+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "a0ba468d52471e44545e4d229f4421ce5c7a85ba19663db00185ec3adde2f614",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription",
-      "summary": "Nothing's new AI device is the Ear Note, a set of earbuds and their microphone-equipped charging case that can record an",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-      "publishedAt": "2026-11-23T19:04:52+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "004df31c32a9f9f22113afff5c93bd54bee807d70a6fb5e7a8ed0124b4c2b837",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action",
-      "summary": "Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action。作者：Seongchan Kim, Soowon Son, Sangoh Kim et a",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31240v1",
-      "publishedAt": "2026-11-23T18:59:52+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Reasoning vision-language-action (VLA) models for autonomous driving use chain-of-thought (CoT) reasoning to guide action generation, but incur substantial memory and computational costs. We study structured pruning for these models, focusing on preserving both scene understanding and trajectory prediction. Our analysis of Taylor importance in Alpamayo-1.5-10B shows that reasoning and trajectory objectives assign different importance to the same vision-language model (VLM) structures. In the action expert, MLP channels exhibit more stable importance rankings across denoising steps than query heads, and a small fraction of channels accounts for most of the measured importance. Based on these findings, we propose MoOP, which combines importance ranks from both objectives for VLM pruning and aggregates stepwise importance to select a fixed subset of expert MLP channels. At 24.0% total parameter reduction, VLM-only pruning with MoOP performs comparably to or slightly better than the strongest baselines in driving, while retaining 94.0% of the dense model's LingoQA score, far above all other methods. At a higher reduction of 30.0%, MoOP degrades much less than every other method, as it is the only one whose reasoning does not collapse. Removing 93.75% of expert MLP channels increases total parameter reduction to 39.4%, with nearly unchanged open-loop errors relative to VLM-only pruning and competitive closed-loop performance. The resulting model achieves a 1.37x end-to-end inference speedup and 36.6% lower peak memory than the dense model, without post-pruning fine-tuning."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Seongchan Kim, Soowon Son, Sangoh Kim et al.",
-        "categories": [
-          "cs.CV",
-          "cs.LG",
-          "cs.RO"
-        ]
-      }
-    },
-    {
-      "id": "6ba36dee562ef9e7b3c7fdafa5efd4093ed72548448bdcf2310c02c6f51d07de",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Let Vision-Language Models Generate Images through Their Representations",
-      "summary": "Let Vision-Language Models Generate Images through Their Representations。作者：JB Kim, Byungwoo Jeon, Kyungmin Lee et al.。摘",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31237v1",
-      "publishedAt": "2026-11-23T18:59:32+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Recent unified multimodal models aim to combine visual understanding and generation within a single model, yet effectively integrating the two capabilities remains challenging. Leveraging pretrained vision-language models offers a way to build on already learned multimodal knowledge, but making this knowledge effectively accessible to visual generation remains nontrivial. We find that a central challenge lies in the heterogeneous visual representations used for understanding and generation. To address this challenge, we introduce Integral, which converts a pretrained vision-language model into a unified multimodal model by constructing a shared visual representation space across the two capabilities. Integral implements this design through two complementary components. Abstraction Fusion constructs shared visual tokens by aggregating hierarchical representations from the frozen vision encoder, while Block-wise MoT introduces a lightweight generative stream that interacts with the vision-language model only at block boundaries. Our approach effectively preserves the pretrained understanding capability while extending it to strong visual generation. Controlled comparisons further demonstrate that sharing visual representations between understanding and generation substantially improves generative learning compared with using a separate visual representation space, despite comparable reconstruction fidelity. These results suggest that representations learned by pretrained vision-language models already provide an effective foundation for visual generation."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "JB Kim, Byungwoo Jeon, Kyungmin Lee et al.",
-        "categories": [
-          "cs.CV",
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "505620974f660795a18a24eb7a32dea32906ca5bfa746f3bc17bab671041744d",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming",
-      "summary": "TowerBridge: Bridging the Dual-Encoder Modality Gap via Weight-Space Programming。作者：Hani Alomari, Md Atabuzzaman, Chris",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31233v1",
-      "publishedAt": "2026-11-23T18:59:13+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "CLIP-style dual encoders map images and text through two separate towers into a shared embedding space, where the two modalities occupy distinct regions separated by a modality gap. Retrieval fails when wrong matches, or hard negatives, outrank the correct one, and the gap is the usual suspect. Yet removing it post hoc degrades retrieval on every CLIP checkpoint we test. We introduce a paired statistic that identifies directions where the two towers agree more on hard negatives than on matched pairs. Mildly attenuating these directions improves retrieval while largely preserving the gap. We arrive at this correction through weight-space programming: guided by the statistic, an LLM agent inspects both towers and writes closed-form weight edits without backpropagation. Free to edit any component, the agent improves COCO test retrieval on all 13 CLIP checkpoints and edits an output projection in 12 of the 13. We distill and refine its recurring correction into TowerBridge, a closed-form recipe motivated by a first-order analysis of the hard-negative margin. Computed in seconds from 25,000 labelled pairs, it requires no model-specific tuning and leaves the architecture and inference cost unchanged. TowerBridge improves COCO test retrieval by 16.8 RSUM and Flickr30k test retrieval by 6.6 on average across all 21 evaluated CLIP checkpoints, including 8 unseen by the agent, while limiting any drop in ImageNet zero-shot accuracy to 0.5 points. It also reduces hubness on all 21 checkpoints and improves retrieval on 4 of 5 dual encoders from other families."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Hani Alomari, Md Atabuzzaman, Chris Thomas",
-        "categories": [
-          "cs.CV",
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "4c889da68a46c1583e8174d1e98851890610b2e2c7277b20eb6d62ec69e10b8c",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ",
-      "summary": "Language Models Steer on Injected Uncertainty Tokens, but Fail to Self-Monitor In Situ。作者：Daniel Theron。摘要：Prompting lan",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31228v1",
-      "publishedAt": "2026-11-23T18:58:52+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Prompting language models to verbalize stepwise numerical confidence during generation is an increasingly popular approach for triggering backtracking and error correction in agentic reasoning. This strategy presupposes two capabilities: (1) in-situ monitoring fidelity (does confidence drop when an error occurs?) and (2) downstream steering control (does an uncertainty token causally steer the model to repair its error?). We evaluated four open-weights models (Qwen2.5-7B, Llama-3.1-8B, Mistral-7B, and Phi-4, 14.7B) across 15,200 math benchmark attempts, isolating 2,017 reasoning errors within each model's capability frontier. Applying 27,568 counterfactual continuations across these failure points, we demonstrate a consistent decoupling between monitoring and control.   On monitoring, all four models fail to detect their own errors. Verbalized confidence does not distinguish mistake steps from sound reasoning, yielding near-chance within-position AUROCs between 0.500 and 0.561. Even at a model's first reasoning error, trajectory confidence remains saturated at 95.1% to 99.9%, with noticeable drops ($\\ge 10$ points) appearing on fewer than 9% of errors in Llama and under 1.6% in the other three models. In contrast, models respond readily to external uncertainty: injecting a low-confidence tag (10%) at the error step significantly increases downstream correction across all models (+3.7 to +22.5 points over format-matched 95% certainty; all $p \\le 0.0022$), reaching up to 38.5% under active rethinking instructions. However, injecting doubt onto already-correct steps causes models to discard valid reasoning, reducing solve rates by up to 22.8 points. Inference-time self-correction is thus bottlenecked by in-situ error detection rather than downstream repair capacity: models readily steer toward recovery when prompted with doubt, yet fail to self-monitor during generation."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Daniel Theron",
-        "categories": [
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "316f406ccfbc7e34389561bf7f086f78bd2483e8b98ac306ad40163159909ece",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling",
-      "summary": "How Far Can Linear Go? BiPert, a Unified Framework for Single-Cell Perturbation Modelling。作者：Abhishek Sharma, Aleksej Ze",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31227v1",
-      "publishedAt": "2026-11-23T18:58:32+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Understanding how genetic perturbations affect cellular behaviour is essential for studying gene function and regulatory mechanisms. Large-scale CRISPR screens measure these effects across thousands of genes, but cover relatively few cellular contexts. Predicting perturbation responses in unseen cell types and identifying perturbed genes from their transcriptional effects therefore remain challenging. Here, we show that both tasks can be addressed through a common linear decomposition of transcriptional responses into shared and perturbation-specific components. Building on this principle, we introduce BiPert, a simple linear framework for both forward perturbation prediction and inverse identification. For forward prediction, BiPert outperforms existing methods that use no external biological knowledge when predicting gene expression changes in unseen cell lines. Its few-shot extension, BiPert-FS, adapts to new cell lines using as few as ten measured perturbations. For inverse identification, BiPert-ID identifies perturbed genes from single-cell expression profiles, outperforming deep-learning methods in unseen cell lines and donors. We further show that perturbations whose effects transfer more consistently across cellular contexts are also easier to identify, even after controlling for perturbation effect size. Together, these results establish a connection between perturbation transfer and identification, and demonstrate that simple linear models provide strong, interpretable baselines for both tasks."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Abhishek Sharma, Aleksej Zelezniak",
-        "categories": [
-          "cs.LG",
-          "q-bio.CB",
-          "q-bio.GN",
-          "q-bio.QM"
-        ]
-      }
-    },
-    {
-      "id": "bd0fc4750a5ce3bf90081f0d1bfec4da930ad7317a3a63e7f5497b98e62ef1c9",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Self-Supervised Dataset Distillation via Mutual Information Maximization",
-      "summary": "Self-Supervised Dataset Distillation via Mutual Information Maximization。作者：Mohammad Hossein Moslemi, Mahdi Beitollahi,",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31225v1",
-      "publishedAt": "2026-11-23T18:58:27+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Dataset distillation (DD) aims to compress a large dataset into a small synthetic one that remains effective for training neural networks. Despite its success in supervised learning, DD remains underexplored in self-supervised learning (SSL), where distilled data must preserve the information needed to learn representations that remain consistent across augmentations. To bridge this gap, we introduce Mutual Information Prototype Alignment (MIPA), an efficient SSL dataset distillation approach that optimizes synthetic images to preserve augmentation-invariant information. Specifically, MIPA treats synthetic images as learnable prototypes and uses a frozen encoder to assign real samples to them based on feature similarity. A synthetic dataset that preserves such augmentation invariance should yield stable prototype assignments across multiple augmented views of the same real image. MIPA encourages this by maximizing mutual information between cross-view assignments while avoiding trivial solutions in which all real samples are assigned to only a few synthetic prototypes. Evaluations on image classification benchmarks show that synthetic data generated by MIPA yield higher-quality representations than existing distillation approaches while reducing time and storage demands during distillation."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Mohammad Hossein Moslemi, Mahdi Beitollahi, Zhimin Mei et al.",
-        "categories": [
-          "cs.CV",
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "612f4bf2087db1c2f6631d993246acfca78c29155cc0ddfea077b93d0aecf1f1",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Agentic AI for Intent Management and Control in Autonomous Communication Networks",
-      "summary": "Agentic AI for Intent Management and Control in Autonomous Communication Networks。作者：Burak Demirel, Yu Wang, Pablo Solda",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31223v1",
-      "publishedAt": "2026-11-23T18:57:32+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Artificial intelligence (AI)-driven automation will help future mobile networks translate high-level network intents into concrete network optimization or control actions. However, existing approaches often focus on intent management and orchestration, leaving the adaptation of underlying network optimization and control functions largely unaddressed. This article proposes a triadic agentic AI framework that co-designs intent management and intent fulfillment through three agents: an interpreter, powered by a language model, that translates and refines intents into machine-readable optimization templates; an optimizer that adapts controller policies to intent specifications; and a controller that performs fast decision-making. We discuss the design space of each agent and how the workflow can be embedded across network architectural domains. Finally, we develop a concrete realization combining a language-model interpreter with Bayesian optimization for the optimizer and multi-objective reinforcement learning for the controller, and evaluate it in a radio resource management case study for differentiated connectivity. Results demonstrate how the agentic AI framework can connect high-level intents with runtime network control, showing adaptability of intent specifications and control policies to service requirements and changing network conditions."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Burak Demirel, Yu Wang, Pablo Soldati",
-        "categories": [
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "cfef22ab75444f597976ef6e9a4ce9e16ea75c4b2bc1e415acf6b7c75b87175d",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "CTLink: A Text-Prompted Segmentation Model for Linking Radiology Report Findings to 3D Chest CT Scans",
-      "summary": "CTLink: A Text-Prompted Segmentation Model for Linking Radiology Report Findings to 3D Chest CT Scans。作者：Mohammed Baharo",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31222v1",
-      "publishedAt": "2026-11-23T18:57:26+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Radiology reports describe findings in text only, without visually marking them on the scan, so readers cannot directly see which abnormality each reported finding refers to. We introduce CTLink, a text-prompted 3D segmentation model that segments findings described in a chest CT report. CTLink was trained on 4123 noncontrast chest CT scans with 9547 segmented report findings, including ReXGroundingCTv2, a newly annotated dataset of 1134 scans and 1895 findings with every instance of each finding segmented. On the 200 ReXGroundingCT validation scans, CTLink achieved a hit rate of 0.816, an instance F1 score of 0.456, and a mean Dice score of 0.400, compared with 0.533, 0.175, and 0.234 for VoxTell, a publicly available text-prompted segmentation model (P < .001 for all). On the test set of the MICCAI 2026 ReXGrounding challenge, an ensemble of seven CTLink models achieved the highest hit rate (0.782) and instance F1 score (0.386) of all 48 participating teams. On 50 test scans segmented twice by independent radiologists, CTLink matched or exceeded inter-rater agreement. Diffuse non-focal findings remained the main limitation, partly because their extent is outlined inconsistently even between radiologists. The CTLink model weights are available at https://huggingface.co/rajpurkarlab/CTLink, and the dataset at https://huggingface.co/datasets/rajpurkarlab/ReXGroundingCT."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Mohammed Baharoon, Sung Eun Kim, Mahmoud Hussain Alabbad et al.",
-        "categories": [
-          "cs.CV",
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "c26f745b8db8bd167243e42eff743d853ab2fed152e799999fc9f9d72ac68bfd",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "LeJEPA Features Are Not Isotropic, and Should Not Be",
-      "summary": "LeJEPA Features Are Not Isotropic, and Should Not Be。作者：Richeek Das, Pratik Chaudhari。摘要：The SIGReg term in LeJEPA regul",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31216v1",
-      "publishedAt": "2026-11-23T18:56:04+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "The SIGReg term in LeJEPA regularizes features to have an isotropic Gaussian distribution. Our first result is to show that this regularizer, in practice, cannot achieve its goal. We design a modified regularizer to enforce the objective better. This leads to slightly improved performance. For example, on ImageNet-100, our modified regularizer reaches the final accuracy of SIGReg in 1.3$\\times$ fewer epochs. Our second result argues that self-supervised encoders should not have isotropic Gaussian features. We show that the alignment term in LeJEPA conflicts with SIGReg, because it couples the magnitude of the features with their directions. In contrast, isotropic Gaussian features would entail independent magnitude and directions. Features obtained with LeJEPA are, in fact, not isotropic. So LeJEPA has two issues. Its regularizer is weak, and the isotropic Gaussian target is too strict. Our third result is about reformulating the isotropic Gaussian regularizer to enforce only the marginal distributions of the magnitude and direction, without enforcing independence. This leads to a simple regularization term, PolarReg, that can be optimized reliably across many different datasets, batch sizes and embedding dimensions without any hyper-parameter changes. On ImageNet-1k, our technique matches the accuracy of LeJEPA and its variants in 4.7$\\times$ fewer epochs. It improves the final accuracy by 1.8 points."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Richeek Das, Pratik Chaudhari",
-        "categories": [
-          "cs.CV",
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "587cfa7f0998b6a87db5d7dc99e82d66d333db6a2978f063b44c1bd9fe2ae59e",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning",
-      "summary": "Seeking in Space: Benchmarking Purposeful Active Exploration of Vision-Language Models for Spatial Reasoning。作者：Xiwei Li",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31215v1",
-      "publishedAt": "2026-11-23T18:55:44+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Humans explore unfamiliar spaces with purpose, deciding where to look until they have gathered the evidence a spatial question requires. However, can vision-language models (VLMs), which reason increasingly well over curated images and videos, also seek in space when the evidence is not handed to them? We present ActSpace-Bench, a benchmark of 994 questions across 234 exploration episodes in 72 real-scanned indoor scenes, where a model starts from a single view, navigates real captured frames, and must gather evidence before answering. To assess whether such exploration is purposeful, we introduce a controlled evaluation protocol that fixes each model as the reasoner and compares its own exploration against a same-budget random walk and an oracle route, separating evidence seeking from spatial reasoning. Every question is verified to require exploration and answered from 3D annotations, masked-evidence questions test whether models know when to abstain, and over 95% of sampled questions are confirmed correct by human verification. Evaluations of 23 proprietary, open-weight, and spatially specialized VLMs reveal that the strongest models do seek evidence with purpose but lose much of it to limited memory, whereas weaker and specialized models explore no better than a random walk or fail to reason over the evidence they are given, pointing to memory and evidence-grounded reasoning as the next targets for active spatial intelligence."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Xiwei Liu, Yulong Li, Xuhui Li et al.",
-        "categories": [
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "157f61ae97b2b965225695837db458c7cedf20ad7ba1ac8559b7544f6957de59",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Flood forecasting using a physics-guided conditional denoising diffusion probabilistic model",
-      "summary": "Flood forecasting using a physics-guided conditional denoising diffusion probabilistic model。作者：Omar Sallam, David Coe,",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31212v1",
-      "publishedAt": "2026-11-23T18:55:29+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "High-resolution flood forecasting with full two-dimensional shallow water equation (SWE) solvers remains computationally expensive, even on GPUs. We develop a conditional denoising diffusion probabilistic model (DDPM) that forecasts the evolution of 30 m water-depth fields over a four-day horizon for the Des Plaines River watershed, Illinois. The model is trained on SynxFlow SWE simulations of 113 historical storms observed across twelve Midwestern states (2003-2024), each under three antecedent-wetness scenarios, and can optionally be conditioned on coarse 100 m or 150 m hydrodynamic simulations. Because reverse diffusion is stochastic, every forecast is a 20-member ensemble drawn from the same trained model. Coarse conditioning reduces the four-day mean water-depth RMSE of the ensemble mean from 0.170 m to 0.054 m (100 m) and 0.048 m (150 m). The coarser 150 m conditioning also gives the best critical success index (0.839), false alarm ratio, CRPS and Brier score at lower cost, so finer conditioning does not guarantee better skill. Averaging members reduces error by 5-11% relative to a single realization, and the ensemble provides spatially explicit exceedance probabilities, although the ensembles are under-dispersive (spread-to-error ratios 0.35-0.73). On a single GPU, a four-day forecast over 26 non-overlapping patches is 7.8x, 11.0x and 16.3x faster than the 30 m simulation for the 100 m, 150 m and unconditioned configurations, and projected speedups for a 14-day forecast reach 12-49x for one member and 48-58x for 20 members. Physics-guided diffusion models are thus promising probabilistic surrogates for regional-scale flood forecasting."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Omar Sallam, David Coe, Jeremy Feinstein et al.",
-        "categories": [
-          "physics.flu-dyn",
-          "cs.LG",
-          "physics.geo-ph"
-        ]
-      }
-    },
-    {
-      "id": "d16c9fa7822c934d76e00c0bf6cdb46697d7468d7aaca1fbb7f93f55e9e1cdd6",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates",
-      "summary": "Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates。作者：Konstantinos Dovelos。摘要：Physics simul",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31211v1",
-      "publishedAt": "2026-11-23T18:55:06+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Physics simulation outputs increasingly come from solvers that no expert inspects, such as third-party packages in automated pipelines, programs written by large language models (LLMs), and learned surrogates. In earlier work on cardiac pulsed field ablation, we proposed that solvers return a certificate with their answers. The certificate consists of an admissible potential and an exactly charge-conserving current, and a small independent checker turns it into guaranteed error bounds against a written specification of the physics. Here, the same checker verifies the outputs of other solvers on the same problem. Specifically, FEniCSx computes both fields and receives the same bounds as our own solver. Five plausible bugs in a correct solver, one of them about 0.2% from the true impedance, all converge and pass a grid convergence study, yet the certificate rejects or refutes all five. Of three solvers written by LLMs, one is correct and certified to 0.1%, and one never solves the equation but converges. Neural networks that predict the coefficients of a reduced basis emit admissible fields and receive valid per-prediction bounds, at most 0.0021% wide inside their training range and 0.3-25% wide outside it, where 90% conformal intervals cover none of 14 tests. Untuned Fourier neural operators with free nodal outputs receive valid but uninformative bounds. On a uniform grid, interpolation onto the certificate grid limits them, and on the certificate grid, thin cells turn small nodal errors into large energy errors. Energy-norm training narrows the certified interval tenfold, and projecting the nodal-loss outputs onto the reduced basis narrows it by two to four orders of magnitude, still uninformative. The guarantee concerns the stated model and holds for any output, wherever its input lies. It is informative only when the output is accurate in energy on a grid that resolves the problem."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Konstantinos Dovelos",
-        "categories": [
-          "cs.CE",
-          "cs.LG",
-          "math.NA"
-        ]
-      }
-    },
-    {
-      "id": "2a27e5304d87a678d72b849ac7e152cd81f67e3243f3b1e3dc74cde0ef01ddef",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Matching Under Metric Privacy",
-      "summary": "Matching Under Metric Privacy。作者：Hongyi B. Hu, Dung Nguyen, M. Amin Rahimian。摘要：We study how to represent and randomize",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31208v1",
-      "publishedAt": "2026-11-23T18:53:25+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "We study how to represent and randomize points in $d$-dimensional Euclidean space to obtain accurate bipartite matchings under metric privacy. Given $n$ private and $n$ public points, we analyze local mechanisms that randomize each private point or its distances to the public points. Using the public points' affine span, we construct a smaller representation that preserves all matching costs. When a trusted server receives the private points, we establish privacy and utility guarantees for Gumbel matching, which randomizes edge costs and releases only the assignment. Through upper bounds and worst-case constructions, we establish the tight rate $Θ\\!\\left(n\\min\\{d,\\log n\\}/\\varepsilon\\right)$ for expected cost above the nonprivate optimum. Benchmark experiments support $d\\approx\\log n$ as a practical guide to the transition between directly randomizing point coordinates and using Gumbel matching. Extensions to squared Euclidean costs enable private nonparametric two-sample hypothesis testing. These results show how the application's trust model guides representation and dimension choices for better utility: under local privacy, low-dimensional point representations reduce excess cost, while under central privacy, distance representations achieve the optimal rate even in high dimension."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Hongyi B. Hu, Dung Nguyen, M. Amin Rahimian",
-        "categories": [
-          "cs.LG",
-          "cs.CR",
-          "cs.SI",
-          "math.PR"
-        ]
-      }
-    },
-    {
-      "id": "8a7c6f5c86c261a4b149beac9f5ea36f7f964aeb440b9bd627654e4ab07b2462",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
-      "summary": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents。作者：Rui Sun, Junhua Huang, Luca Zancato et",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31198v1",
-      "publishedAt": "2026-11-23T18:48:02+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Recent multimodal search agents use reasoning, vision, and live web search across many turns to answer questions beyond parametric knowledge by orchestrating a small library of hand-crafted search and visual tools. However, the library is laborious to create and maintain, and frozen when new query types, evidence formats, and failure modes are encountered in the wild. Human practitioners, by contrast, cope with insufficient tools by fashioning new ones from familiar parts and reusing them across tasks. Inspired by this, we propose ToolSmith, an automatic tool-generation framework that grows and reuses modules on top of a lean base tool library. We evaluate ToolSmith on three in-domain multimodal search benchmarks and ten out-of-domain benchmarks under a VLM-as-a-Judge protocol. ToolSmith consistently improves over the base library across deployed agents of varying scales, with larger backbones reaping greater gains, demonstrating the scalability of the approach. Our code and data are available at https://threesr.github.io/toolsmith/."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Rui Sun, Junhua Huang, Luca Zancato et al.",
-        "categories": [
-          "cs.CL",
-          "cs.AI",
-          "cs.CV"
-        ]
-      }
-    },
-    {
-      "id": "db3b35703b726a0db10cbe7385d96a04259acc903a8ac7ab4874f8dda8ebf076",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Learning Neurovascular Codes for EEG-to-fMRI Synthesis",
-      "summary": "Learning Neurovascular Codes for EEG-to-fMRI Synthesis。作者：Yiming Sun, Yifan Wang, Aosong Feng et al.。摘要：In this paper, w",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2611.31194v1",
-      "publishedAt": "2026-11-23T18:45:35+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "In this paper, we introduce Neurovascular Codes as shared EEG representations for fMRI generation. We first train a separate EEG encoder to predict each fMRI signal, learning target-specific temporal and spectral features from the same EEG window. After training, we freeze the encoders and project their concatenated hidden features into a shared neurovascular code. Conditioned on this code, stochastic interpolant transforms Gaussian noise into a vector of fMRI signals, allowing different responses to be sampled for the same EEG window. We evaluate our approach on eight public simultaneous EEG-fMRI datasets, including four resting-state and four task-based datasets with 61,646 volume-level pairs. Under within-subject and held-out-subject evaluation, our model improves average Pearson correlation over the strongest encoder baselines by 19.1% and 19.8%, respectively. The corresponding improvements over the strongest generator baselines are 18.8% and 47.9%. Beyond reconstruction accuracy, we also evaluate the generated signals using subject-identification classifiers trained on real fMRI. Our method achieves the highest mean accuracy among the evaluated generators. We hope that our work opens up new opportunities for cross-modal brain modeling."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Yiming Sun, Yifan Wang, Aosong Feng et al.",
-        "categories": [
-          "cs.LG",
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "0a9d57296663d2ace5588c26f409189e4ec25aa61af8d0eb2b9a79fa955b5809",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
-      "summary": "In separate but similar lawsuits filed on Monday, Oregon Attorney General Dan Rayfield and Virginia Attorney General Jay",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-      "publishedAt": "2026-11-23T18:26:47+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "aec71f329a3bdce1fe8299dccd6ab359a914d62143846a4b91208ac27563f003",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-      "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-      "publishedAt": "2026-11-23T18:12:22+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "ea880c36cf82161f9503aa0cbc284f3f7cfe86abf0995c738ca19f00020f898b",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "summary": "",
-      "source": "HuggingFace Blog",
-      "sourceUrl": "https://huggingface.co/blog/allenai/robotrack",
-      "publishedAt": "2026-11-23T17:20:37+00:00",
-      "tags": [
-        "ai-news",
-        "HuggingFace Blog"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "9bde8230b9b7d6e29b749ac22f2c6312b0fb76c02be6705d243079c35058ea58",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-      "summary": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-      "publishedAt": "2026-11-23T17:14:23+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "d4e36bd42d8207adeba83ad86876843bdcf8ff45244adb558447090c963c539e",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Jensen Huang reinstated as Nvidia CEO, board chair",
-      "summary": "Trump says he spoke to the board and that Huang \"did nothing wrong.\"",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
-      "publishedAt": "2026-11-23T15:46:18+00:00",
-      "tags": [
-        "ai-news",
-        "Ars Technica"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "741b0074ee786064ba2e46b575c9260b870a791b06a9da967a69b2de80422bec",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-      "summary": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-      "publishedAt": "2026-11-23T12:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "Ars Technica"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "0351f3ee6df4e8555c7fc3c08e0cd631723a503f16df03ea8383e2c493359f3f",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了",
-      "summary": "零Token成本，断网也能自由Vibe Coding",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/11/512195.html",
-      "publishedAt": "2026-11-23T11:01:15+00:00",
       "tags": [
         "ai-news",
         "量子位"
