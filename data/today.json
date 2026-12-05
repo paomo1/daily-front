@@ -1,9 +1,440 @@
 {
-  "generated_at": "2026-12-04T20:13:38.104851+00:00",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-05T08:51:42.729832+00:00",
+  "date": "2026-12-05",
   "keep_days": 7,
-  "count": 344,
+  "count": 348,
   "items": [
+    {
+      "id": "ffe4224c5606061df70ff51ee41e604303326d678eb29c40799d74d400d56657",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Ministral-3-14B-Instruct-2512-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/Ministral-3-14B-Instruct-2512-GGUF，2,038 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Xylolabs/Ministral-3-14B-Instruct-2512-GGUF",
+      "publishedAt": "2026-12-05T08:47:09+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2038,
+        "likes": 0
+      }
+    },
+    {
+      "id": "8f5eb3728a40244b78d57d4ef5d868870c02fe36c92a2664bc143a0e7e0c5300",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Llama-3.2-3B-Instruct-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/Llama-3.2-3B-Instruct-GGUF，1,982 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Xylolabs/Llama-3.2-3B-Instruct-GGUF",
+      "publishedAt": "2026-12-05T08:46:03+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1982,
+        "likes": 0
+      }
+    },
+    {
+      "id": "2dd127d63896744c99cb5366bd57f632c87264b9e090b4873c8f971af4fe3af3",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Llama-3.2-3B-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/Llama-3.2-3B-GGUF，2,301 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Xylolabs/Llama-3.2-3B-GGUF",
+      "publishedAt": "2026-12-05T08:45:44+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2301,
+        "likes": 0
+      }
+    },
+    {
+      "id": "e1ed17b82c2a54701354aadeb39a8ad6c9ad1bc3cec22a79e5ad454ba46b3e88",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "海斗保护流赛娜恶心人套路：小蜜蜂+升级花晓之剑+电刀，一Q治疗上万。",
+      "summary": "UP主 逗逗辅助 · 9播放 · 2:7",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117732787881236",
+      "publishedAt": "2026-12-05T08:45:42+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 强化 套路"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "逗逗辅助",
+        "play": 9,
+        "bvid": "BV1YskezGEau",
+        "duration": "2:7"
+      }
+    },
+    {
+      "id": "981c9262ce5b2aed1087514dc883e7f6e82aba6b7df4d144e5afed286a09b596",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "yolo26s-flame-smoke-l4：object-detection 模型更新",
+      "summary": "HuggingFace 主流 object-detection 模型 fireviewer/yolo26s-flame-smoke-l4，2,170 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/fireviewer/yolo26s-flame-smoke-l4",
+      "publishedAt": "2026-12-05T08:43:30+00:00",
+      "tags": [
+        "huggingface",
+        "object-detection",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2170,
+        "likes": 0
+      }
+    },
+    {
+      "id": "240405e1ad1a0dbc7f6e5455712c215cc2499964f037645b2e1693c6be377763",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "yolo11l-flame-smoke-human-cadryl：object-detection 模型更新",
+      "summary": "HuggingFace 主流 object-detection 模型 fireviewer/yolo11l-flame-smoke-human-cadryl，4,259 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/fireviewer/yolo11l-flame-smoke-human-cadryl",
+      "publishedAt": "2026-12-05T08:43:30+00:00",
+      "tags": [
+        "huggingface",
+        "object-detection",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 4259,
+        "likes": 0
+      }
+    },
+    {
+      "id": "20b9c7d077682671eeb06a3b9a2934582a2a014d8e2840197b67b020eff4c725",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Llama-3.1-8B-Instruct-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/Llama-3.1-8B-Instruct-GGUF，3,800 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Xylolabs/Llama-3.1-8B-Instruct-GGUF",
+      "publishedAt": "2026-12-05T08:43:27+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3800,
+        "likes": 0
+      }
+    },
+    {
+      "id": "96779101491a430111b6a51169528c2607cbc1629cf81c9452e8fd804e308f2c",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "LingSante-3.1-flash-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/LingSante-3.1-flash-GGUF，3,161 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Xylolabs/LingSante-3.1-flash-GGUF",
+      "publishedAt": "2026-12-05T08:42:53+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3161,
+        "likes": 1
+      }
+    },
+    {
+      "id": "4613a45f5652122585ff944cb326fde3d22471a9ab068b4ca14ddae813b8b13a",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "今日云顶阵容TOP10｜合奏娑娜领跑，十套顶级阵容教学",
+      "summary": "UP主 云顶铲学家 · 1,988播放 · 14:48",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117732167130522",
+      "publishedAt": "2026-12-05T06:01:24+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "云顶铲学家",
+        "play": 1988,
+        "bvid": "BV1rNkaz7E4B",
+        "duration": "14:48"
+      }
+    },
+    {
+      "id": "201774e76f00a67ffe95370b2d3d54008b84944dcdc47630bd0a78251e78d819",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "【S19】音乐赛季环境，魔典及阵容推荐",
+      "summary": "UP主 金铲铲大星 · 455播放 · 2:56",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117732083244495",
+      "publishedAt": "2026-12-05T05:40:46+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "金铲铲大星",
+        "play": 455,
+        "bvid": "BV129khzREt4",
+        "duration": "2:56"
+      }
+    },
+    {
+      "id": "4708fb3e80413ad5c4a8672a5063fbd720f10124ea3c5e73664e8c835cd3bb73",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "鼓声暴起泽丽妥妥的海斗黑科技，拿到就是爽局！",
+      "summary": "UP主 英雄联盟--蛋妮维雅 · 3,035播放 · 1:52",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117732049686935",
+      "publishedAt": "2026-12-05T05:34:21+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "英雄联盟--蛋妮维雅",
+        "play": 3035,
+        "bvid": "BV1UDkhzoESr",
+        "duration": "1:52"
+      }
+    },
+    {
+      "id": "6ab655ef3593b9d1751099d41111322d01f3f5840280e7facbaa7ea11072060e",
+      "module": "lol",
+      "seg": "match",
+      "cat": "比赛",
+      "title": "LPL第二次元年？升降级回归，四城主场&amp;主客场BO5！S17的LPL赛制变化究竟有多大？【赛事战报转会期】",
+      "summary": "UP主 逆天水煎包 · 21,209播放 · 6:21",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117731546431814",
+      "publishedAt": "2026-12-05T03:28:00+00:00",
+      "tags": [
+        "lol",
+        "match",
+        "英雄联盟 LPL 赛果 战报 BO"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "逆天水煎包",
+        "play": 21209,
+        "bvid": "BV1kCkazHEkT",
+        "duration": "6:21"
+      }
+    },
+    {
+      "id": "ef1f8f3da4fdd77bc34366f16f990cad800e9016d72c8385d76b07de35b513c6",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "S19新赛季必学阵容，法系阵容天花板，一分钟学会「编舞阿狸」【金铲铲之战】【云顶之弈】孤溟S19棱彩音乐盛典",
+      "summary": "UP主 孤溟丶 · 1,818播放 · 1:34",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117730908834469",
+      "publishedAt": "2026-12-05T03:00:00+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "孤溟丶",
+        "play": 1818,
+        "bvid": "BV1JCk8zCErQ",
+        "duration": "1:34"
+      }
+    },
+    {
+      "id": "01b6896b89b495db29239a3a69def7115e5f9e705393b28d14eea6a223e8d858",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "publishedAt": "2026-12-05T01:29:08+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "eec24c1c773c39adb3aab48a93a570bcaa12de2909d2bfb266566d03fd99b4cf",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier mode",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "publishedAt": "2026-12-05T00:14:47+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "4dcebbc4bcfe025361af39c54413dde4ad2975f8102e2014e7aff4b90ac05eee",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.05 录像",
+      "summary": "UP主 小叽播 · 12播放 · 98:48",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117730522956756",
+      "publishedAt": "2026-12-04T23:11:29+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 12,
+        "bvid": "BV1GckhzwE4t",
+        "duration": "98:48"
+      }
+    },
+    {
+      "id": "c81d80d8f743a194eb27ba61c21b661e173219f21e2d687674e087edf5c709a4",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "publishedAt": "2026-12-04T22:07:35+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "d2dde49e8f082cc559566a2d3f11157fb03a6cc2de8d9c02b51b647316700503",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "publishedAt": "2026-12-04T21:02:42+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "7398ebd8db975ae189814faa6990f79fd012471348af6bc337492febb9244286",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+      "publishedAt": "2026-12-04T20:37:49+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "56a277aab563e5dceb945020119d615ca724194a7bacbf39b8ae65d955fe2956",
       "module": "ai",
@@ -7273,349 +7704,6 @@
         "play": 25,
         "bvid": "BV1ec1MzCE9t",
         "duration": "35:27"
-      }
-    },
-    {
-      "id": "1eb7dd9a27d8c0e0ae80c88567b25601f02744221e2ff01d5a1219df5cc632fe",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "hdit-plus-128px-cc12m-json：text-to-image 模型更新",
-      "summary": "HuggingFace 主流 text-to-image 模型 SimpleTuner/hdit-plus-128px-cc12m-json，1,111 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/SimpleTuner/hdit-plus-128px-cc12m-json",
-      "publishedAt": "2026-11-28T08:41:33+00:00",
-      "tags": [
-        "huggingface",
-        "text-to-image",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1111,
-        "likes": 0
-      }
-    },
-    {
-      "id": "137e1c0946e50b6726ac4c30cef2c5c267ed32d50913e1b793d4976055b6902c",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Spark-X2.6-4B：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 litert-community/Spark-X2.6-4B，1,374 下载，3 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/litert-community/Spark-X2.6-4B",
-      "publishedAt": "2026-11-28T08:38:52+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1374,
-        "likes": 3
-      }
-    },
-    {
-      "id": "6999eee52d09b86b0ca423b50885ab58106350434c3b0b51d66cd294c3527470",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen3.5-9B：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 litert-community/Qwen3.5-9B，2,498 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/litert-community/Qwen3.5-9B",
-      "publishedAt": "2026-11-28T08:38:46+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2498,
-        "likes": 2
-      }
-    },
-    {
-      "id": "64bdcc950acf0ca26afc447318d43b6d649efb050f72b60cc58ad4c393db3f0c",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen3.5-35B-A3B：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 litert-community/Qwen3.5-35B-A3B，3,237 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/litert-community/Qwen3.5-35B-A3B",
-      "publishedAt": "2026-11-28T08:38:41+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3237,
-        "likes": 0
-      }
-    },
-    {
-      "id": "692adc293ceae8b3fed289ccc239ce396cd29bf00c551cb81aac9fcbad7c8e8e",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen3-ASR-1.7B：automatic-speech-recognition 模型更新",
-      "summary": "HuggingFace 主流 automatic-speech-recognition 模型 litert-community/Qwen3-ASR-1.7B，2,304 下载，3 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/litert-community/Qwen3-ASR-1.7B",
-      "publishedAt": "2026-11-28T08:38:35+00:00",
-      "tags": [
-        "huggingface",
-        "automatic-speech-recognition",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2304,
-        "likes": 3
-      }
-    },
-    {
-      "id": "977766977ef4953320a9691613da27b9fa0da51d4e6c069ac696cfe760793846",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "MNN-Pocket-0.3B：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 litert-community/MNN-Pocket-0.3B，1,598 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/litert-community/MNN-Pocket-0.3B",
-      "publishedAt": "2026-11-28T08:37:58+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1598,
-        "likes": 1
-      }
-    },
-    {
-      "id": "e79d89711dd95fc81fb0899762b48c6f9623aac3dcb3540b32866214b97cd947",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "LFM3-VL-2B-LiteRT：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 litert-community/LFM3-VL-2B-LiteRT，2,082 下载，5 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/litert-community/LFM3-VL-2B-LiteRT",
-      "publishedAt": "2026-11-28T08:37:53+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2082,
-        "likes": 5
-      }
-    },
-    {
-      "id": "400b72435cf235b900466ddd864e3be5a8608e0630f2ee5c9f07e5a7c7210ef0",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "LFM3-Omni-2B-LiteRT：any-to-any 模型更新",
-      "summary": "HuggingFace 主流 any-to-any 模型 litert-community/LFM3-Omni-2B-LiteRT，617 下载，14 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/litert-community/LFM3-Omni-2B-LiteRT",
-      "publishedAt": "2026-11-28T08:37:47+00:00",
-      "tags": [
-        "huggingface",
-        "any-to-any",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 617,
-        "likes": 14
-      }
-    },
-    {
-      "id": "26bb1349593c5fe54f0b2571625f54909def12e30d69ae4b815bceca2dae83e7",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "LFM2.5-350M：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 litert-community/LFM2.5-350M，1,338 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/litert-community/LFM2.5-350M",
-      "publishedAt": "2026-11-28T08:37:42+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1338,
-        "likes": 1
-      }
-    },
-    {
-      "id": "5fdcdb4fefb1ff5825dfb76445048d587c76629d3d8955b29eb2fdd1073a88b8",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "LFM2-700M：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 litert-community/LFM2-700M，1,002 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/litert-community/LFM2-700M",
-      "publishedAt": "2026-11-28T08:37:36+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1002,
-        "likes": 2
-      }
-    },
-    {
-      "id": "155ac09321d15084e186994b737ac185d167bbfc758c28f8082cb6e89206e85c",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "【云顶笔记】S19重新出发，分享一个给自己做的阵容笔记网页",
-      "summary": "UP主 诛仙剑下伤心花 · 139播放 · 2:34",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117692942065296",
-      "publishedAt": "2026-11-28T07:45:36+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "诛仙剑下伤心花",
-        "play": 139,
-        "bvid": "BV1Du1MzME8N",
-        "duration": "2:34"
-      }
-    },
-    {
-      "id": "baadaaeb834da6d8af171f00ea1639ead0f2944620f6049ac91c44f8918d9f89",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/11/513428.html",
-      "publishedAt": "2026-11-28T05:54:46+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "3f7dcae1df0ef6cfe03f36f099b68073ef0f7efb8e7168e8b27de74ceb6a2f0d",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "MoziAier-35B-A3B-MOE：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 chenyumo/MoziAier-35B-A3B-MOE，9,369 下载，26 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/chenyumo/MoziAier-35B-A3B-MOE",
-      "publishedAt": "2026-11-27T20:31:51+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 9369,
-        "likes": 26
-      }
-    },
-    {
-      "id": "90a0f9e45386beb5dd65418cac064496ca1fd0724bb8566473447b6b5f1c5c2f",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "dflow_2b：text-to-image 模型更新",
-      "summary": "HuggingFace 主流 text-to-image 模型 data-archetype/dflow_2b，269 下载，32 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/data-archetype/dflow_2b",
-      "publishedAt": "2026-11-27T20:29:30+00:00",
-      "tags": [
-        "huggingface",
-        "text-to-image",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 269,
-        "likes": 32
-      }
-    },
-    {
-      "id": "9e91fad74aed24e02e662a6694d07ab762fc974f92a9c932d6946694a17be17a",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "OCRia-nano-1：image-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-to-text 模型 llamaindex/OCRia-nano-1，626 下载，352 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/llamaindex/OCRia-nano-1",
-      "publishedAt": "2026-11-27T20:22:11+00:00",
-      "tags": [
-        "huggingface",
-        "image-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 626,
-        "likes": 352
       }
     }
   ]
