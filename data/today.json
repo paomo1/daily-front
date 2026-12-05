@@ -1,9 +1,401 @@
 {
-  "generated_at": "2026-12-05T08:51:42.729832+00:00",
+  "generated_at": "2026-12-05T19:47:15.105709+00:00",
   "date": "2026-12-05",
   "keep_days": 7,
-  "count": 348,
+  "count": 357,
   "items": [
+    {
+      "id": "a936f4068e866e30b07395cdf2bff0b3b77a8ab5c57a16deb9fccb071891c4e2",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "rwkv-weights：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 HaloWang/rwkv-weights，3,159 下载，3 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/HaloWang/rwkv-weights",
+      "publishedAt": "2026-12-05T19:46:17+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3159,
+        "likes": 3
+      }
+    },
+    {
+      "id": "67659cf7715ddca3f5b7d45018f444b460ca9b3f2b35a3a622008d0edec36979",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "ComfyUI-Hand-Tie-Clips：image-to-video 模型更新",
+      "summary": "HuggingFace 主流 image-to-video 模型 sandpies/ComfyUI-Hand-Tie-Clips，129 下载，13 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/sandpies/ComfyUI-Hand-Tie-Clips",
+      "publishedAt": "2026-12-05T19:42:58+00:00",
+      "tags": [
+        "huggingface",
+        "image-to-video",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 129,
+        "likes": 13
+      }
+    },
+    {
+      "id": "3b5f6b7ab7e0bafcd42a6954d42919968857d75d904d95046c6b419719f4fd22",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-35B-A3B-S：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 trymirai/Qwen4-35B-A3B-S，432 下载，10 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/trymirai/Qwen4-35B-A3B-S",
+      "publishedAt": "2026-12-05T19:41:04+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 432,
+        "likes": 10
+      }
+    },
+    {
+      "id": "81d2bb180d91ee980c6ddf0f35c66e3b3231099cbb2be922c7481e3351b38651",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "bh-agentmujo-1-9b-8q：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 BH-Language-AI/bh-agentmujo-1-9b-8q，1,219 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/BH-Language-AI/bh-agentmujo-1-9b-8q",
+      "publishedAt": "2026-12-05T19:40:19+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1219,
+        "likes": 0
+      }
+    },
+    {
+      "id": "31d4d6abf187f1ebdf3112d7e988cfc583202eab45941ed28cd2ebcc2c8bbe84",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "bh-agentmujo-1-9b：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 BH-Language-AI/bh-agentmujo-1-9b，11,586 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/BH-Language-AI/bh-agentmujo-1-9b",
+      "publishedAt": "2026-12-05T19:40:16+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 11586,
+        "likes": 0
+      }
+    },
+    {
+      "id": "774b1360e65afe7677abefc4b96435939330524432a7b72e7a1c73973411999a",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "bh-agentmujo-1-4b：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 BH-Language-AI/bh-agentmujo-1-4b，1,392 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/BH-Language-AI/bh-agentmujo-1-4b",
+      "publishedAt": "2026-12-05T19:40:13+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1392,
+        "likes": 0
+      }
+    },
+    {
+      "id": "bb1fcc37c4cc91461631278a80bc4655427fa10ee7ffa2e13de0714c967d81f2",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "bh-agentmujo-1-2b：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 BH-Language-AI/bh-agentmujo-1-2b，1,531 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/BH-Language-AI/bh-agentmujo-1-2b",
+      "publishedAt": "2026-12-05T19:40:11+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1531,
+        "likes": 0
+      }
+    },
+    {
+      "id": "dcf0b1a9b8014a7e92b19e2d3427add4510b8f407605f334583569ae155e6482",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "bs-qwen35-9b-agent-nonthink-v08-gguf：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 BH-Language-AI/bs-qwen35-9b-agent-nonthink-v08-gguf，1,797 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/BH-Language-AI/bs-qwen35-9b-agent-nonthink-v08-gguf",
+      "publishedAt": "2026-12-05T19:40:02+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1797,
+        "likes": 0
+      }
+    },
+    {
+      "id": "6b33f93799a52dcfdfb99279f0691ed25578cce3c9579836235c4a5ec4e367e1",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "publishedAt": "2026-12-05T18:51:03+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "1e7c32cf91d611aa1348b29cb10f2fa3989fadd418a99b13aa16aeb541be7852",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "S19赛季初冲分3大T0阵容",
+      "summary": "UP主 云铲硬D安人 · 32播放 · 0:32",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117734918592686",
+      "publishedAt": "2026-12-05T17:41:34+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "云铲硬D安人",
+        "play": 32,
+        "bvid": "BV17XCPzvELy",
+        "duration": "0:32"
+      }
+    },
+    {
+      "id": "010c10038024b00635340c34a7b9fa04f84bf8c991d8de6de687ffb98be4e1dc",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.05 录像",
+      "summary": "UP主 小叽播 · 1播放 · 180:3",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117734767598205",
+      "publishedAt": "2026-12-05T17:10:17+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 1,
+        "bvid": "BV1JUCPzMEvp",
+        "duration": "180:3"
+      }
+    },
+    {
+      "id": "46da3858deda30b45601960d6d896a8f1bda729496cce5163a223dc6f19f2697",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Jensen Huang does not recall",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressio",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "publishedAt": "2026-12-05T16:45:11+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "48ab5fe59623aca134e9b435ba687ed3d63c8e8b82187434b1b862e2673c44e0",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "publishedAt": "2026-12-05T15:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "d793c88e06154e268ee8354148808cde4359c2781a87017290f0d883387050e5",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "S19热补后超强八四阵容：主宰VN！",
+      "summary": "UP主 可惜我没有天分 · 1,372播放 · 1:47",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117734180396312",
+      "publishedAt": "2026-12-05T15:00:00+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "可惜我没有天分",
+        "play": 1372,
+        "bvid": "BV1hJCwzJEXH",
+        "duration": "1:47"
+      }
+    },
+    {
+      "id": "6d5efdea339c846e0bab8cf566c27398506a8d076bef08600abb8d0a7dc5c18e",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "summary": "循环放进编码器，真的更有用吗？",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515552.html",
+      "publishedAt": "2026-12-05T09:22:59+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "e52c6af5f2aab9cefbfdbb516bffabf2b4691b9332568aabe74b9a30a2dc6f7c",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "summary": "Anthropic公开历代Claude训练底牌",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515539.html",
+      "publishedAt": "2026-12-05T09:19:34+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "4355a6d9f616a49c875843bf1ba5932d2b4922c5afea8414a0fd2f8755117e30",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+      "summary": "1999年，Agent就得有记忆了",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515519.html",
+      "publishedAt": "2026-12-05T09:13:19+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "1c4db006b2da8459cac8fa107ba8657e7f0cfe559923fec01a1d818412615a82",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+      "summary": "两条技术路线，寻找四维空间的反例",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515507.html",
+      "publishedAt": "2026-12-05T09:05:18+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "ffe4224c5606061df70ff51ee41e604303326d678eb29c40799d74d400d56657",
       "module": "ai",
@@ -191,6 +583,25 @@
       }
     },
     {
+      "id": "ff349e62a6931a1c328e8725bb64b36a187b71cfaaedd332c05b4d1b924aedfa",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515458.html",
+      "publishedAt": "2026-12-05T07:43:14+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
       "id": "4613a45f5652122585ff944cb326fde3d22471a9ab068b4ca14ddae813b8b13a",
       "module": "lol",
       "seg": "tft",
@@ -264,6 +675,63 @@
         "bvid": "BV1UDkhzoESr",
         "duration": "1:52"
       }
+    },
+    {
+      "id": "74d875d3870674b57c4a2afeb6d5a14c60fe052eb071952c6a0d7c27307f26ab",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "最新研究：失眠怕不是缺维D了",
+      "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515422.html",
+      "publishedAt": "2026-12-05T05:18:55+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "87c5fba71ecf614b36f89bb50f6ac69faa0fb2bb835ee48a0d024a1fbce1fc79",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515393.html",
+      "publishedAt": "2026-12-05T05:16:43+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "73939d89647f34c7983ec0b15dcfd79efce3cbbbaa6b506f9231b589f2a6cf05",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/515122.html",
+      "publishedAt": "2026-12-05T05:13:53+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
     },
     {
       "id": "6ab655ef3593b9d1751099d41111322d01f3f5840280e7facbaa7ea11072060e",
@@ -7440,271 +7908,6 @@
       "points": [],
       "live": false,
       "extra": {}
-    },
-    {
-      "id": "20e13f351d65a0a8efba5e4a6e9453f3f75145ce51f0a4e0d686c303d9928013",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Esan_testi：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 fiojanea/Esan_testi，33,253 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/fiojanea/Esan_testi",
-      "publishedAt": "2026-11-28T19:14:15+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 33253,
-        "likes": 0
-      }
-    },
-    {
-      "id": "f338e8cdfcf239d22dc4186500f9fb2eab2cf20556857f8c036365635de54060",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "MiniMax-H3-Duo-AIPod：text-to-video 模型更新",
-      "summary": "HuggingFace 主流 text-to-video 模型 manateelazycat/MiniMax-H3-Duo-AIPod，1,872 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/manateelazycat/MiniMax-H3-Duo-AIPod",
-      "publishedAt": "2026-11-28T19:13:48+00:00",
-      "tags": [
-        "huggingface",
-        "text-to-video",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1872,
-        "likes": 1
-      }
-    },
-    {
-      "id": "04673be18b986d0a456ad41fce38b84260dbc5708a28425923945e134d1d2dab",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "genz-translator：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Sankar-2910/genz-translator，2,840 下载，3 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Sankar-2910/genz-translator",
-      "publishedAt": "2026-11-28T19:13:05+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2840,
-        "likes": 3
-      }
-    },
-    {
-      "id": "f4635ac75cd99376fd9d57355f6b6d670681b101cf2af3701a62861775fef536",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you chang",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "publishedAt": "2026-11-28T18:54:58+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "4b76bbd07a4906badcf80677a8b15baa2ade6d1c05ce0d4b2c6b4cc5e0d1ad62",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "publishedAt": "2026-11-28T17:46:47+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "6f6c5e6141225f92584f69fe1cd5ae7535a326f4870d685356bf4664822918ba",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "200亿美元…史上最贵AI自媒体",
-      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/11/513577.html",
-      "publishedAt": "2026-11-28T14:38:56+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "8349d22d95087daba9dd9429163f2449ebec2a180248cdb326cddba2394f3539",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "summary": "这两天转投Gemini的有福了！",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/11/513555.html",
-      "publishedAt": "2026-11-28T14:29:15+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "3237ac262da0a07f004eab498c56dd6884d4ff0db5d193c6ff5322409f62d0bc",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/11/513535.html",
-      "publishedAt": "2026-11-28T14:12:50+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "97a16cfaf67ec9e10ea352b1cbcf81fa8cf8f742e6ec323e1f071240e34ab71c",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "publishedAt": "2026-11-28T14:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "f09df5ee026ba9a27b85e14fca861d3269672d547de942fd52f0a8326ced28e3",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-      "summary": "这还只是热身",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/11/513507.html",
-      "publishedAt": "2026-11-28T12:53:02+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "66dedbcd51e24aeaa479cfb94d6a8c752d801117fbe0263cee0830554bc208de",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "最新：黎曼猜想证明通过独立验证！",
-      "summary": "六种检查全通过",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/11/513484.html",
-      "publishedAt": "2026-11-28T12:42:37+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "37f33a4a630f0c4a6f5442ddcafa098b2243a67035c0314caf31a2d9f7863412",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-      "summary": "为了证明黎曼猜想，他已经准备了十几年",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/11/513463.html",
-      "publishedAt": "2026-11-28T12:25:48+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "5ab209962a4f395c1bbf44835cbeb3af228e6aa373816a8f45034b103069d0c6",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "云顶S19开服吃鸡阵容之合奏运营上十",
-      "summary": "UP主 氷釰杺 · 25播放 · 35:27",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117693294320380",
-      "publishedAt": "2026-11-28T09:17:09+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "氷釰杺",
-        "play": 25,
-        "bvid": "BV1ec1MzCE9t",
-        "duration": "35:27"
-      }
     }
   ]
 }
