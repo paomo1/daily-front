@@ -1,9 +1,308 @@
 {
-  "generated_at": "2026-12-12T04:57:38.896111+00:00",
+  "generated_at": "2026-12-12T15:25:45.202103+00:00",
   "date": "2026-12-12",
   "keep_days": 7,
-  "count": 383,
+  "count": 375,
   "items": [
+    {
+      "id": "62ac44f04a126fdd7aec577ae4217f11738c45ee54d3471e15e009db464359eb",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "cohere-nano-carter：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 carterprince/cohere-nano-carter，1,437 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/carterprince/cohere-nano-carter",
+      "publishedAt": "2026-12-12T15:25:22+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1437,
+        "likes": 0
+      }
+    },
+    {
+      "id": "0c870136622848851dc1eec0fee7de3c629fd7b0d964c7e0a5d3b98ed32c1f91",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "rivet-1-i1-GGUF：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 mradermacher/rivet-1-i1-GGUF，1,282 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/mradermacher/rivet-1-i1-GGUF",
+      "publishedAt": "2026-12-12T15:23:23+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1282,
+        "likes": 1
+      }
+    },
+    {
+      "id": "dfca8715cf54f88134a2483fc8da82af5bcdb7e72155cd345fbed7e56e9c9672",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "LiveDeck-27B-SFT-GGUF：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 mradermacher/LiveDeck-27B-SFT-GGUF，1,857 下载，2 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/mradermacher/LiveDeck-27B-SFT-GGUF",
+      "publishedAt": "2026-12-12T15:23:23+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1857,
+        "likes": 2
+      }
+    },
+    {
+      "id": "c41b378d40d9b48c177e73b3e2cbdc1f2b7aa00d8833c876e472bc5ab404338b",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "kukkiri：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 treehog/kukkiri，207,834 下载，24 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/treehog/kukkiri",
+      "publishedAt": "2026-12-12T15:14:55+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 207834,
+        "likes": 24
+      }
+    },
+    {
+      "id": "322b5355538aa874b89f28dd3140e41441b01700cc51e405adc36c7c8ec01114",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "ERNIE-5.5-Flash-Preview-Basalt：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 florian862-art/ERNIE-5.5-Flash-Preview-Basalt，82,564 下载，6 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/florian862-art/ERNIE-5.5-Flash-Preview-Basalt",
+      "publishedAt": "2026-12-12T15:11:34+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 82564,
+        "likes": 6
+      }
+    },
+    {
+      "id": "ba5fe2ecca24aef308a790d29672a8fef7a794e678ff7a91d6cd5926fa73e19a",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Hy4-flash-Hybrid-Q6_K-NVFP4-Basalt：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 florian862-art/Hy4-flash-Hybrid-Q6_K-NVFP4-Basalt，11,336 下载，2 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/florian862-art/Hy4-flash-Hybrid-Q6_K-NVFP4-Basalt",
+      "publishedAt": "2026-12-12T15:11:32+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 11336,
+        "likes": 2
+      }
+    },
+    {
+      "id": "cbdf246161ac7845b28f31d6ee8f83444facc3a22ffb1b8ae71478dd6919e867",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Hy4-flash-Hybrid-Q4_K-Q3_K-Basalt：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 florian862-art/Hy4-flash-Hybrid-Q4_K-Q3_K-Basalt，94,167 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/florian862-art/Hy4-flash-Hybrid-Q4_K-Q3_K-Basalt",
+      "publishedAt": "2026-12-12T15:11:31+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 94167,
+        "likes": 1
+      }
+    },
+    {
+      "id": "5e918110c3a4e94be6a7fcecddbf18f34335ef4434c810689b91d7a3d37eb0f3",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "DeepSeek-V4.1-Flash-1017-STQ-Basalt：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 florian862-art/DeepSeek-V4.1-Flash-1017-STQ-Basalt，102,455 下载，5 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/florian862-art/DeepSeek-V4.1-Flash-1017-STQ-Basalt",
+      "publishedAt": "2026-12-12T15:11:28+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 102455,
+        "likes": 5
+      }
+    },
+    {
+      "id": "6994b3f19f4206186b6db13a1627005c070a16ee80f6b9d41b92862e5e03d836",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-35B-A3B-STQ-Basalt：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 florian862-art/Qwen4-35B-A3B-STQ-Basalt，85,061 下载，8 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/florian862-art/Qwen4-35B-A3B-STQ-Basalt",
+      "publishedAt": "2026-12-12T15:11:28+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 85061,
+        "likes": 8
+      }
+    },
+    {
+      "id": "c50e9f27fbed6e4c37c8c00f5d97b5a7ec2a9e6b8d85e9c1efdaa31540122e4a",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Stochastic-0.8B：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 Angwyn/Stochastic-0.8B，1,633 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Angwyn/Stochastic-0.8B",
+      "publishedAt": "2026-12-12T15:10:42+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1633,
+        "likes": 0
+      }
+    },
+    {
+      "id": "c01958f293e8329df72ae4c098d7bbd0069d39e9069c6a87fd98a7108fb9aecd",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "金铲铲【7心之钢月男】冷门偷分阵容，运营简单。成型暴打版本T0铁男，低能流行更是路边一条！【金铲铲之战】",
+      "summary": "UP主 铲铲小辉 · 226播放 · 1:7",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117773640473205",
+      "publishedAt": "2026-12-12T13:48:47+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "铲铲小辉",
+        "play": 226,
+        "bvid": "BV1nLyNzCEeP",
+        "duration": "1:7"
+      }
+    },
+    {
+      "id": "793c9773049df1671483a90755a6a32ed31bd38b6309462091c3ac37d8f54a28",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. The",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "publishedAt": "2026-12-12T12:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "43f63abbad2adb0977a985f3fbc28060d2257e2df72f2afbe12f9c9ebdbbbe2b",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "【好事成双】S19最顶级7级阵容",
+      "summary": "UP主 夜神寻月 · 93播放 · 2:31",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117773086952134",
+      "publishedAt": "2026-12-12T11:37:52+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "夜神寻月",
+        "play": 93,
+        "bvid": "BV1dnyAzaETo",
+        "duration": "2:31"
+      }
+    },
     {
       "id": "59c80df352a119cb9eb0b4d5c5e478cf342433528673001f05700e234d148e48",
       "module": "ai",
@@ -8114,463 +8413,6 @@
       "tags": [
         "ai-news",
         "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "48ab5fe59623aca134e9b435ba687ed3d63c8e8b82187434b1b862e2673c44e0",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "publishedAt": "2026-12-05T15:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "d793c88e06154e268ee8354148808cde4359c2781a87017290f0d883387050e5",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "S19热补后超强八四阵容：主宰VN！",
-      "summary": "UP主 可惜我没有天分 · 1,372播放 · 1:47",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117734180396312",
-      "publishedAt": "2026-12-05T15:00:00+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "可惜我没有天分",
-        "play": 1372,
-        "bvid": "BV1hJCwzJEXH",
-        "duration": "1:47"
-      }
-    },
-    {
-      "id": "6d5efdea339c846e0bab8cf566c27398506a8d076bef08600abb8d0a7dc5c18e",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "summary": "循环放进编码器，真的更有用吗？",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515552.html",
-      "publishedAt": "2026-12-05T09:22:59+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "e52c6af5f2aab9cefbfdbb516bffabf2b4691b9332568aabe74b9a30a2dc6f7c",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "summary": "Anthropic公开历代Claude训练底牌",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515539.html",
-      "publishedAt": "2026-12-05T09:19:34+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "4355a6d9f616a49c875843bf1ba5932d2b4922c5afea8414a0fd2f8755117e30",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "summary": "1999年，Agent就得有记忆了",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515519.html",
-      "publishedAt": "2026-12-05T09:13:19+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "1c4db006b2da8459cac8fa107ba8657e7f0cfe559923fec01a1d818412615a82",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-      "summary": "两条技术路线，寻找四维空间的反例",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515507.html",
-      "publishedAt": "2026-12-05T09:05:18+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "ffe4224c5606061df70ff51ee41e604303326d678eb29c40799d74d400d56657",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Ministral-3-14B-Instruct-2512-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/Ministral-3-14B-Instruct-2512-GGUF，2,038 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/Ministral-3-14B-Instruct-2512-GGUF",
-      "publishedAt": "2026-12-05T08:47:09+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2038,
-        "likes": 0
-      }
-    },
-    {
-      "id": "8f5eb3728a40244b78d57d4ef5d868870c02fe36c92a2664bc143a0e7e0c5300",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Llama-3.2-3B-Instruct-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/Llama-3.2-3B-Instruct-GGUF，1,982 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/Llama-3.2-3B-Instruct-GGUF",
-      "publishedAt": "2026-12-05T08:46:03+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1982,
-        "likes": 0
-      }
-    },
-    {
-      "id": "2dd127d63896744c99cb5366bd57f632c87264b9e090b4873c8f971af4fe3af3",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Llama-3.2-3B-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/Llama-3.2-3B-GGUF，2,301 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/Llama-3.2-3B-GGUF",
-      "publishedAt": "2026-12-05T08:45:44+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2301,
-        "likes": 0
-      }
-    },
-    {
-      "id": "e1ed17b82c2a54701354aadeb39a8ad6c9ad1bc3cec22a79e5ad454ba46b3e88",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "海斗保护流赛娜恶心人套路：小蜜蜂+升级花晓之剑+电刀，一Q治疗上万。",
-      "summary": "UP主 逗逗辅助 · 9播放 · 2:7",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117732787881236",
-      "publishedAt": "2026-12-05T08:45:42+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 强化 套路"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "逗逗辅助",
-        "play": 9,
-        "bvid": "BV1YskezGEau",
-        "duration": "2:7"
-      }
-    },
-    {
-      "id": "981c9262ce5b2aed1087514dc883e7f6e82aba6b7df4d144e5afed286a09b596",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "yolo26s-flame-smoke-l4：object-detection 模型更新",
-      "summary": "HuggingFace 主流 object-detection 模型 fireviewer/yolo26s-flame-smoke-l4，2,170 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/fireviewer/yolo26s-flame-smoke-l4",
-      "publishedAt": "2026-12-05T08:43:30+00:00",
-      "tags": [
-        "huggingface",
-        "object-detection",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2170,
-        "likes": 0
-      }
-    },
-    {
-      "id": "240405e1ad1a0dbc7f6e5455712c215cc2499964f037645b2e1693c6be377763",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "yolo11l-flame-smoke-human-cadryl：object-detection 模型更新",
-      "summary": "HuggingFace 主流 object-detection 模型 fireviewer/yolo11l-flame-smoke-human-cadryl，4,259 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/fireviewer/yolo11l-flame-smoke-human-cadryl",
-      "publishedAt": "2026-12-05T08:43:30+00:00",
-      "tags": [
-        "huggingface",
-        "object-detection",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 4259,
-        "likes": 0
-      }
-    },
-    {
-      "id": "20b9c7d077682671eeb06a3b9a2934582a2a014d8e2840197b67b020eff4c725",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Llama-3.1-8B-Instruct-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/Llama-3.1-8B-Instruct-GGUF，3,800 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/Llama-3.1-8B-Instruct-GGUF",
-      "publishedAt": "2026-12-05T08:43:27+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3800,
-        "likes": 0
-      }
-    },
-    {
-      "id": "96779101491a430111b6a51169528c2607cbc1629cf81c9452e8fd804e308f2c",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "LingSante-3.1-flash-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/LingSante-3.1-flash-GGUF，3,161 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/LingSante-3.1-flash-GGUF",
-      "publishedAt": "2026-12-05T08:42:53+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3161,
-        "likes": 1
-      }
-    },
-    {
-      "id": "ff349e62a6931a1c328e8725bb64b36a187b71cfaaedd332c05b4d1b924aedfa",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "summary": "MiniCPM5-15B-A2.5B，了解一下~",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515458.html",
-      "publishedAt": "2026-12-05T07:43:14+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "4613a45f5652122585ff944cb326fde3d22471a9ab068b4ca14ddae813b8b13a",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "今日云顶阵容TOP10｜合奏娑娜领跑，十套顶级阵容教学",
-      "summary": "UP主 云顶铲学家 · 1,988播放 · 14:48",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117732167130522",
-      "publishedAt": "2026-12-05T06:01:24+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "云顶铲学家",
-        "play": 1988,
-        "bvid": "BV1rNkaz7E4B",
-        "duration": "14:48"
-      }
-    },
-    {
-      "id": "201774e76f00a67ffe95370b2d3d54008b84944dcdc47630bd0a78251e78d819",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "【S19】音乐赛季环境，魔典及阵容推荐",
-      "summary": "UP主 金铲铲大星 · 455播放 · 2:56",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117732083244495",
-      "publishedAt": "2026-12-05T05:40:46+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "金铲铲大星",
-        "play": 455,
-        "bvid": "BV129khzREt4",
-        "duration": "2:56"
-      }
-    },
-    {
-      "id": "4708fb3e80413ad5c4a8672a5063fbd720f10124ea3c5e73664e8c835cd3bb73",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "鼓声暴起泽丽妥妥的海斗黑科技，拿到就是爽局！",
-      "summary": "UP主 英雄联盟--蛋妮维雅 · 3,035播放 · 1:52",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117732049686935",
-      "publishedAt": "2026-12-05T05:34:21+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "英雄联盟--蛋妮维雅",
-        "play": 3035,
-        "bvid": "BV1UDkhzoESr",
-        "duration": "1:52"
-      }
-    },
-    {
-      "id": "74d875d3870674b57c4a2afeb6d5a14c60fe052eb071952c6a0d7c27307f26ab",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "最新研究：失眠怕不是缺维D了",
-      "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515422.html",
-      "publishedAt": "2026-12-05T05:18:55+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "87c5fba71ecf614b36f89bb50f6ac69faa0fb2bb835ee48a0d024a1fbce1fc79",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Claude之父：黄仁勋是个贪婪的人",
-      "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515393.html",
-      "publishedAt": "2026-12-05T05:16:43+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "73939d89647f34c7983ec0b15dcfd79efce3cbbbaa6b506f9231b589f2a6cf05",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
-      "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515122.html",
-      "publishedAt": "2026-12-05T05:13:53+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
       ],
       "body": [],
       "points": [],
