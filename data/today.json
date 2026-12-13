@@ -1,9 +1,315 @@
 {
-  "generated_at": "2026-12-12T15:25:45.202103+00:00",
-  "date": "2026-12-12",
+  "generated_at": "2026-12-13T03:43:20.481584+00:00",
+  "date": "2026-12-13",
   "keep_days": 7,
-  "count": 375,
+  "count": 376,
   "items": [
+    {
+      "id": "e6e08811504377906d020b494743b3b475c01c43beb4d6cc9565ab1155558111",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen3.6-27B-Fable-Fusion-711-MTPLX-8bit：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 philipjohnbasile/Qwen3.6-27B-Fable-Fusion-711-MTPLX-8bit，177 下载，16 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/philipjohnbasile/Qwen3.6-27B-Fable-Fusion-711-MTPLX-8bit",
+      "publishedAt": "2026-12-13T03:42:04+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 177,
+        "likes": 16
+      }
+    },
+    {
+      "id": "627ffe81a20df52b73bfcd3e74b447845a779818e650e96137772be607c6f8a7",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "GLM-5.2-Demolition-q4a4-soul-MLX：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 philipjohnbasile/GLM-5.2-Demolition-q4a4-soul-MLX，425 下载，11 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/philipjohnbasile/GLM-5.2-Demolition-q4a4-soul-MLX",
+      "publishedAt": "2026-12-13T03:41:54+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 425,
+        "likes": 11
+      }
+    },
+    {
+      "id": "32c013df7292b13dc9b3af23cdcfd53bd8aac2e497ef62a8c2ee2e7bfd818abd",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "MiniCPM-V-4.7-35B-A3B-ROCmFP4-GGUF：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 kingjones777/MiniCPM-V-4.7-35B-A3B-ROCmFP4-GGUF，1,101 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/kingjones777/MiniCPM-V-4.7-35B-A3B-ROCmFP4-GGUF",
+      "publishedAt": "2026-12-13T03:31:07+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1101,
+        "likes": 0
+      }
+    },
+    {
+      "id": "9c15102de2d48704daa1a7a8a8788e19c5e4741f02cfc2a294419b7478e75ef6",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen3.8-27B-ROCmFP4-STRIX-MTP-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 kingjones777/Qwen3.8-27B-ROCmFP4-STRIX-MTP-GGUF，4,337 下载，42 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/kingjones777/Qwen3.8-27B-ROCmFP4-STRIX-MTP-GGUF",
+      "publishedAt": "2026-12-13T03:30:19+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 4337,
+        "likes": 42
+      }
+    },
+    {
+      "id": "aad3b37eeb68ce315fb7ee51000cf420ac5d3aa64b191363aa2f6e53b260101e",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Moon-Beam-3-35B-A3B-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 tablinum/Moon-Beam-3-35B-A3B-GGUF，18,406 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/tablinum/Moon-Beam-3-35B-A3B-GGUF",
+      "publishedAt": "2026-12-13T03:28:13+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 18406,
+        "likes": 0
+      }
+    },
+    {
+      "id": "b0185e9de6f1c1ded701647da1faf167a5bca55c3418e3d6cac494342c3d83ff",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Cue-Models-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 CueOrb/Cue-Models-GGUF，2,411 下载，2 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/CueOrb/Cue-Models-GGUF",
+      "publishedAt": "2026-12-13T03:25:38+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2411,
+        "likes": 2
+      }
+    },
+    {
+      "id": "ed1532608d443c8105a6f7a61f2ee1b065038b78f7e6c525bbccf98f829cdabd",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-35B-A3B-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 QUASAR-QAT/Qwen4-35B-A3B-GGUF，3,944 下载，34 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF",
+      "publishedAt": "2026-12-13T03:21:42+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3944,
+        "likes": 34
+      }
+    },
+    {
+      "id": "e169e6f068ed927417623dabe9cf437c2c6cfc74c1542b8761ef84d290dd4e12",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.13 录像",
+      "summary": "UP主 小叽播 · 5播放 · 153:14",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117775821445261",
+      "publishedAt": "2026-12-12T23:08:25+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 5,
+        "bvid": "BV1WvyMz4Eaq",
+        "duration": "153:14"
+      }
+    },
+    {
+      "id": "814d057d6a162ccf8ba2de1849809efb6a2f59427d9b408bcf7a184ee1b3f763",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "publishedAt": "2026-12-12T20:50:56+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "4c40b518328c4e49ba71a1cea900215c892c83ceb5f4e6108b37acfb71fe7f0c",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cybe",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "publishedAt": "2026-12-12T19:13:02+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "e310cafba792934599287258cc5111943d480401e631db11dc6736bb06ba0057",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concern",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "publishedAt": "2026-12-12T18:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "2661f827d738f90306c40e9748dd79258bea696ecefa8a7a88f2dc7834918bff",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "publishedAt": "2026-12-12T17:27:55+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "cbc57ce2e256a3fead566f8ebf9220d6a0d6a13305cd9fad4d50f311155b4f7d",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actual",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "publishedAt": "2026-12-12T17:24:57+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "b6a46eeea878c08f8c7f44f5827f03784a3a1d944f7a30e648c794dcf91a1937",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.13 录像",
+      "summary": "UP主 小叽播 · 20播放 · 300:5",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117774412153714",
+      "publishedAt": "2026-12-12T17:14:06+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 20,
+        "bvid": "BV1JiyPzgEV3",
+        "duration": "300:5"
+      }
+    },
     {
       "id": "62ac44f04a126fdd7aec577ae4217f11738c45ee54d3471e15e009db464359eb",
       "module": "ai",
@@ -304,6 +610,25 @@
       }
     },
     {
+      "id": "aaf058b2998f0400e0f0be0a0d8f4ba1ee932d90121d1fcd66f03623b7020aa9",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "summary": "纯代码Coding出有声视频",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516721.html",
+      "publishedAt": "2026-12-12T06:51:10+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
       "id": "59c80df352a119cb9eb0b4d5c5e478cf342433528673001f05700e234d148e48",
       "module": "ai",
       "seg": null,
@@ -442,6 +767,25 @@
       }
     },
     {
+      "id": "25554eb32b53cf5981e9bb7fd5867d87b4b3799339b5c3c527e72946a275b81a",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "summary": "机器人必须及时应对变化",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516713.html",
+      "publishedAt": "2026-12-12T04:21:43+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
       "id": "52751fdd8d19f02593bd60c94654b5b2737b58a8bdb237908eba4990d2057758",
       "module": "lol",
       "seg": "rift",
@@ -465,6 +809,44 @@
         "bvid": "BV1LBywzcER2",
         "duration": "6:40"
       }
+    },
+    {
+      "id": "cbeef58848fa2f2a478d8760c59d34de8ae38363d1af110e27a67c5792573462",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516705.html",
+      "publishedAt": "2026-12-12T02:52:20+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "2d91a3a44ad3c32d8638a1adb7dae7d9ba7b5f9d620eb39a3f1f2ac18c4610ba",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "summary": "把自家生态整闭环了…",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516677.html",
+      "publishedAt": "2026-12-12T02:40:24+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
     },
     {
       "id": "8d4c06519f43aef1e5a2dfcb6667e3be5d549e5905ac5c070d6bb3407f0ae37c",
@@ -8034,385 +8416,6 @@
       "tags": [
         "ai-news",
         "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "ca8e9bf8d08301283d4b208782a31c3f50e61a33d31b2b6ec4209d1b693f462f",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "用这种套路一级吊打所有英雄",
-      "summary": "UP主 LOL精彩时刻 · 2,206播放 · 1:2",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117737217072653",
-      "publishedAt": "2026-12-06T03:28:04+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 强化 套路"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "LOL精彩时刻",
-        "play": 2206,
-        "bvid": "BV1chCTz7EgK",
-        "duration": "1:2"
-      }
-    },
-    {
-      "id": "53de913396f034d823425e8db24418072e25ea93df99b1958b3a6a2de5f4eb27",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.06 录像",
-      "summary": "UP主 小叽播 · 4播放 · 129:11",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117736193661523",
-      "publishedAt": "2026-12-05T23:13:40+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 4,
-        "bvid": "BV1zGCKz6EPS",
-        "duration": "129:11"
-      }
-    },
-    {
-      "id": "fd0c01e74b8a5df86313af97fb24b8d77a157b06e43d3cfa3b73d44dd9ed5908",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologiz",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "publishedAt": "2026-12-05T22:46:47+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "8635cdf0e17f2bab3a0c69c9b7580a7dab6ec65a9c8caeb20eb1f99393e927cf",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal sec",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "publishedAt": "2026-12-05T20:22:40+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "af8dd82cae5e8c3531359bef298be0a42326794b6bddef00263615e6f868291a",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography tha",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "publishedAt": "2026-12-05T19:49:32+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "a936f4068e866e30b07395cdf2bff0b3b77a8ab5c57a16deb9fccb071891c4e2",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "rwkv-weights：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 HaloWang/rwkv-weights，3,159 下载，3 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/HaloWang/rwkv-weights",
-      "publishedAt": "2026-12-05T19:46:17+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3159,
-        "likes": 3
-      }
-    },
-    {
-      "id": "67659cf7715ddca3f5b7d45018f444b460ca9b3f2b35a3a622008d0edec36979",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "ComfyUI-Hand-Tie-Clips：image-to-video 模型更新",
-      "summary": "HuggingFace 主流 image-to-video 模型 sandpies/ComfyUI-Hand-Tie-Clips，129 下载，13 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/sandpies/ComfyUI-Hand-Tie-Clips",
-      "publishedAt": "2026-12-05T19:42:58+00:00",
-      "tags": [
-        "huggingface",
-        "image-to-video",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 129,
-        "likes": 13
-      }
-    },
-    {
-      "id": "3b5f6b7ab7e0bafcd42a6954d42919968857d75d904d95046c6b419719f4fd22",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-35B-A3B-S：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 trymirai/Qwen4-35B-A3B-S，432 下载，10 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/trymirai/Qwen4-35B-A3B-S",
-      "publishedAt": "2026-12-05T19:41:04+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 432,
-        "likes": 10
-      }
-    },
-    {
-      "id": "81d2bb180d91ee980c6ddf0f35c66e3b3231099cbb2be922c7481e3351b38651",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "bh-agentmujo-1-9b-8q：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 BH-Language-AI/bh-agentmujo-1-9b-8q，1,219 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/BH-Language-AI/bh-agentmujo-1-9b-8q",
-      "publishedAt": "2026-12-05T19:40:19+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1219,
-        "likes": 0
-      }
-    },
-    {
-      "id": "31d4d6abf187f1ebdf3112d7e988cfc583202eab45941ed28cd2ebcc2c8bbe84",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "bh-agentmujo-1-9b：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 BH-Language-AI/bh-agentmujo-1-9b，11,586 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/BH-Language-AI/bh-agentmujo-1-9b",
-      "publishedAt": "2026-12-05T19:40:16+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 11586,
-        "likes": 0
-      }
-    },
-    {
-      "id": "774b1360e65afe7677abefc4b96435939330524432a7b72e7a1c73973411999a",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "bh-agentmujo-1-4b：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 BH-Language-AI/bh-agentmujo-1-4b，1,392 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/BH-Language-AI/bh-agentmujo-1-4b",
-      "publishedAt": "2026-12-05T19:40:13+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1392,
-        "likes": 0
-      }
-    },
-    {
-      "id": "bb1fcc37c4cc91461631278a80bc4655427fa10ee7ffa2e13de0714c967d81f2",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "bh-agentmujo-1-2b：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 BH-Language-AI/bh-agentmujo-1-2b，1,531 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/BH-Language-AI/bh-agentmujo-1-2b",
-      "publishedAt": "2026-12-05T19:40:11+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1531,
-        "likes": 0
-      }
-    },
-    {
-      "id": "dcf0b1a9b8014a7e92b19e2d3427add4510b8f407605f334583569ae155e6482",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "bs-qwen35-9b-agent-nonthink-v08-gguf：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 BH-Language-AI/bs-qwen35-9b-agent-nonthink-v08-gguf，1,797 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/BH-Language-AI/bs-qwen35-9b-agent-nonthink-v08-gguf",
-      "publishedAt": "2026-12-05T19:40:02+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1797,
-        "likes": 0
-      }
-    },
-    {
-      "id": "6b33f93799a52dcfdfb99279f0691ed25578cce3c9579836235c4a5ec4e367e1",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "publishedAt": "2026-12-05T18:51:03+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "1e7c32cf91d611aa1348b29cb10f2fa3989fadd418a99b13aa16aeb541be7852",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "S19赛季初冲分3大T0阵容",
-      "summary": "UP主 云铲硬D安人 · 32播放 · 0:32",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117734918592686",
-      "publishedAt": "2026-12-05T17:41:34+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "云铲硬D安人",
-        "play": 32,
-        "bvid": "BV17XCPzvELy",
-        "duration": "0:32"
-      }
-    },
-    {
-      "id": "010c10038024b00635340c34a7b9fa04f84bf8c991d8de6de687ffb98be4e1dc",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.05 录像",
-      "summary": "UP主 小叽播 · 1播放 · 180:3",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117734767598205",
-      "publishedAt": "2026-12-05T17:10:17+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 1,
-        "bvid": "BV1JUCPzMEvp",
-        "duration": "180:3"
-      }
-    },
-    {
-      "id": "46da3858deda30b45601960d6d896a8f1bda729496cce5163a223dc6f19f2697",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Jensen Huang does not recall",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressio",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "publishedAt": "2026-12-05T16:45:11+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
       ],
       "body": [],
       "points": [],
