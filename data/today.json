@@ -1,9 +1,426 @@
 {
-  "generated_at": "2026-12-13T14:13:15.986159+00:00",
-  "date": "2026-12-13",
+  "generated_at": "2026-12-14T03:03:22.606216+00:00",
+  "date": "2026-12-14",
   "keep_days": 7,
-  "count": 372,
+  "count": 391,
   "items": [
+    {
+      "id": "eae4796106b6b7d59eb4fe2e4c0c9e53d61e74740316b24cf16b2f6a446d3d75",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "semsimula-ladder-live-owt-d384-l8-none-norc-nophi-sr2：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 dimitarpg13/semsimula-ladder-live-owt-d384-l8-none-norc-nophi-sr2，1,513 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/dimitarpg13/semsimula-ladder-live-owt-d384-l8-none-norc-nophi-sr2",
+      "publishedAt": "2026-12-14T02:59:56+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1513,
+        "likes": 0
+      }
+    },
+    {
+      "id": "e85b32f41ac4f73124812e760b7a46c9843d41565f071876fbffa28d90286894",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "ai-text-humanizer：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 wiltodelta/ai-text-humanizer，1,604 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/wiltodelta/ai-text-humanizer",
+      "publishedAt": "2026-12-14T02:58:46+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1604,
+        "likes": 1
+      }
+    },
+    {
+      "id": "01a3b7e41ea1c647828a9dfc047a20ba3cc1898c94aefc4e55a2fd980ef70186",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "raiw-text-rewriter-9b-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 wiltodelta/raiw-text-rewriter-9b-GGUF，1,790 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/wiltodelta/raiw-text-rewriter-9b-GGUF",
+      "publishedAt": "2026-12-14T02:58:19+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1790,
+        "likes": 0
+      }
+    },
+    {
+      "id": "643fe53a878645a5aeced3cf18cfc640a9535029a93b7791f506e1e522c28841",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen3.6-27B-MTPLX-Optimized-Speed-V2：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 Youssofal/Qwen3.6-27B-MTPLX-Optimized-Speed-V2，1,688 下载，13 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Youssofal/Qwen3.6-27B-MTPLX-Optimized-Speed-V2",
+      "publishedAt": "2026-12-14T02:56:43+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1688,
+        "likes": 13
+      }
+    },
+    {
+      "id": "c81d27107765d79309e56e07766e307fc72bd829da605b6f6ec70ccbf97f8377",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "semsimula-ladder-live-owt-d384-l4-none：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 dimitarpg13/semsimula-ladder-live-owt-d384-l4-none，1,130 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/dimitarpg13/semsimula-ladder-live-owt-d384-l4-none",
+      "publishedAt": "2026-12-14T02:56:25+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1130,
+        "likes": 0
+      }
+    },
+    {
+      "id": "f5cce82c6b6322c04a6e829d12890421e28f054444fb89d53ecdbb99d21b8cc5",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "semsimula-ladder-live-owt-d384-l2-none：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 dimitarpg13/semsimula-ladder-live-owt-d384-l2-none，1,068 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/dimitarpg13/semsimula-ladder-live-owt-d384-l2-none",
+      "publishedAt": "2026-12-14T02:56:25+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1068,
+        "likes": 0
+      }
+    },
+    {
+      "id": "c76f24ab3f7907c216505dee757bfb63ad172defdf3762831f540b17b9408f7e",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Gemma-4-31B-JP-VanillaChan-v3-GGUF：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 mradermacher/Gemma-4-31B-JP-VanillaChan-v3-GGUF，2,270 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/mradermacher/Gemma-4-31B-JP-VanillaChan-v3-GGUF",
+      "publishedAt": "2026-12-14T02:56:24+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2270,
+        "likes": 0
+      }
+    },
+    {
+      "id": "84011b2295bd5661349e468ea4f5e542fd8ca4a8105f52445ed362de485afc4a",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-33B-A3B-Pruned-Uncensored-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 barozp/Qwen4-33B-A3B-Pruned-Uncensored-GGUF，9,932 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/barozp/Qwen4-33B-A3B-Pruned-Uncensored-GGUF",
+      "publishedAt": "2026-12-14T02:56:11+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 9932,
+        "likes": 1
+      }
+    },
+    {
+      "id": "12c9eb381f7db50c2f5df1f6875c7e9a8f200fc9ac278f5be99681071a7ea6bb",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-31B-A3B-Pruned-Uncensored-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 barozp/Qwen4-31B-A3B-Pruned-Uncensored-GGUF，3,798 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/barozp/Qwen4-31B-A3B-Pruned-Uncensored-GGUF",
+      "publishedAt": "2026-12-14T02:56:04+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3798,
+        "likes": 0
+      }
+    },
+    {
+      "id": "f1ff1399d25ac44566e6bd6819fff1d0f1a917d7ff3f04bbe089efac4c31bf87",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-29B-A3B-Pruned-Uncensored-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 barozp/Qwen4-29B-A3B-Pruned-Uncensored-GGUF，2,555 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/barozp/Qwen4-29B-A3B-Pruned-Uncensored-GGUF",
+      "publishedAt": "2026-12-14T02:55:55+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2555,
+        "likes": 0
+      }
+    },
+    {
+      "id": "ab476c9ba0dbf3afbbfe0d6be5cd51c7cb4e96fe87e700497aa3fce6deb59c70",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "FahadPrimeX-HexaQwen4-28B-A3B-i1-GGUF：reinforcement-learning 模型更新",
+      "summary": "HuggingFace 主流 reinforcement-learning 模型 mradermacher/FahadPrimeX-HexaQwen4-28B-A3B-i1-GGUF，1,968 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/mradermacher/FahadPrimeX-HexaQwen4-28B-A3B-i1-GGUF",
+      "publishedAt": "2026-12-14T02:55:30+00:00",
+      "tags": [
+        "huggingface",
+        "reinforcement-learning",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1968,
+        "likes": 0
+      }
+    },
+    {
+      "id": "7884468e983ccd91ed7081d9c523c11343ff20d8a14ab085acd9ce1448d80b04",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.14 录像",
+      "summary": "UP主 小叽播 · 2播放 · 161:21",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117781492211472",
+      "publishedAt": "2026-12-13T23:08:00+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 2,
+        "bvid": "BV1CwCSzTEpU",
+        "duration": "161:21"
+      }
+    },
+    {
+      "id": "369c97fb87ebf270227ad27cd36528bc35961a740d1eaf67f4213f5c1901823d",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "publishedAt": "2026-12-13T21:51:05+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "343e7e8c6bce691645cb029a4fbcb82e56abd41c0549c07b4d8fa088bd1e9c60",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Claude users’ biggest request is AI safety",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the c",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "publishedAt": "2026-12-13T19:33:17+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "eef9f2c9d8df8fc37a094440231cd7bd1bef80f78ecfa047c8385f160171c954",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.14 录像",
+      "summary": "UP主 小叽播 · 12播放 · 297:41",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117780066077365",
+      "publishedAt": "2026-12-13T17:10:04+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 12,
+        "bvid": "BV1z4CUzcEWZ",
+        "duration": "297:41"
+      }
+    },
+    {
+      "id": "8fb62d99f724357f890eef6e086b1231e3d00b2224298153bee0dcdfdfe71afa",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "publishedAt": "2026-12-13T16:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "fba228af2d187befe92084f46ba815abe40a8a48f6ba2830b6cd4fdf5d9e572b",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "publishedAt": "2026-12-13T15:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "45bc13780ef102e276c34cb8c3b12244b9f74ba02ff0a26007a2519c78817176",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "summary": "如何组织智能成为关键命题",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516918.html",
+      "publishedAt": "2026-12-13T14:40:54+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "f4539d88aaa22f239a96a0e3adf6efe40bc8db72775c3216b0fe2742e4705c08",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "summary": "量子计算将以“双指数规律”增长",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516805.html",
+      "publishedAt": "2026-12-13T14:35:32+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "b5be827972306289f4c8cc748f984db4f356b6c74a057f330a6c65269c52a115",
       "module": "ai",
@@ -122,6 +539,69 @@
       }
     },
     {
+      "id": "70e5486b7923f1f13ad2df50ced0eef0c90c606bf47ce257d8e62b3410944fd5",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "【版本强势】5钢编舞永恩厄斐琉斯 爆杀各路赌狗阵容【金铲铲之战】【云顶之弈】【s19】",
+      "summary": "UP主 珊璞_唻唻 · 1,489播放 · 2:12",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117778673572575",
+      "publishedAt": "2026-12-13T11:09:33+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "珊璞_唻唻",
+        "play": 1489,
+        "bvid": "BV1QRCCziEkC",
+        "duration": "2:12"
+      }
+    },
+    {
+      "id": "5ec6b489ecb47a5a3ee11e5ce06dbb857361c4767bf7060a2813b56224b99f3f",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516849.html",
+      "publishedAt": "2026-12-13T06:52:53+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "30ac4ddedb8aab1b983f0b5c0b79e335d950460bda94d65568554c3f0fdee07b",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516837.html",
+      "publishedAt": "2026-12-13T06:30:06+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
       "id": "e439a7903dfe4597ae48bed0059663bc354800cc7580dbd3734e89dfc68b5a9c",
       "module": "lol",
       "seg": "tft",
@@ -145,6 +625,63 @@
         "bvid": "BV19TCCzzEfa",
         "duration": "1:16"
       }
+    },
+    {
+      "id": "77bd657cd091d0481fed02b56a17256bab776cf1cdbabaddecb397ecd21a3cd3",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "summary": "“AI时代的奈飞正在冉冉升起”",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516815.html",
+      "publishedAt": "2026-12-13T04:00:17+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "4ef38dee5692a06c514c5457187c609ad3d995ba67c62c04bffde350db7a8049",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "summary": "数学家已验证",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516751.html",
+      "publishedAt": "2026-12-13T03:54:26+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "44beda82053cf4768893606f390002c6ce2eb2b8ced8824047d1a4479270f3a8",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "summary": "奥特曼：OpenAI彻底回来了",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/516739.html",
+      "publishedAt": "2026-12-13T03:52:06+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
     },
     {
       "id": "e6e08811504377906d020b494743b3b475c01c43beb4d6cc9565ab1155558111",
@@ -1715,6 +2252,279 @@
       }
     },
     {
+      "id": "7372018b1d113cc0ffa858d4086eacfaa941fcac0a01c5a55bfc855f02f92c35",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Probe-Free Structure-Preserving Secure Aggregation with Dual-Sided Error Feedback for Heterogeneous Federated LoRA",
+      "summary": "Probe-Free Structure-Preserving Secure Aggregation with Dual-Sided Error Feedback for Heterogeneous Federated LoRA。作者：Sh",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17976v1",
+      "publishedAt": "2026-12-11T04:48:01+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Single-invocation, fixed-width additive secure aggregation (SecAgg) imposes an observability boundary on heterogeneous-rank federated LoRA: which product-space updates can be measured linearly without exposing client ranks, and when can omitted directions re-enter the global adapter? Factor averaging incurs bilinear cross-client errors, pre-product masking leaves non-canceling cross-terms, two-stage sketches abort under inter-stage dropout, and oblique sketches amplify low-bit noise via pseudoinverses. We propose \\method{}, pairing a static frozen-tail Common Function Origin (\\cfodelta{}) with orthonormal tangent aggregation and dual-sided error feedback in one SecAgg call. Truncated-SVD alignment bounds sub- and equal-rank normal residuals by $O(H^2η_{\\mathrm{loc}}^2)$ while super-rank slots admit first-order normal innovation. On regular rounds after bootstrap, clients upload orthonormal tangent projections at $1.00\\times$ the rank-$k$ interface with unit fixed-basis perturbation gain ($κ{=}1.0$, zero inversion), while private normal caches and a server truncation buffer carry omitted directions across rounds. We prove full-participation conservation and partial-participation drift, a fixed-width linear observability bound ($\\le k^2$ normal dimensions) with an unobservable kernel trajectory and conditional $L$-step release contraction, and conditional Riemannian tangent stationarity under idealized local SGD. Experiments on Qwen2.5-1.5B, OpenChat-3.5-7B, and native Flower \\texttt{SecAgg+} verify competitive utility at lower SecAgg upload, matched $8$-bit accuracy at $61\\%$ less upload than shrunk sketches, and stronger dropout resilience."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Shuai Wang, Zuobin Ying, Youliang Tian et al.",
+        "categories": [
+          "cs.CR",
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "375b43db7a97fa0bf5a0086d080dcd5b34620939f5acabcc1bd64c45940a3c52",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "A Conditional Diffusion-based Model with Adaptive Transformation Fields for Probabilistic Forecasting",
+      "summary": "A Conditional Diffusion-based Model with Adaptive Transformation Fields for Probabilistic Forecasting。作者：Jiawei Guo, Men",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17974v1",
+      "publishedAt": "2026-12-11T04:40:28+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Probabilistic forecasting of spatial fields and temporal trajectories requires modeling not only marginal predictive distributions but also the cross-dimensional dependence among outcomes. However, existing forecasting models often provide limited flexibility in combining information across these dimensions, making it difficult to explicitly characterize their interactions. To address this challenge, we propose Adaptive Transformation Fields (ATF), which integrates input-dependent transformations into conditional diffusion models for probabilistic forecasting. ATF supports additive aggregation of individual corrections and their compositional integration through residual transformations, enabling the representation of higher-order interactions. The proposed framework is evaluated through two real-world case studies: weather forecasting on the ERA5 dataset and traffic forecasting on the METR-LA dataset. Benchmark results show that ATF improves marginal and joint probabilistic forecasting scores over conventional diffusion baselines in both applications, highlighting the value of adaptive transformations for structured probabilistic forecasting."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Jiawei Guo, Meng Zhao",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "222692ef2a2910ffcb77a94da301b0d4f8667e1841559bc3aa9d4aab26b01de0",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Learning to Revise When Updates Arrive Mid-Reasoning",
+      "summary": "Learning to Revise When Updates Arrive Mid-Reasoning。作者：Kaiwen Zhong, Yuchen Gao, Yilun Hua。摘要：Users often update the de",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17973v1",
+      "publishedAt": "2026-12-11T04:36:51+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Users often update the details of a request while a model is in the middle of producing a reasoning trace to solve it. An update can invalidate parts of the reasoning the model has already done, requiring it to reflect what has changed while preserving what remains correct. Recent work shows that such interruptions and request updates substantially degrade model performance, even though the model can solve the updated request if it is given upfront. We extend the prior work's evaluation with new protocols for in-depth analysis and present a method to improve this ability through training. Our training uses an automated pipeline to synthesize training data, where a model needs to revise the parts of its reasoning invalidated by information updates while preserving the useful content of the reasoning. We then design reinforcement learning rewards to separately credit such revision and preservation. Our training brings significant and generalizable improvement to the model's robustness to updates, with accuracy gains of 4.1-8.6 percentage points on new datasets outside of the training domain."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Kaiwen Zhong, Yuchen Gao, Yilun Hua",
+        "categories": [
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "51b28b03195b8379dfa540864bcf30848c2f3411dc29b2292b79a12369411967",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Removing Position Bias in Decision Models",
+      "summary": "Removing Position Bias in Decision Models。作者：Delip Rao, Chris Callison-Burch。摘要：Decision models return a probability for",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17970v1",
+      "publishedAt": "2026-12-11T04:32:38+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Decision models return a probability for each option in one forward pass, which makes them cheap judges and classifiers. On the 600 multiple-choice questions in the test split of the typed-decisions benchmark, cyclic shifts of the options changed about 10% to 41% of the answers of 4 of 5 deployed models. An accuracy measured at one ordering therefore need not hold at another, and removing the dependence by averaging over orderings takes dozens of passes per question. On attention-only transformers, scoring each option in its own masked branch of a shared prefix removes this dependence in one pass. In the hybrid model Qwen3.5, however, 3 of every 4 blocks are Gated DeltaNet (GDN) layers, whose recurrent state the attention mask does not reach. We introduce Rev, decision models fine-tuned from Qwen3.5. Rev places the options and questions of a request in one prefix trie but runs the GDN layers along each option's path from a fresh state, so in exact arithmetic no option's score depends on the others. We also ran Rev with the attention mask alone, an execution it was not trained under, and reordered only each question's own options. Counting the 400 multiple-choice questions that no other multiple-choice question precedes in the trie, the 4B model changed its answer on at least 189 and the 27B model on at least 126. That is about as often as matched-size models that read all options in one input, or more. With isolated GDN state, each Rev model changed 1 of those 400 answers. For the 4B model, the trie needed about 7 times fewer forward FLOPs than one input per option. With a canonical packing order and one nondeterministic kernel replaced, both Rev models returned bit-identical bf16 probabilities under every ordering on B200 GPUs with one software stack. Option-order invariance by construction is thus practical on hybrid architectures if prefix sharing also isolates the recurrent state."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Delip Rao, Chris Callison-Burch",
+        "categories": [
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "5e449c627982f16df2adda1c5303a259083dca1b5b06284bbbb50121dd52052a",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
+      "summary": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation。作者：Anqi Zou, Yu Wang,",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17965v1",
+      "publishedAt": "2026-12-11T04:27:55+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Scientific characterization relies heavily on expert operators to interpret intermediate measurements, adjust acquisition parameters, and coordinate complex instrument workflows. Although recent advances in multimodal foundation models and computer-use agents have enabled automated instrument operation, existing approaches often focus on predefined procedures or interface-level actions, with limited integration of scientific-data interpretation and adaptive acquisition decisions. To address these challenges, we present AuraID 2.0, a multimodal agentic framework for autonomous scientific characterization that integrates scientific-data understanding, parameter recommendation, workflow management, and instrument execution within a unified closed-loop architecture. By continuously interpreting acquired images and spectra, AuraID 2.0 evaluates measurement quality, identifies regions of interest, and dynamically determines subsequent acquisition actions through computer-use agents or programmatic instrument interfaces. The framework supports diverse characterization workflows, including scanning electron microscopy (SEM) target localization and focusing, micro-computed tomography (micro-CT) specimen centering, transmission electron microscopy (TEM/STEM) particle tracking and energy-dispersive X-ray spectroscopy (EDS) acquisition, and X-ray diffraction (XRD) analysis-guided rescanning. Representative experiments demonstrate the feasibility of integrating scientific interpretation with adaptive instrument control across heterogeneous characterization platforms. These results demonstrate the practical potential of transitioning scientific instrument automation from predefined execution toward data-driven, adaptive characterization, providing a foundation for more autonomous and transferable scientific experimentation."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Anqi Zou, Yu Wang, Ben Fei et al.",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "26d25f2cae6450239c9edfb704c7aa6e8df24dfb911e247c137ea7a30ca3d644",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Distinguishing Public and Private Routes in Latent Planning",
+      "summary": "Distinguishing Public and Private Routes in Latent Planning。作者：Anthony J. DeCostanzo, Jeffrey Seely, Lorenzo Fontolan。摘要",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17960v1",
+      "publishedAt": "2026-12-11T04:20:07+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Interventions on a language model's internal state can change later output by changing an intermediate token that the model then reads. A future-token effect therefore does not establish that influence persists internally after the intermediate token is fixed. We introduce a six-cell intervention assay and a four-stage causal-validity ladder to distinguish this public route from private influence that survives token control. In occupation completion, planning nodes selected using noun-related criteria without requiring an article effect in Qwen3 4B-14B act predominantly through the generated article: under a policy conditioned on a/an, article-policy changes reproduce 82-94% of their pooled effect on the planned noun's first-token log probability. An attribution-selected feature set in Gemma 3 270M provides an extreme case: article replay reproduces the intervention's top noun on 20/20 held-out prompts, and restoring the baseline article rescues the baseline noun on 20/20. Private influence remains available: targeted patches move nouns with the article fixed in Gemma 3 270M-27B and Qwen3 8B-32B. A size-normalized assay finds greater private capacity at larger sizes without a consistent decline in public share. In constructed steering vectors, removing a small article-sensitive component largely removes the public shift while preserving private efficacy. Public effects factor into article-policy movement and the difference between continuation branches, explaining amplification near tested article decision boundaries. These results distinguish private capacity from the route an intervention uses and motivate replay, rescue, and fixed-output controls for claims about latent plans."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Anthony J. DeCostanzo, Jeffrey Seely, Lorenzo Fontolan",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "4d7f203c1ef95826eaa44a89b4f27bf91af1805b022d0e8f85c11ebbf6d662d5",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "FragBART: fragment-masked denoising for molecular generation with SAFE",
+      "summary": "FragBART: fragment-masked denoising for molecular generation with SAFE。作者：Ajay MNV Penmatsa, Neerav Kaushal。摘要：Chemical",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17958v1",
+      "publishedAt": "2026-12-11T04:19:23+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Chemical language models for molecular generation have largely relied on atom-level string representations, while fragment-aware models remain comparatively limited. Here we introduce FragBART, to our knowledge the first encoder-decoder molecular generator pretrained on Sequential Attachment-based Fragment Embedding (SAFE) strings using whole chemical fragments as the masking unit of a denoising objective. Across 75 models spanning 25 corruption settings, we show that unconditional generation depends critically on exposing the model to fully masked encoder inputs during training: without this exposure, raw Frechet ChemNet Distance (FCD) is 15- to 84-fold worse. Under a shared evaluation protocol, FragBART reproduces 61% fewer training molecules and yields 21% more genuinely novel molecules than a SAFE decoder-only model trained on identical data, with no detectable difference in raw FCD after correction for multiple comparisons. However, direct reconstruction experiments reveal that the fragment-level objective does not produce strong fragment-level competence. Withheld fragments are recovered only 5-19% of the time, approximately twice a cross-molecule permutation baseline, while complete molecules are almost never reconstructed and validity increases as more of the input is masked. These results indicate that fragment-masked denoising primarily learns a prior over whole molecules rather than a reliable fragment-infilling capability. More broadly, they show that a chemically meaningful denoising objective does not necessarily produce the chemically meaningful capability it appears to train."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Ajay MNV Penmatsa, Neerav Kaushal",
+        "categories": [
+          "cs.LG",
+          "cs.CE",
+          "cs.CL",
+          "q-bio.BM",
+          "q-bio.QM"
+        ]
+      }
+    },
+    {
+      "id": "f96cd43a922f2e32f096ee644aa2b5e24d9bf1ad5170f8860c0dbd169b0bb425",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection",
+      "summary": "TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection。作者：Ruofan Liu, Yun Lin, Jin Song Dong。摘要：",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17952v1",
+      "publishedAt": "2026-12-11T04:13:24+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and policy-based defenses fix the plan or the rules before any data is read, so they block the values and steps that data-dependent tasks need. Alignment-based defenses let the run change, but rely on a model that reads the attacker's text to decide whether each call fits the task.   We propose TOAST, which reformulates IPI defense as online trust inference over a compiled security requirement. It builds on two insights. Trust follows who can write the data rather than what it says, and the user request fixes the preconditions of its actions before the values are known. (i) Requirement compilation turns the request, before any tool output is read, into a security requirement in a domain-specific language. (ii) Trust propagation infers the trust of each part of a tool output from the tool spec, and lets only trusted parts refine the requirement. (iii) A security harness checks every state-changing call against the current requirement and returns feedback on violations, so the agent can revise it. No model reads untrusted content when deciding whether a call may run. We evaluate TOAST on AgentDojo and AgentDyn with four agent models, under the important instructions attack, the tool knowledge attack, and adaptive attacks, against six system-level and four prompt-level defenses. On AgentDyn, TOAST retains at least 86% of the undefended agent's utility under attack and lowers the attack success rate from 21.1-44.6% to at most 3.6%, comparable to the most secure baselines. There, its utility under attack exceeds that of the strongest system-level defense on every model, by up to 43.5 points, at a comparable runtime cost."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Ruofan Liu, Yun Lin, Jin Song Dong",
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "8f849a1d8fdc2e6a173312158cd561e00c69e281ec324f310a08cb49a724de9f",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates",
+      "summary": "Anchor-Based Factor Alignment for Transfer Learning with Heterogeneous Covariates。作者：Yuwen Long, Yin Xia。摘要：We study tra",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17949v1",
+      "publishedAt": "2026-12-11T04:07:53+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "We study transfer learning under multi-source factor models in which high-dimensional covariates may differ in both dimension and meaning across datasets. Although the underlying factors may share a common coordinate system, their separately estimated counterparts generally do not, which can hinder the learning of a shared nonlinear representation. We propose \\textbf{A}nchor-based \\textbf{F}actor \\textbf{A}lignment for \\textbf{T}ransfer \\textbf{L}earning (AFA-TL). Using anchor features whose loadings are approximately shared across datasets, we align factors estimated by principal component analysis while correcting sparse loading deviations. We then use deep ReLU networks to learn a shared nonlinear representation from the aligned source factors and combine it with the aligned target factors to predict responses when target labels are scarce. We establish uniform bounds on alignment error relative to a common invertible transformation and show that unaligned factors can incur persistent approximation error within the shared representation model, even with unlimited source labels. Under source diversity and distributional coverage conditions, we derive non-asymptotic bounds on target prediction error and obtain explicit convergence rates under hierarchical composition regularity. These rates identify conditions under which source data yield a better convergence bound than target-only learning. We further establish matching minimax bounds up to logarithmic factors in a shared-signal model. Simulations demonstrate improvements in factor alignment and target prediction, while an application to the Communities and Crime data illustrates the benefits of AFA-TL with limited target labels."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Yuwen Long, Yin Xia",
+        "categories": [
+          "stat.ML",
+          "cs.LG",
+          "stat.ME"
+        ]
+      }
+    },
+    {
+      "id": "030b2ec3dd2482e73cef2326f07ef7db70b1be9b13330dccb1ad7082da46f68d",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems",
+      "summary": "Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entro",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17946v1",
+      "publishedAt": "2026-12-11T04:00:06+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "During long-horizon LLM text generation with growing key-value (KV) contexts, decoding dynamics often degrade into repetition. Inspired by Lenia, Semantic Lenia steers logits via closed-loop unimodal feedback combining target attraction with an upper repulsive ceiling. We study its dynamics in three stages. First, in single-prompt runs up to 800 tokens on Llama-3.1-8B (FP16) and Llama-3.1-70B (4-bit NF4), normalized terminal attention entropy declined in 70B while both models showed intermittent Fisher sensitivity drops (autoregressive senescence). Repulsive ceilings delayed long-window 4-gram repetition by 3.0x-5.5x and lowered common-horizon median statistical inertia in 3/6 seed-42 comparisons, whereas excess repulsion caused alternation and late repeats persisted. Second, on a 3-role autonomous field decoupled from KV-cache growth, interval arithmetic certifies a chaotic horseshoe (topological entropy >= ln 2), whereas removing repulsion forces fixed-point convergence. Under fixed-context BF16 recurrence (16 seeds, two tasks), repulsion raised field perturbation growth and upper-tail twin separation without significantly raising late-mean separation; an exact real-valued coupled model certifies a compact forward-invariant subsystem with topological entropy >= ln 2. Third, a one-step heuristic reproduces the upward shift of required coupling strength in 70B and points to intermediate-layer residual control."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Yoshihiko Kayama, Kojiro Hata",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.LG",
+          "nlin.CD"
+        ]
+      }
+    },
+    {
       "id": "1afe3b3a3c6fb121c6e97ffbc7b6cd11384f107a247712267fed3e605ffd18d4",
       "module": "lol",
       "seg": "tft",
@@ -1740,6 +2550,114 @@
       }
     },
     {
+      "id": "c175fba5e84b9366842c8127d4e16b43aedf5209a0fc0fc43f0e2c78359ab779",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective",
+      "summary": "When Does Row Normalization Help Spectral Gradient Descent? A Statistical Perspective。作者：Guillaume Braun, Ichiro Hashimo",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17944v1",
+      "publishedAt": "2026-12-11T03:57:23+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Spectral gradient descent (SpecGD), an idealized version of the Muon optimizer, promotes spectrally balanced updates. However, their row norms can remain highly unequal, allowing a few neurons to dominate the update. This has motivated the addition of row normalization after polar decomposition, whose statistical consequences remain poorly understood. We investigate the effect of row normalization on SpecGD in a binary classification model with matrix-valued inputs, anisotropic noise, and corrupted labels. Comparing gradient descent and spectral gradient descent, with and without row normalization, we characterize the implicit biases of all four algorithms and derive effective signal-to-noise ratios that yield sufficient conditions for benign and catastrophic overfitting. Our results show that spectral normalization can improve generalization when the signal aligns with low-variance columns, whereas row normalization can be beneficial when the signal aligns with low-variance rows. Their combination can exploit both effects, but either normalization may also degrade generalization when the signal aligns with high-variance directions."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Guillaume Braun, Ichiro Hashimoto, Masaaki Imaizumi",
+        "categories": [
+          "stat.ML",
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "41f2159e5c981de61053415e3b4370c676918ba1e09988fe94785e83c7a99c4a",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits",
+      "summary": "Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits。作者：Gennaro De Luca。摘要：Classica",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17940v1",
+      "publishedAt": "2026-12-11T03:51:39+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Classically trained Instantaneous Quantum Polynomial (IQP) Quantum Circuit Born Machines (QCBMs) are scalable to large qubit counts during training, but hardware noise corrupts sampled bitstrings on noisy quantum processors, with standard expectation value and readout noise mitigators failing to effectively recover clean multi-qubit samples. This work introduces Anchored Block Gibbs (ABG) denoising, a training-free post-processing methodology that projects noisy Quantum Processing Unit (QPU) bitstrings onto a block factorized Boltzmann distribution while matching classically tractable IQP moments. For block size $|b|$, exact $2^{|b|}$ intra-block marginalization is performed to accelerate Markov Chain Monte Carlo (MCMC) mixing, while a closed-form least squares depolarizing estimator ($\\hatα_{\\mathrm{LS}}$) adaptively anchors the surrogate to empirical QPU block marginals. Experiments were run on ibm_fez, scaling from $25$ to $150$ qubits and up to $1320$ $CZ$ gates, achieving up to $4.3\\times$ lower $6$-qubit marginal total variation distance (TVD), up to $8\\times$ faster block sampling runtime, and up to $117\\times$ lower $\\mathrm{MMD}^2$ on trained IQP QCBMs."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Gennaro De Luca",
+        "categories": [
+          "quant-ph",
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "0d36eab9184af5ca355d6243ff2de5bc776b3bf5c3f850c092ef9cf29e8a6c5b",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation",
+      "summary": "MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation。作者",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17933v1",
+      "publishedAt": "2026-12-11T03:45:24+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "The strongest reasoning models are served as black boxes that expose neither token probabilities nor their chains of thought, so distilling them usually means fine-tuning a student on text it did not generate. For a student that already thinks step by step, off-policy imitation disrupts its reasoning process, whereas on-policy self-distillation (OPSD) conditions on a full solution that lies far from the student's own failed attempt. We propose MinCPSD, which turns the black-box teacher into a trajectory-level diagnostician. Reading a failed student chain, the teacher locates where reasoning derails (the earliest wrong step for a calculation error, or the earliest commitment to a dead-end approach for an approach error) and writes a few sentences of non-spoiling guidance. A frozen copy of the student conditioned on this guidance, calibrated against a same-problem placebo note to strip prompt-induced shifts, serves as the self-teacher on unguided rollouts. On AIME and HMMT problems where Qwen3-4B with thinking fails all four unforced runs, one round raises pass@4 from 2 (via forced answering) to 13 of 41 (6 to 14 for Qwen3-8B), while SFT collapses and full-solution OPSD reaches 5 and 11 of 41; further rounds reach up to 17 and 20 of 41, and MinCPSD leads in three of four LiveCodeBench settings. Code: https://github.com/jimmylihui/MinCPSD"
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Jiahui Li, Chenxu Zhang, Jin Lu et al.",
+        "categories": [
+          "cs.LG",
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "f8d4951ea8de772385f6f890fcd364b17b12e2fff7baabb84282a1ff3226928b",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "HiBranch: Hierarchical Implicit Representations for Anatomical Tree Modeling",
+      "summary": "HiBranch: Hierarchical Implicit Representations for Anatomical Tree Modeling。作者：Ruochong Lin, Ruizhi Liu, Yihao Qiu et a",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17931v1",
+      "publishedAt": "2026-12-11T03:41:32+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Compact representations of anatomical trees must preserve thin branches and luminal detail while keeping their structural variables accessible for generation and control. We introduce HiBranch, a hierarchical implicit neural representation that aligns topology, geometric curves, and continuous surface codes through a common branch index. A shared geometry-supported decoder expands short branch codes into local implicit fields and blends them into a continuous surface. This branch alignment gives each surface code an explicit anatomical association, allowing specified or observed branches to define conditions for modeling the remaining structure. The same state supports encoding from observations and anatomy-class-conditioned sampling. Retaining specified variables enables hierarchical and attribute control; observed branches and known truncation interfaces condition subtree completion. We evaluate HiBranch on 6,558 segmented structure records from 14 data sources spanning seven anatomy types. On 1,349 Test structures, HiBranch achieves 93.13% DSC and 98.98% clDice, capturing luminal surfaces while preserving thin branching structures. Further experiments show broad reference-shape coverage in generation, controllable anatomical variation, and improved missing-branch recovery over nearest-neighbor retrieval. These results support branch alignment as a common interface for compact reconstruction and conditional modeling of tubular anatomy."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Ruochong Lin, Ruizhi Liu, Yihao Qiu et al.",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    },
+    {
       "id": "b799c893b9a20dbea114effd62b0765c4ef5e77a9f7ff93d3fe6848b42f850c0",
       "module": "lol",
       "seg": "tft",
@@ -1762,6 +2680,32 @@
         "play": 662,
         "bvid": "BV1nACsz8ENd",
         "duration": "1:27"
+      }
+    },
+    {
+      "id": "a65d79b87200ea815ff5ef5cb662e52d0ba2cd59472706f77cf4a020b5e5c5a1",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems",
+      "summary": "FABLoc: Forward Alarm Triggering and Backward Error Localization for Online Auditing of Multi-Agent Systems。作者：Taiyu Zhu",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.17924v1",
+      "publishedAt": "2026-12-11T03:29:53+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Multi-agent systems solve complex tasks through sustained interaction, yet local errors can propagate through execution and ultimately cause task failure. Most prior work relies on post-hoc failure attribution using complete trajectories, thereby preventing failures from being detected during execution. Recent studies have begun to audit trajectories online during execution. With only a growing prefix available, evidence revealing a decisive error may not emerge until later steps. Existing online approaches to general task failures either identify the alarmed step as the error or return alarm and localization in a single prediction, leaving their temporal gap implicit. To address this gap, we propose FABLoc, a coupled two-stage framework that decomposes online auditing into forward alarm triggering and backward error localization. Based on step representations from a frozen text encoder, the forward stage compares each observed state with its normal prediction and models the first alarm from the increase in evidence over its preceding maximum. The backward stage matches observed deviations to candidate states in the prefix and selectively aggregates their support to localize the decisive error. Selective gradient coupling allows localization supervision to refine the representations used for alarm triggering. On AFTraj-2K, FABLoc improves Exact-F1 by 7.89 points and reduces ASS by about 51% over AgentForesight-7B, while achieving an auditing latency of 0.0147 s/step. It also achieves the best performance on Who&When."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Taiyu Zhu, Yifan Wu, Weilin Jin et al.",
+        "categories": [
+          "cs.AI"
+        ]
       }
     },
     {
@@ -7871,471 +8815,6 @@
         "play": 723,
         "bvid": "BV1KskUzzEyZ",
         "duration": "3:30"
-      }
-    },
-    {
-      "id": "cc676a6d0ca1c8acffdbb3d5beaf6c2193e4680ac6921059ec5b8468361427d8",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "白送核心C位+主T，S19新赛季必学强势阵容，一分钟学会「主宰薇恩」【金铲铲之战】【云顶之弈】孤溟S19棱彩音乐盛典",
-      "summary": "UP主 孤溟丶 · 2,189播放 · 1:43",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117742518668110",
-      "publishedAt": "2026-12-07T01:52:32+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "孤溟丶",
-        "play": 2189,
-        "bvid": "BV16qkUz8EAA",
-        "duration": "1:43"
-      }
-    },
-    {
-      "id": "3378a09839b550c4eafa8c11b957059675442a26695c23ed2941547d93c6a51e",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Harness Adapters for All, Now!",
-      "summary": "",
-      "source": "HuggingFace Blog",
-      "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
-      "publishedAt": "2026-12-07T00:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "HuggingFace Blog"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "3612501f4d1cca79e0100632e7b7036616dcecc32f74eec668c551aea11aea09",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.07 录像",
-      "summary": "UP主 小叽播 · 2播放 · 71:53",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117741847577800",
-      "publishedAt": "2026-12-06T23:09:17+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 2,
-        "bvid": "BV1XoCVzXEH8",
-        "duration": "71:53"
-      }
-    },
-    {
-      "id": "d0ec76f4c79b10b15558d5aefd6a2ff0e6bf0ed6e5dc81c6b65955284fd01e0c",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "publishedAt": "2026-12-06T21:42:49+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "f96459951986642b7f11e213342861ff6aa67de8c6531579fbf0a0d17530823b",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "云顶王者课堂S19灭神杯学阵容19.1B德莱文绝活哥案例详解",
-      "summary": "UP主 云顶王者课堂 · 3,526播放 · 6:55",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117741495255300",
-      "publishedAt": "2026-12-06T21:30:59+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "云顶王者课堂",
-        "play": 3526,
-        "bvid": "BV1SNC5z7EGU",
-        "duration": "6:55"
-      }
-    },
-    {
-      "id": "6c54cfdb64c200c5a99d99e295832506080ace56484cf1b525ace57acb0fe232",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "summary": "This was probably inevitable.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "publishedAt": "2026-12-06T21:03:40+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "5d07681d4fbffa2f1f72b564e4a620f8cbef5d30f3104205f9ac9d7e16010ce7",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "publishedAt": "2026-12-06T20:29:22+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "e48a32664936f13d8e4f9f06adb2ffd4730d37a60af585fff41cfb05f2e01016",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Sabich-Rolling：automatic-speech-recognition 模型更新",
-      "summary": "HuggingFace 主流 automatic-speech-recognition 模型 Hebrish/Sabich-Rolling，3,513 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Hebrish/Sabich-Rolling",
-      "publishedAt": "2026-12-06T19:45:44+00:00",
-      "tags": [
-        "huggingface",
-        "automatic-speech-recognition",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3513,
-        "likes": 0
-      }
-    },
-    {
-      "id": "b9dafab43f953e7255ffc69d256e593b7f063015a1e2f62248bab1193521d520",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "KrynexAI-1.5-250M-Instruct-Mobile：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 KrynexLabs/KrynexAI-1.5-250M-Instruct-Mobile，2,151 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/KrynexLabs/KrynexAI-1.5-250M-Instruct-Mobile",
-      "publishedAt": "2026-12-06T19:45:36+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2151,
-        "likes": 1
-      }
-    },
-    {
-      "id": "eadf99299cf79cf5c54ecc2b04a129123d7d5cb12177d67c6d0f0cc7dba82ac8",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Krea2_actions：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 EllaPriest45/Krea2_actions，0 下载，70 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/EllaPriest45/Krea2_actions",
-      "publishedAt": "2026-12-06T19:42:27+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 0,
-        "likes": 70
-      }
-    },
-    {
-      "id": "efd4c0e8bbd1746a8514729743952b68ee1b5ba6320980879064053fb2febe0e",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Inkling-2-Mini-LookAtMyQuant-8.9GB：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-8.9GB，1,665 下载，23 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-8.9GB",
-      "publishedAt": "2026-12-06T19:37:02+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1665,
-        "likes": 23
-      }
-    },
-    {
-      "id": "c2212cd7af887526f944752d12e7c32afc51043e3db28161da17afc1e77c8385",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Inkling-2-Mini-LookAtMyQuant-5.4GB：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-5.4GB，1,045 下载，18 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/shinmegamiboson/Inkling-2-Mini-LookAtMyQuant-5.4GB",
-      "publishedAt": "2026-12-06T19:37:02+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1045,
-        "likes": 18
-      }
-    },
-    {
-      "id": "3ce2ee33bd1889730873e20a9473336a30359a4859f3e729e1e6345be51ea162",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-35B-A3B-EMEANS：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 olnnn/Qwen4-35B-A3B-EMEANS，3,215 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/olnnn/Qwen4-35B-A3B-EMEANS",
-      "publishedAt": "2026-12-06T19:35:47+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3215,
-        "likes": 2
-      }
-    },
-    {
-      "id": "838de34d9eb46b3b21b3a6419e8cdf4abc77f8898574eb7a84b01bc4afa3f16a",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen-Audio-3.1-Jev-Tiny：audio-classification 模型更新",
-      "summary": "HuggingFace 主流 audio-classification 模型 FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny，1,394 下载，21 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/FunAudioLLM/Qwen-Audio-3.1-Jev-Tiny",
-      "publishedAt": "2026-12-06T19:35:16+00:00",
-      "tags": [
-        "huggingface",
-        "audio-classification",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1394,
-        "likes": 21
-      }
-    },
-    {
-      "id": "559c9c212ae3cbb2afd31fba87b4595c97c816cbe9573f4073c2a974bbd24eea",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "fllama：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 telosnex/fllama，7,749 下载，8 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/telosnex/fllama",
-      "publishedAt": "2026-12-06T19:33:41+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 7749,
-        "likes": 8
-      }
-    },
-    {
-      "id": "b913a646212766c951e2b1a6aa9bc9634503743a45c5832577b93fddf04c0cf8",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Stera-AI-Lite：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 Fendrix-Studio/Stera-AI-Lite，3,235 下载，8 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Fendrix-Studio/Stera-AI-Lite",
-      "publishedAt": "2026-12-06T19:32:00+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3235,
-        "likes": 8
-      }
-    },
-    {
-      "id": "5577e57a8e127155ff74eb75217f1727c4e230795b22f11aea67aef3c6cc9cab",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Apple could build an App Store for AI agents",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party ser",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "publishedAt": "2026-12-06T19:11:59+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "37c20bcdb2777ee1423d540c898f94b81e2cd3f4b9ce7b2c7585a331ff001e64",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.07 录像",
-      "summary": "UP主 小叽播 · 0播放 · 180:4",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117740438298098",
-      "publishedAt": "2026-12-06T17:13:09+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 0,
-        "bvid": "BV1BsCGzdEMR",
-        "duration": "180:4"
-      }
-    },
-    {
-      "id": "c086ff2ddb1ead64edb06225b761e3022c938a7edaca92cb245395e6d8ae97a9",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "publishedAt": "2026-12-06T16:32:36+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "d508c493c8417b3135dfc51442569e8eb42d2c6242716fdcd4b7bc401909b11b",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "YouTube is demonetizing AI music",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms includin",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "publishedAt": "2026-12-06T16:21:15+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "3266267214e173e4643d82dfe8e3ec80be6fd1e74a196e8cb40854d32b787033",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "7费史密斯解锁阵容思路，云顶S19赛季真好玩",
-      "summary": "UP主 小新松鼠 · 49播放 · 1:15",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117739934975542",
-      "publishedAt": "2026-12-06T14:55:08+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小新松鼠",
-        "play": 49,
-        "bvid": "BV1mcCgzeEgf",
-        "duration": "1:15"
       }
     }
   ]
