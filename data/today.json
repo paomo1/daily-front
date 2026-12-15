@@ -1,9 +1,1013 @@
 {
-  "generated_at": "2026-12-14T15:20:39.927881+00:00",
-  "date": "2026-12-14",
+  "generated_at": "2026-12-15T09:19:46.190031+00:00",
+  "date": "2026-12-15",
   "keep_days": 7,
-  "count": 409,
+  "count": 405,
   "items": [
+    {
+      "id": "6707869cbcd2b1c4ead627a06c0b68a01e3af70b34f734fbac886a51c0a83a6b",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Gemma4-for-MiniMax-H3-Prompt-Extend：image-to-video 模型更新",
+      "summary": "HuggingFace 主流 image-to-video 模型 Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend，34,685 下载，66 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Wuli-art/Gemma4-for-MiniMax-H3-Prompt-Extend",
+      "publishedAt": "2026-12-15T09:18:49+00:00",
+      "tags": [
+        "huggingface",
+        "image-to-video",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 34685,
+        "likes": 66
+      }
+    },
+    {
+      "id": "d17ca0f5c13fd7cc241d078146963cbb78fe52ec45dabb256e3e96d3f89b4981",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-35B-A3B-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 SolsticeAI/Qwen4-35B-A3B-GGUF，106,960 下载，5 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/SolsticeAI/Qwen4-35B-A3B-GGUF",
+      "publishedAt": "2026-12-15T09:17:09+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 106960,
+        "likes": 5
+      }
+    },
+    {
+      "id": "1c4a41abf07b660eec98174004bc7eefa1f045ab4b4598b86167ccc998eea5d7",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "DeepSeek-V4.1-Flash-1214-Obliterated：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 0xSero/DeepSeek-V4.1-Flash-1214-Obliterated，0 下载，13 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/0xSero/DeepSeek-V4.1-Flash-1214-Obliterated",
+      "publishedAt": "2026-12-15T09:16:47+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 0,
+        "likes": 13
+      }
+    },
+    {
+      "id": "cc7efa514e94a62bec8ab466e12320ccb2045f0d4c5d289cec8ae299f7e6db2f",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "SilentVision-4B：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 srmortal/SilentVision-4B，18,663 下载，5 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/srmortal/SilentVision-4B",
+      "publishedAt": "2026-12-15T09:16:45+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 18663,
+        "likes": 5
+      }
+    },
+    {
+      "id": "06076180d3730ed2623950fe1c2777e099accb1996043fa1005bb9d06bcfbc15",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "genesis：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 motherbyte/genesis，1,981 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/motherbyte/genesis",
+      "publishedAt": "2026-12-15T09:16:31+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1981,
+        "likes": 1
+      }
+    },
+    {
+      "id": "db15ef1e80e85f3a6eb18bcb1096a8ad33f13a221401edf60b6b8ddc85b6d150",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-35B-A3B-GSQ-RCO-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 SolsticeAI/Qwen4-35B-A3B-GSQ-RCO-GGUF，3,877 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/SolsticeAI/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "publishedAt": "2026-12-15T09:14:02+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3877,
+        "likes": 1
+      }
+    },
+    {
+      "id": "411174d6d0238e5dcd7981aac2fef98174299130138c4dd9aa61ad211e2b39e8",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-Basalt：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-Basalt，7,035 下载，3 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-Basalt",
+      "publishedAt": "2026-12-15T09:13:35+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 7035,
+        "likes": 3
+      }
+    },
+    {
+      "id": "7936212d4d38d1030b4ccdb147a493f13a408eb3bb27825c7b9659f14b77e82e",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Swift-Qwen4-35B-A3B-Multilingual-Fix-Basalt：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 CreeJee/Swift-Qwen4-35B-A3B-Multilingual-Fix-Basalt，1,249 下载，2 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Multilingual-Fix-Basalt",
+      "publishedAt": "2026-12-15T09:13:32+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1249,
+        "likes": 2
+      }
+    },
+    {
+      "id": "259bf17f6fc2607d8bd9b69129c1c13ca5d32435898d192b64122c1e73d449f2",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-GGUF，1,381 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-Heretic-Multilingual-Fix-GGUF",
+      "publishedAt": "2026-12-15T09:13:16+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1381,
+        "likes": 1
+      }
+    },
+    {
+      "id": "9701d82cf65462a91085f7327081acaa6b32293afba10f40a28d62ba4c5dfa4a",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Swift-Qwen4-35B-A3B-UD-Multilingual-Fix-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 CreeJee/Swift-Qwen4-35B-A3B-UD-Multilingual-Fix-GGUF，3,273 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/CreeJee/Swift-Qwen4-35B-A3B-UD-Multilingual-Fix-GGUF",
+      "publishedAt": "2026-12-15T09:13:12+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3273,
+        "likes": 0
+      }
+    },
+    {
+      "id": "d8ed32d80c1a4ac16b1129fa22b48b96dd66954a28f1176fe846da05af777027",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "云顶之弈19.2前瞻｜上分先练这3套！七离子金克丝、六舞者佛耶戈、摇滚阿萝拉",
+      "summary": "UP主 云顶铲学家 · 108播放 · 6:14",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117789528429026",
+      "publishedAt": "2026-12-15T09:12:55+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "云顶铲学家",
+        "play": 108,
+        "bvid": "BV1bBUTzgEty",
+        "duration": "6:14"
+      }
+    },
+    {
+      "id": "fcc503d07448e5569db81cedf8bbade1c7bd04328ef9116b7d6dfbab7be6a372",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "铁男最细出装搭配，一分钟学会五杀铁男！【金铲铲之战】【云顶之弈】",
+      "summary": "UP主 林小北Lindo · 36,772播放 · 2:24",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117788437909079",
+      "publishedAt": "2026-12-15T04:30:35+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "林小北Lindo",
+        "play": 36772,
+        "bvid": "BV1VcUKz2Erj",
+        "duration": "2:24"
+      }
+    },
+    {
+      "id": "07abd69dbf7d37f5c0fb771d92320013d066b363bad68fb1066a4c226454fa4d",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "publishedAt": "2026-12-15T00:46:47+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "5c667fb24e9e41092b47df3f4b759edb8f35cc459edc5a8fa0d3d3c0b16b4239",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.15 录像",
+      "summary": "UP主 小叽播 · 6播放 · 93:45",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117787146129584",
+      "publishedAt": "2026-12-14T23:07:11+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 6,
+        "bvid": "BV1QnUcztEe7",
+        "duration": "93:45"
+      }
+    },
+    {
+      "id": "b0371c97f19ffc46e32384fe2572edc45721d0582ec00d40117ccb117d8b5750",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "summary": "",
+      "source": "HuggingFace Blog",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "publishedAt": "2026-12-14T21:49:44+00:00",
+      "tags": [
+        "ai-news",
+        "HuggingFace Blog"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "00415f6bb66b17cb7f5b2d7cf2e0dda0b71c9847805cd45983ea6bcbd8d158da",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "publishedAt": "2026-12-14T20:41:52+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "d3e42e532186f07920e7272e78e0213cdd56c90ce4dda933066a0a0d5cf3c727",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "publishedAt": "2026-12-14T19:38:11+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "f39665e29f3d2b5cbe220700a55624e4914ea46fa96ea5055233d8cf2a3c8fc8",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "publishedAt": "2026-12-14T19:32:28+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "82258f0d86017b9ae0094cfa43202e0ff814aaae204a8eb9991773aaadc5bc3c",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get thing",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "publishedAt": "2026-12-14T19:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "f70443bd3478057f4c121bb222c7a84e32ddda22f0fcfae209e6c320873ebae8",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+      "summary": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning。作者：Sangli Teng, Huixuan Cheng, Andy Y",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22962v1",
+      "publishedAt": "2026-12-14T18:59:51+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained optimal control problem and solves its epigraph form via bilevel optimization. In the inner problem, we learn a budget-conditioned tracking policy through a differentiable world model. The budget specifies how much tracking performance may be sacrificed to ensure safety. In the outer problem, we search for the optimal budget. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. The demos are at https://supersafe-humanoid.github.io/"
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu et al.",
+        "categories": [
+          "cs.RO",
+          "cs.LG",
+          "eess.SY"
+        ]
+      }
+    },
+    {
+      "id": "e4dc52079ebd30c670ae1d50f4945c1b1ffa79b324cb98f60a78682696ca23e1",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+      "summary": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Dampi",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22960v1",
+      "publishedAt": "2026-12-14T18:59:41+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input estimate. The gain minimizes the posterior covariance within the retained input-free linear correction subspace under the adopted moment approximation. Numerical verification establishes the affine-limit equivalence and the input-cancellation identities. Two three-story shear-building benchmarks are investigated: a linear mechanical system with unknown stiffness and damping, and a system with first-story Bouc--Wen hysteresis in which the internal state and three shape parameters are additionally estimated. Both algorithms are independently tuned on training records and evaluated on four held-out realizations per damage and noise condition. All 64 held-out runs complete successfully. Stiffness identification is comparable, while the unscented method reduces the mean final joint parameter error from 13.025% to 10.696% in the damaged hysteretic benchmark under elevated noise. The Jacobian method performs better in the healthy hysteretic benchmark under baseline noise. These preliminary results demonstrate feasibility and scenario-dependent trade-offs, rather than universal superiority. The detailed derivation distinguishes exact input cancellation from approximate nonlinear statistical moments."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam",
+        "categories": [
+          "cs.LG",
+          "eess.SY",
+          "math.OC"
+        ]
+      }
+    },
+    {
+      "id": "974259a2538b9c167bc1e7437f7346264e66b1ec1828e8011e967222fb714049",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "summary": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots。作者：Wenrui Bao, Anh Dao, Chetan Choudhary et al.。摘要：Age",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22959v1",
+      "publishedAt": "2026-12-14T18:59:36+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and an LLM agent is invoked only to recover from failures. Without task memory or fine-tuning, AtomHarness raises the success rate of a frozen $π_{0.5}$ by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0, and matches Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Wenrui Bao, Anh Dao, Chetan Choudhary et al.",
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "09e4e1f2752c639e39c1e9537456d0530e60dad805c771fd0d9a403e0a24a9fe",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+      "summary": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?。作者：Bihe Zhao, Xun Wang, Franziska Boenisc",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22953v1",
+      "publishedAt": "2026-12-14T18:59:16+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can later be recovered by querying the agent alone to determine whether the agent was trained in a given world model. To embed the watermark, the owner of a world model uses a secret key to select certain latent states, referred to as anchor latents, and pairs each anchor latent with an anchor action. The world model is then slightly biased whenever an agent takes the anchor action near an anchor latent. Through ordinary reinforcement learning, the agent absorbs a preference for the anchor actions near those latents. We evaluate our method across five state-of-the-art world models and obtain high detection rates at low false-positive rates, while retaining the task performance of the marked agents."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Bihe Zhao, Xun Wang, Franziska Boenisch et al.",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "b41a85e665df23655075956bfa15761f85c6864b74495074aa1554dc04a6cd9b",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "summary": "Silent Completion: What Language Models Do with Unstated Physical Premises。作者：Arkan Kautsar, Shibo Jin。摘要：Physics proble",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22952v1",
+      "publishedAt": "2026-12-14T18:59:13+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction. Across all four models, solvers catch nearly every contradiction yet leave deleted premises largely unflagged, even on open gaps that textbook conventions do not settle. Asking solvers to compare two explicit readings restores gap flagging without raising false alarms, and flagging drops away when the alternative reading does not change the physical answer. Asking models to state their assumptions before solving has a different effect: it makes the adopted premise visible in worked solutions far more often, yet raises false alarms on intact problems and does not improve gap detection. Recording assumption disclosure and gap flags alongside accuracy lets physics benchmarks see which physical choices a model makes, instead of grading only whether it shares an unstated convention."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Arkan Kautsar, Shibo Jin",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "56c01548591b40603f9a630f74b8503c799fc5689487e731d95dbacc44b4f70c",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "summary": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go。作者：Canyu Zhao, Xunzhi Xiang, Zhu Yu et al.。摘要：We aim",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22951v1",
+      "publishedAt": "2026-12-14T18:59:05+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Canyu Zhao, Xunzhi Xiang, Zhu Yu et al.",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "68127a212b297393453dfad54f96c88bbb80fc1779ca636045fc19d1c715c752",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+      "summary": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs。作者：Gabrielle Kaili-May Liu, Ben Bogin, Shawn Xu et al.。摘要：Multi",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22939v1",
+      "publishedAt": "2026-12-14T18:57:58+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and how such monitoring relates to the occurrence of MT failures, remains poorly understood. Existing diagnoses primarily rely on anecdotal or text-based analyses, revealing little about when or why such issues emerge. We present the first systematic study of how behavioral and internal signatures of metacognition and MT failures manifest and co-evolve across conversational trajectories. Adapting from established paradigms in psychology, we elicit 8 types of metacognitive judgments from LLMs in MT contexts, and relate these to models' internal representations and to the onset of specific MT failure modes. Across several models and MT tasks spanning 10+ domains, we find that: (a) LLMs' metacognitive judgments are weak and domain-bound from the very first turn, although the outcomes they concern can be linearly decoded from pre-judgment hidden states. Only a small fraction of this signal lies along directions models verbalize, suggesting a bottleneck in expression rather than an absence of monitoring-relevant information. (b) MT failure modes are likewise linearly decodable within domains, and their verbalizable signatures accumulate across post-failure turns. (c) MT failures can be preceded by degradation of the verbalizable metacognitive signal, though such coupling is failure mode-specific. Together, our findings challenge the sufficiency of behavioral evaluation for understanding MT failures and LLM metacognition, and identify internal geometries that present promising targets for improving both."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Gabrielle Kaili-May Liu, Ben Bogin, Shawn Xu et al.",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "640c433c83744156e739b12d2ed151bf182828187fc3ef2bdfb648bf9da64e19",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "summary": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching。作者：Nengneng Yu, Peiqing Chen, Yuchen You et al",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22935v1",
+      "publishedAt": "2026-12-14T18:57:31+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution forfeits up to 6.35x decode throughput, and datacenter-style continuous batching loses up to 1.86x. We present BigRabbit, an offloaded MoE serving engine that keeps the batch right-sized throughout serving. BigRabbit rests on three ideas: (1) a performance model that predicts expert misses from only two workload parameters and provably has a unique optimal batch size; (2) an online learner that tracks this optimum, which we prove approximates an offline clairvoyant schedule without knowing future arrivals or output lengths; and (3) a CUDA virtual-memory pool that moves GPU memory between request state and the expert cache without copying, with surplus requests paused to host memory instead of recomputed. Across three consumer GPUs and MoE models from 35B to 320B parameters, BigRabbit averages 1.4% more decode time than an offline schedule that knows request lengths in advance, delivers up to 1.75x the decode throughput of Strata, the fastest open-source baseline, and completes a multi-agent build 1.13x faster than tuned Strata and up to 6.58x faster than other local engines."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Nengneng Yu, Peiqing Chen, Yuchen You et al.",
+        "categories": [
+          "cs.AI",
+          "cs.MA",
+          "cs.OS",
+          "cs.PF",
+          "cs.SE"
+        ]
+      }
+    },
+    {
+      "id": "8d8e8d5988838e25d749d700d7fbb790f48d5d4eeb9e3cdb9665b6aaf0c294f9",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "summary": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo。作者：Haoyan Yang, Sai Akhil Kogilathota,",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22933v1",
+      "publishedAt": "2026-12-14T18:57:06+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience. To systematically study autonomous model improvement, we introduce four levels of training autonomy and ZevoBench, a benchmark framework with reference training configurations and separate validation and held-out test suites. We evaluate Zevo on general-purpose instruction tuning of a 32B language model and domain-specific model improvement in math, medicine, and law, without imposing preset per-run time or compute budgets to emulate realistic model development. Across 14 runs involving 7 starting models and 50 evaluation sets, Zevo completes 139 training iterations using 3,224 GPU-hours. On independent held-out test sets, models evolved by Zevo and selected based on validation performance outperform their corresponding starting models and human-trained references by an average of 11.79 and 4.57 percentage points, respectively. Importantly, successive experimentation yields further improvements over the first trained checkpoint in all 14 runs, with an average gain of 5.12 percentage points on held-out tests. These results demonstrate the potential of autonomous multi-agent systems to sustain long-horizon experimentation and continuously improve language models beyond initial training. We open-source Zevo and provide an interactive research platform with complete experimental traces to facilitate accessible and reproducible autonomous language model development."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Haoyan Yang, Sai Akhil Kogilathota, Xiang Li et al.",
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "5256b892945b1ed430efd599f98839fff815128f65f7aac3d68063fb431727f2",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "The minimax regret of convex bandits on an interval",
+      "summary": "The minimax regret of convex bandits on an interval。作者：Andrew Gao, William Gao。摘要：We determine the cost of allowing a co",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22929v1",
+      "publishedAt": "2026-12-14T18:56:14+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses chosen as functions of past actions and observations, with conditionally centered noise of bounded variance. For a fixed unknown loss with such noise the order is $\\sqrt T$. In the lower bound the successive minimizers lie in nested intervals. For the upper bound we track the conditional probabilities that the best point in hindsight lies in each of a family of dyadic intervals."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Andrew Gao, William Gao",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "05fa6375fd3b27e3e7b35f99cc94e6420cb2a527b54f69280baa4a3e842546b5",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+      "summary": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22921v1",
+      "publishedAt": "2026-12-14T18:54:06+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually forgetting has rarely been examined. To examine this, we probe the actor, the critic, and the shared encoder of actor-critic agents throughout continual training. We find that forgetting is far from uniform. The critic's value error rises first, the policy's divergence follows, and the shared representation still encodes past-task information after task performance has collapsed. Yet when the same protection budget is placed on one component at a time, protecting the actor preserves past-task performance and protecting the critic preserves the least. Guided by these findings, we introduce COMPASS (Component-wise Protection Assignment). During training, COMPASS measures how far each component has moved from what it learned on past tasks and spends a single function-space protection budget accordingly. Across task sequences with reward, dynamics, and observation shifts, COMPASS preserves past-task performance as well as the best hand-picked protection while learning new tasks about as quickly as an unprotected agent. Moreover, COMPASS outperforms methods that protect only the actor when training steps per task are limited and the next goal conflicts with the protected goals."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Kisung Shin, Chang-Hoon Jeong, Hanwool Sul et al.",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "97685fa1b41af57c905b7a8152006ec1c5d9f0ee10ef30967daf02f4a9af3630",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+      "summary": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT。作者：Wanying Dou, Linkai",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22920v1",
+      "publishedAt": "2026-12-14T18:54:04+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Freezing a task-specific adapter does not guarantee unchanged predictions when shared parameters remain trainable. In shared-private parameter-efficient fine-tuning, later tasks can change shared LoRA parameters and thereby alter an earlier task's predictive distribution. We call this change shared drift. We study maintenance in systems where all tasks continue to use the same updated shared state. Private Functional Maintenance (PFM) stores target inputs and logits after initial target training. At each scheduled repair, PFM holds the current shared state fixed and retunes only the earlier task's existing private adapter by knowledge distillation (PFM-KD). In a 36-run TweetEval grid, 30 runs meet the acquisition criterion; 28 of these exhibit persistent harm without maintenance. Estimated score gains with PFM are positive in all 28 cases. In a controlled mixed-task stream, periodic PFM reaches 92.51% QNLI accuracy versus 79.74% without maintenance. On held-out examples, PFM brings predictions closer on average to those made just after initial target training. Under hard routing, each private repair leaves non-target outputs unchanged."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Wanying Dou, Linkai Peng, Zhixiang Wang et al.",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "db144175feef26b53cef887d12698248c50f69c30655108f841f814693fbfa03",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
+      "summary": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarct",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22916v1",
+      "publishedAt": "2026-12-14T18:52:48+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Ventricular repolarization, reflected in the electrocardiogram (ECG) T wave, is sensitive to ischemia and arrhythmic risk, making T-wave amplitude (T-amp) and morphology potentially useful markers for risk stratification in ischemic heart disease. However, T-wave morphology changes by heart rate, complicating its interpretation. For the QT interval, delayed adaptation to heart rate is well established as QT-RR hysteresis; T-amp may exhibit similar heart-rate dependence, differing between exercise and recovery at the same rate, while a single average value cannot capture these dynamics. Further research is needed to understand how T-amp dynamic patterns contribute to risk, particularly in ambulatory ECG, where heart-rate trajectories significantly differ across subjects.   We formulate T-amp adaptation to heart rate as a subject-specific system-identification problem. Using ambulatory Holter ECG, we train linear, LSTM, and Mamba sequence-to-sequence (Seq2Seq) models to predict per-beat T-amp from recent RR-interval history. Each trained model is then driven by a standardized stress-test heart rate sequence shared across subjects to extract subject-specific dynamic T-amp responses. These responses serve as subject-level features to classify post-myocardial-infarction (post-MI) patients versus controls. Models are developed on a post-MI/control cohort (282 training, 122 held-out participants), externally tested on a second post-MI/control cohort (388 participants), and compared with non-dynamical T-amp features as a baseline. On the external cohort, all three dynamic models achieved significantly higher AUROC than the baseline model (72.8-76.2% vs. 66.8%, DeLong p < 0.05), with no significant differences among dynamic models.   These findings suggest that T-amp adaptation to heart rate can be used as a biologically interpretable phenotype for prospective evaluation."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Sajjad Karimi, Zuzana Koscova, Qiao Li et al.",
+        "categories": [
+          "cs.LG",
+          "eess.SP"
+        ]
+      }
+    },
+    {
+      "id": "79abce5f9d95a45f29d2e1e0f6cf9f68d63e82e00230a5261556c7df3f5b9dea",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Automated discovery of quantum-enhanced telescopes",
+      "summary": "Automated discovery of quantum-enhanced telescopes。作者：Sören Arlt, Mario Krenn, Xuemei Gu。摘要：Long-baseline interferometry",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22914v1",
+      "publishedAt": "2026-12-14T18:52:28+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Long-baseline interferometry collects light from spatially separated telescopes to achieve higher resolution than possible with a single telescope. At optical wavelengths, however, transmission losses limit the practical extension of interferometric baselines. Quantum-assisted protocols address this limitation by distributing entanglement between telescopes and estimating the relative phase of the collected stellar light through local measurements. When two telescopes share a single path-entangled auxiliary photon, passive local measurements can access at most half of the available phase information. Here, we use automated experiment design to discover a setup in which local squeezing makes previously discarded detection events useful. We find this scheme achieves 72.1% of the available phase information per received stellar photon, exceeding the passive-measurement limit of 50% without increasing the amount of distributed quantum resources. Our results also illustrate how automated experiment design can lead to physically interpretable mechanisms for quantum-enhanced stellar interferometry."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Sören Arlt, Mario Krenn, Xuemei Gu",
+        "categories": [
+          "quant-ph",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "1d56072c41c986d12d9d3cc003cc3d6aac6662c09067a9cce38941016a3a4b52",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+      "summary": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative。作者：Hamed Amini, Shohreh Kasaei。摘要",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.22913v1",
+      "publishedAt": "2026-12-14T18:52:09+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can make registration difficult by creating local minima. The NeuralBoneReg method learns an unsigned distance field (UDF) for each bone without using paired data. Yet its results may change depending on the training seed. In this study, the effect of training seeds is measured, and the trained UDF is compared with a training-free precomputed point-cloud distance grid (PDG), combined with caching and plateau-based early stopping to reduce runtime. Six UDF models are trained and PDG is run with 6 optimizer seeds, using 20 perturbations per case. Seventy SpineDepth cases, 15 UltraBonesHip cases, and 28 UltraBones100k cases are evaluated. A run is counted as successful only if the translation error is under 4 mm and the rotation error is under 5 degrees. UDF training runs give different results, with success rate (SR) gaps of 8.9 to 12.4 percentage points (pp). For a fixed UDF, changing the optimizer seed results in a smaller variation of 2.0 to 5.3 pp. On SpineDepth, the SR increases from 88.8% to 97.1% with PDG. On UltraBonesHip, the PDG's SR is 12.9 pp above the average for the 6 UDF models. Caching and early stopping account for most of the speedup, which reaches up to 21 times for the full pipeline (UltraBonesHip). On the other hand, building the grid at 2 mm takes 297 s on average for tibia and fibula, longer than UDF training (about 264 s). For UltraBones100k, the 6 UDF models have an average SR of 88.1%, versus 86.5% for PDG averaged over 6 optimizer seeds. PDG is tested on only a small set of cases, with no clinical evaluation. The evaluation results also influenced the choice of voxel size and other hyperparameters. Registration errors are still observed in some tibia and fibula cases."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Hamed Amini, Shohreh Kasaei",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "9748a795d158baa22f8d4646c74a5d2784f90be4bc7aba1b83b9986c9e16bff8",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safa",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "publishedAt": "2026-12-14T18:32:19+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "bc6d8c68ed786928c80e66d77a5f6c91c015cc2d80111cd93cf6e1f081be4a7e",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ul",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "publishedAt": "2026-12-14T18:16:12+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "1b6995e468de88447a923988224b5543f6f893fc39b4e5b6d162bcbd5fe0c1d1",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" A",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "publishedAt": "2026-12-14T17:37:01+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "223b89ed7372dd45c9ed4abded24ff2d16992c5dd1879ab0c9f7be83e503d190",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.15 录像",
+      "summary": "UP主 小叽播 · 28播放 · 300:6",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117785736779634",
+      "publishedAt": "2026-12-14T17:10:31+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 28,
+        "bvid": "BV1PVUFz5EqD",
+        "duration": "300:6"
+      }
+    },
+    {
+      "id": "5d3c294074d076530a034f96597b079f90e8188a52ca04340519b58f432c66bb",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "publishedAt": "2026-12-14T17:00:04+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "a40fd6df76b7dc500d06a08581d8cf5d7f229aeac2b8eb43a37eb3fa79c912b1",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "22a1e3316297d0e4c9148d0d73bd5dd0c823cf3220a731cf87ac6be33c48ddaf",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "bdb1ed70b8bcb603d8c9f83b46737c4b974fa372a5be024f99b00372abe8c10c",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Goo",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "publishedAt": "2026-12-14T17:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "94eb83b02dbff91d7d536fa76ccb1bc9eb6acbff849360f2232bab53d4b278f8",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and runni",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "publishedAt": "2026-12-14T15:27:04+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "76c2ba530a773b8fcf258365854f5c0508d2e8622ff4cd0b2b8ed6fda1a62bbd",
       "module": "ai",
@@ -8226,1095 +9230,6 @@
       "tags": [
         "ai-news",
         "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "0171cfdcbb67c8b69b4cba714dee9cdb4dc3dd6759f3e78411ecf161113e21e0",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
-      "summary": "守护从终端到边缘的核心数据资产",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515980.html",
-      "publishedAt": "2026-12-08T08:12:21+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "a9b8e9eff80a55e0f1e010a8d9dd6b05afc1b13ab577ecca026ae0dd6b472566",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
-      "summary": "87美元搓出复杂3D大作",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515954.html",
-      "publishedAt": "2026-12-08T05:59:40+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "a1d16b5bfe1368c4ae29bd1a4cff6931a52af596be11193732c4b4b998183c10",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "【神超s19】【19.1b阵容排行】八四主导阵容环境",
-      "summary": "UP主 GoDlike_神超 · 35,351播放 · 1:56",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117748642355534",
-      "publishedAt": "2026-12-08T03:55:37+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "GoDlike_神超",
-        "play": 35351,
-        "bvid": "BV1wukozQE5e",
-        "duration": "1:56"
-      }
-    },
-    {
-      "id": "000d4cd9af3d207e3ef49c883f38429cde0174a5a3d8b3824ae981e89a9dd210",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
-      "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515936.html",
-      "publishedAt": "2026-12-08T02:58:28+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "4917a5a1e10f7c3525e3bec06c9e86f855150bd46f41580eff80c9bfd5352911",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
-      "summary": "45秒直出、70个全模态参考",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515917.html",
-      "publishedAt": "2026-12-08T02:51:50+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "4057c854660a38049c931517a0af8479ae1f22b9ef11e6e9cce719ce8dedd17d",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515914.html",
-      "publishedAt": "2026-12-08T02:50:12+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "1376b81da119ffa307214cc6d38163f8d37ce03453ababf8403afa1f95ce0491",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
-      "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515904.html",
-      "publishedAt": "2026-12-08T02:39:47+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "ecc63453cb93bf68428bef5a384ebd96cbd9325583699a9e7beead69891aad75",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
-      "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515899.html",
-      "publishedAt": "2026-12-08T02:34:04+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "5b725bd1900be3a947516d02d0b046e871b44770e535e0b6f4c3d428ed4c88af",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-35B-A3B-GGUF：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 netprojects/Qwen4-35B-A3B-GGUF，4,993 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/netprojects/Qwen4-35B-A3B-GGUF",
-      "publishedAt": "2026-12-08T01:05:27+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 4993,
-        "likes": 0
-      }
-    },
-    {
-      "id": "514dea74198526d59a992fb702aa25b435cadb255bb1783e31efc5fd284a0a6a",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Ling-3.2-flash：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 inclusionAI/Ling-3.2-flash，3 下载，37 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
-      "publishedAt": "2026-12-08T01:04:33+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3,
-        "likes": 37
-      }
-    },
-    {
-      "id": "f27e46ce123455cbb612284d03beaca7b7388f0805b23300e28769e0a5e540f8",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Web-Qwen4-35B-A3B-Uncensored-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF，9,545 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/master-is-six/Web-Qwen4-35B-A3B-Uncensored-GGUF",
-      "publishedAt": "2026-12-08T01:04:17+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 9545,
-        "likes": 0
-      }
-    },
-    {
-      "id": "1923b8160169c2ff626f0f9770bc73a7d535279659634e976af09f17f835d310",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Web-Qwen3.5-9B-Uncensored-GGUF：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 master-is-six/Web-Qwen3.5-9B-Uncensored-GGUF，4,350 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/master-is-six/Web-Qwen3.5-9B-Uncensored-GGUF",
-      "publishedAt": "2026-12-08T01:04:16+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 4350,
-        "likes": 0
-      }
-    },
-    {
-      "id": "7406ad081b9021926c73b08ef64571049ceb57212bf5d59e4bfac116b6e778f5",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-35B-A3B-Uncensored-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 master-is-six/Qwen4-35B-A3B-Uncensored-GGUF，17,506 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/master-is-six/Qwen4-35B-A3B-Uncensored-GGUF",
-      "publishedAt": "2026-12-08T01:04:14+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 17506,
-        "likes": 1
-      }
-    },
-    {
-      "id": "26d851d1483c02b3e00cdb989251a5aa02e3bd8da4a71948f8a2bfec1030677b",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-35B-A3B-RP-Uncensored-GGUF：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF，35,394 下载，4 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/master-is-six/Qwen4-35B-A3B-RP-Uncensored-GGUF",
-      "publishedAt": "2026-12-08T01:04:13+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 35394,
-        "likes": 4
-      }
-    },
-    {
-      "id": "b1cfe60ed8ae35c10858b2e596830a40603f7c5c58c3db585de609a45986e2e3",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen3.5-9B-Uncensored-GGUF：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 master-is-six/Qwen3.5-9B-Uncensored-GGUF，4,675 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/master-is-six/Qwen3.5-9B-Uncensored-GGUF",
-      "publishedAt": "2026-12-08T01:04:11+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 4675,
-        "likes": 0
-      }
-    },
-    {
-      "id": "2c767335eb84c88fb9d016942a10cf7d8f159562e0e6a31b21c2bbc28ec04268",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Prompt-Omni-Qwen4-35B-A3B-Uncensored-GGUF：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 master-is-six/Prompt-Omni-Qwen4-35B-A3B-Uncensored-GGUF，10,892 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/master-is-six/Prompt-Omni-Qwen4-35B-A3B-Uncensored-GGUF",
-      "publishedAt": "2026-12-08T01:04:08+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 10892,
-        "likes": 2
-      }
-    },
-    {
-      "id": "b707525e0192b8f3fff9194b3f22123882d2ef81d5a10ab01c7e6ec8764ca6e0",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Prompt-Omni-Qwen3.5-9B-Uncensored-GGUF：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 master-is-six/Prompt-Omni-Qwen3.5-9B-Uncensored-GGUF，5,429 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/master-is-six/Prompt-Omni-Qwen3.5-9B-Uncensored-GGUF",
-      "publishedAt": "2026-12-08T01:04:08+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 5429,
-        "likes": 2
-      }
-    },
-    {
-      "id": "a9eb98cc708bda9658bfc08fd38fc67fb64fb3984c0208653a59acca33b9592e",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Omni-Agent-Qwen3.5-9B-Uncensored-GGUF：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF，2,375 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/master-is-six/Omni-Agent-Qwen3.5-9B-Uncensored-GGUF",
-      "publishedAt": "2026-12-08T01:04:07+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2375,
-        "likes": 0
-      }
-    },
-    {
-      "id": "6629cb2f6e1f54243d7d556565c7cd959d6caba98a1c1536adea0510447484ff",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Jumping-Omni-Qwen4-35B-A3B-Uncensored-GGUF：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-GGUF，1,172 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/master-is-six/Jumping-Omni-Qwen4-35B-A3B-Uncensored-GGUF",
-      "publishedAt": "2026-12-08T01:04:04+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1172,
-        "likes": 0
-      }
-    },
-    {
-      "id": "bc45aba097d6df3f6b46e1cbdd4dc06ffa394d5562047c0a334647492a7f1596",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
-      "summary": "做出“影像云平台+大模型”长期运营新模式",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/515891.html",
-      "publishedAt": "2026-12-08T01:01:02+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "bdf23dd60230007f94fcee7facd6d09c6802642ea1ab3122b098292e5119904f",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Post-quantum SSH on the Hub",
-      "summary": "",
-      "source": "HuggingFace Blog",
-      "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
-      "publishedAt": "2026-12-08T00:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "HuggingFace Blog"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "db0459a86bbc6a0b3d7801b141e4926821320f75241ed17fefa4ae569fbd7965",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of au",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "publishedAt": "2026-12-07T23:21:34+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "7239b7e1cc0a6dba4ad6452917a0259e502bd3c8c8cbd262809ee31bc36e0cde",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.08 录像",
-      "summary": "UP主 小叽播 · 0播放 · 71:45",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117747518283532",
-      "publishedAt": "2026-12-07T23:08:16+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 0,
-        "bvid": "BV12ikRzsERD",
-        "duration": "71:45"
-      }
-    },
-    {
-      "id": "f29ffb13b4a0f743a487b1592e763b25d96001b7d30965267ae7637e3eb25543",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "publishedAt": "2026-12-07T21:23:35+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "1b511d86113660538134cfbaabbc09e8b661ea24ce48f5de99228461d3c8ae23",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "publishedAt": "2026-12-07T20:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "5162e4b0e9185432be6c8a032816a976af440eb9badf4fb82fa9ee0ffb90cac8",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "publishedAt": "2026-12-07T19:02:43+00:00",
-      "tags": [
-        "ai-news",
-        "Ars Technica"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "b1eb0b224a382a006471e2fbfe65078af629fc6856bb9834d2041c9463cbd6ec",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "summary": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders。作者：Ana",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11716v1",
-      "publishedAt": "2026-12-07T18:59:56+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational Autoencoder (EVA) and samples continuous motion latents autoregressively from a learned, audio-conditioned prior. We find that a subset of our latents is largely specific to head, upper-face, or lip motion. Sampling these groups at their own temperatures, which we call latent-informed sampling, increases diversity without compromising lip accuracy. Experiments show that EVATalk reduces lip vertex error by 20% over DiffPoseTalk at similar diversity, and by 4% over ARTalk while generating 1.8$\\times$ the expression diversity and 2.7$\\times$ the head-pose diversity. Our streaming variant, EVATalk-RT, reduces latency 12$\\times$ relative to ARTalk at the cost of 5% higher lip vertex error."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik et al.",
-        "categories": [
-          "cs.CV",
-          "cs.AI",
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "827646974a682027fa3c6e7a11d23edea4fe49a67c507cd1857315c4d9ae9074",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-      "summary": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction。作者：Yujie Guo, Lingteng Qiu, Yihui Yang et al.。摘要：On-th",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11717v1",
-      "publishedAt": "2026-12-07T18:59:56+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them from directly consolidating multi-view and temporal observations into a shared continuous, compact 4D representation, resulting in temporal flickering and redundant Gaussian primitives. Conversely, optimization-based methods achieve spatiotemporal consistency and compactness, but their costly per-scene optimization limits low-latency applications. To bridge this gap, we introduce PointSplatV2, a query-based feed-forward framework for reconstructing 4D Gaussians. Given multi-view temporal observations, PointSplatV2 first uses a multi-view image encoder to construct a latent field from the input frames. It then builds key-spatiotemporal queries that sparsely yet completely cover the spatial projection of the 4D scene at a key timestep. Each query then aggregates features from this latent field via cross-attention and directly decodes a 4D Gaussian representation. This simple yet effective formulation gathers temporal observations onto shared queries to avoid dense per-frame discrete prediction, and lets the continuous representation render stably across time. To extend this formulation to longer sequences, we introduce the Boundary-Aware Sequential Training (BAST) strategy, which enforces temporal coherence at sequence interfaces. Experiments show that PointSplatV2 outperforms the evaluated feed-forward 4D baseline in quality and compactness at low latency."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Yujie Guo, Lingteng Qiu, Yihui Yang et al.",
-        "categories": [
-          "cs.CV",
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "ef6d02cd81c3022518716067c6692c401eafbb71ac8c85140b5eab4f9ed1ed5f",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Action Decision Models for Computer Use",
-      "summary": "Action Decision Models for Computer Use。作者：Zixian Ma, Piotr Teterwak, David An et al.。摘要：Choosing a plausible action doe",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11711v1",
-      "publishedAt": "2026-12-07T18:59:22+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone. Across three web benchmarks, ADM-based decisions improve mean task success by over $5\\%$ with local browsers and $7.2%\\%$ under stealth browsers, including about $10%\\%$ on WebVoyager. Qwen3.5-9B SFT with ADM reaches $60.1%\\%$ success on OSWorld-Verified. A compact 4M-parameter head matches the 4B decoder's web success with about $40%\\%$ fewer system FLOPs. Reusing the preferences for actor learning improves success by $5.7%\\%$ through offline preference training and by up to $8\\%$ over outcome-only baselines in online RL on Online-Mind2Web."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Zixian Ma, Piotr Teterwak, David An et al.",
-        "categories": [
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "553e2642c1e8cf44f65c207adbdd8fa1db6b1e02893a550966d0771f53328451",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "summary": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies。作者：Shantanu Jaiswal, Mihir Pra",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11710v1",
-      "publishedAt": "2026-12-07T18:59:22+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj et al.",
-        "categories": [
-          "cs.CV",
-          "cs.AI",
-          "cs.LG",
-          "cs.RO"
-        ]
-      }
-    },
-    {
-      "id": "7f9a5e28b27ba7d724222aa4fa0df8b444e3ba6cf320d26ee4a56041ad0ab296",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Data-Aware Inductive Miner (Extended Version)",
-      "summary": "Data-Aware Inductive Miner (Extended Version)。作者：Margarida Ferreira, Inês Lynce, Ruben Martins et al.。摘要：Modeling and an",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11704v1",
-      "publishedAt": "2026-12-07T18:58:19+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but either ignore the data or fit data conditions to a control-flow structure fixed beforehand, so the data never influences which structure is discovered. We extend the Inductive Miner to discover Data Petri Nets (DPNs) from event logs that record data. We introduce data-aware process trees, which add two kinds of guards to process trees: execution guards, describing how each activity computes the values it writes from the values it reads, and control-flow guards, stating when each branch of a choice or loop is taken. The Data-Aware Inductive Miner (DAIM) requires every branch of a choice or loop cut to have a synthesized guard over the recorded data that clears an accuracy threshold, so the data can reject a decomposition that the activity ordering supports. A portfolio of SMT-based syntax-guided synthesis and decision-tree learning synthesizes the guards from examples, and DAIM records each guard's accuracy on the log. On three real-world logs, the best DAIM configuration per log matches or exceeds the fitness of expert-built DPNs, and its guards reduce decision ambiguity by 20% on average. On a log of road traffic fines, DAIM rejects a choice that would let cases bypass the penalty decision, so its guard on adding a penalty applies to every case, whereas fitting guards after discovery keeps the choice and lets cases bypass the guard."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Margarida Ferreira, Inês Lynce, Ruben Martins et al.",
-        "categories": [
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "48f6d6c3cbb6ea975eae7cb4d670b79be0ce5a339c1d70b029c75659213b6ca5",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "summary": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own。作者：Liang Yue, Lekai Chen, Alvaro Velasque",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11691v1",
-      "publishedAt": "2026-12-07T18:54:29+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's answers, and reinforcement learning rewarded by those answers) and test each mistake on new versions of its training problem, against a randomized twin whose label is correct. One quantity organizes the results: the probability $p$ with which the student already gives a label. We prove that imitation pulls a label with weight $1-p$, hardest where the student never gives it, while every learner that selects among the student's own samples pulls with a weight that vanishes at $p=0$. Distillation therefore imports mistakes the student never made. Selection cannot import. It entrenches the mistakes a student shares with its teacher, by blocking the correction the rest of the data would deliver, while accuracy holds or rises. Auditing the labels a student partly agrees with removes 79% of the extra wrong labels it keeps on training problems, against 21% for auditing where it disagrees, and cuts +5.0 points more on new problems under RL. Across GSM8K, MATH and code, distillation imports without a sample, while selection acts only on what the student samples."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Liang Yue, Lekai Chen, Alvaro Velasquez et al.",
-        "categories": [
-          "cs.LG",
-          "cs.AI",
-          "cs.CL"
-        ]
-      }
-    },
-    {
-      "id": "9d2ed19fbde4a4277aefa52dc2cb8e976b2ecafb59ea81a57670ea4d15f8fd84",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
-      "summary": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL。作者：Arjun Rao, Nishant Gopinath。",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11688v1",
-      "publishedAt": "2026-12-07T18:54:03+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy's execution match by 10.0 points for Claude Sonnet 5.5 and 2.9 for GPT-5.4 (all conditions), and by 40.0 and 14.0 points on incomplete top-5 retrievals. Much of the excess comes from queries that read unshown tables or use original identifier values. We propose GEX (grounded execution match), computed from saved SQL, which keeps a match if the query reads only shown or evidence-named tables, still matches when identifier keys are scrambled, and passes a literal check on natural keys. For both models, GEX on BIRD is within about 1 point of the copy and agrees with it case by case at kappa 0.90 and 0.85 (EX 0.71 and 0.78), partly by construction. Across three retrieval changes per model, GEX estimates effects on the copy with a mean absolute error of 1.2 points versus 4.9 for EX; it is closer in five of six, and overstates the reranker's cost for Sonnet (7.9 points; 4.7 on the copy). On an audit sample drawn before GEX was refined, a three-family LLM-judge panel finds initial GEX credit deserved 92.3% of the time, versus 82.2% for EX (+10.1, question bootstrap [5.8, 16.1]), partly by construction. For teams' own systems, we propose GDM (grounded data match): GEX's grounding gate over a lenient data match, reporting the ungrounded share as a deployment risk. Later metric versions and their pass criteria were fixed before scoring; GDM failed its first test and passed a second, declared afterwards."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Arjun Rao, Nishant Gopinath",
-        "categories": [
-          "cs.IR",
-          "cs.AI",
-          "cs.DB"
-        ]
-      }
-    },
-    {
-      "id": "ea2aa75be9cb97dff7ab5a502ad69c3d6403e2a19ffadf001f4e6ffddcace306",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-      "summary": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding。作者：Amir Aghdam, Shawn Bonk, Mahdi Al",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11687v1",
-      "publishedAt": "2026-12-07T18:53:35+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an agent that can only navigate the graph through tools, quoting the note for each fact it records; a deterministic executor selects the codes, enforces every encoded rule, and asks the surgeon a targeted question wherever a deciding fact remains unresolved. A clinical workspace shows coders the navigation path as a reviewable reasoning trace and lets surgeons answer questions with one tap; the graph works with any compatible LLM without fine-tuning. On 1,965 real operative notes from Jefferson Health neurosurgery, with four open-weight models served on-premise, MedNav improves micro-F1 over retrieval augmentation by 3.9 to 25.0 points, reaching 74.6, with no NCCI, add-on, or unit-limit violations, and once an oracle answers its questions from the billed codes, its output includes every billed code for up to 71% of notes. MedNav is open source and planned for deployment at Jefferson Health."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
-        "categories": [
-          "cs.CL",
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "5574a59037581aa782251fd3c72cdef3a09e1a5e5893223790b0c243c5806191",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
-      "summary": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack。作者：Md Nabi Newaz Khan, Yu Bi。摘要：Graph neural networks",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11681v1",
-      "publishedAt": "2026-12-07T18:52:31+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor methods rely on both node attribute and topology modification yet overlook the structural context surrounding the target node, thereby limiting the adaptability and stealthiness of the generated triggers. Our empirical analysis shows that these limitations lead to substantial degradation in attack performance under multi-target and defense-aware scenarios. In this paper, we propose BadGNN, a unified backdoor attack framework for both node and graph classification that operates exclusively through learnable node-feature perturbations, leaving topology intact. The core of BadGNN is a novel multi-class conditional (MCC) trigger generator that combines class-conditional auxiliary graph augmentation with a graph encoder-decoder model, enabling the generation of target-aware and neighboring-context adaptive backdoor triggers across variable-sized graph structures. To further improve attack stealthiness and robustness, we design a gradient-based adaptive mask generator that selects the most attack-effective features while preserving local neighborhood similarity. Comprehensive experiments spanning eleven benchmark datasets, three victim GNN models and multiple defense pipelines demonstrate that BadGNN delivers state-of-the-art performance across diverse settings."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Md Nabi Newaz Khan, Yu Bi",
-        "categories": [
-          "cs.LG",
-          "cs.CR"
-        ]
-      }
-    },
-    {
-      "id": "e27d77f56cd92de914745761fb05a125f6c8edb9767fd87ba774efc1c1a1a46a",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
-      "summary": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture。作者：Surbhi Goel, Meena Jagadeesan, Michael K",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11677v1",
-      "publishedAt": "2026-12-07T18:51:25+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we formulate the AI Efficient Market Hypothesis (AIEMH): at any snapshot in time, simple ensembling methods that respect a given per-query inference budget should yield little improvement over the single-model cost--performance frontier at that budget. We investigate what assuming the AIEMH implies about the underlying models on or near the frontier, and show across three common families of ensembles---voting, routing, and verified selection---that a no-arbitrage condition forces concrete forms of model monoculture.   Specifically, a lack of arbitrage opportunities using voting ensembles implies that the mistakes of jointly affordable models must be concentrated on a small fraction of queries and forces them to share a large hard core of mutually difficult queries. A lack of arbitrage opportunities under routing ensembles precludes the existence of specialist models with substantial advantages on common, recognizable query categories. A lack of arbitrage opportunities using selection with a reliable verifier or judge forces high rates of systemic failure in which all models err on nearly the same queries.   Together, these results offer a market-based explanation for correlated model failures that applies even for models that do not share the same training data or architecture. We study quarterly snapshots of commercial language models on the MMLU benchmark, which validates our theoretical findings. We observe small arbitrage gaps, as well as the structural properties our theory predicts from these small gaps: strongly concentrated errors, large shared hard cores, and limited specialization."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Surbhi Goel, Meena Jagadeesan, Michael Kearns et al.",
-        "categories": [
-          "cs.AI",
-          "cs.LG",
-          "econ.TH"
-        ]
-      }
-    },
-    {
-      "id": "66c97019eb7fbe0c095f4acebf777694e380b8b6ee00ee4409d0d9e1b086e8c2",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Learning One Decision Tree Across Survival Prediction Horizons",
-      "summary": "Learning One Decision Tree Across Survival Prediction Horizons。作者：Pedro Chumpitaz-Flores, Oscar Miranda。摘要：Survival pred",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11676v1",
-      "publishedAt": "2026-12-07T18:50:59+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the same subgroup definitions across horizons without substantially reducing predictive accuracy? We compare horizon-specific trees with a common-partition tree at matched per-tree size. The common tree minimizes a censoring-adjusted Brier loss and assigns each leaf a nonincreasing survival profile. Across ten right-censored datasets, held-out prediction differences are small on most datasets. The difference in minimum training loss between horizon-specific and common-partition trees varies across datasets, while imposing monotonicity adds negligible loss. Simulations further show that the predictive effect of requiring a common partition is not determined solely by whether the underlying partition changes over time. A mortgage termination application illustrates the resulting representation: one tree with a survival profile for each subgroup."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Pedro Chumpitaz-Flores, Oscar Miranda",
-        "categories": [
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "42fa5362343871b66a8b5854fc07b7b8dba3a8b03515d8f0ca3bc89043704443",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
-      "summary": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models。作者：Omer Haq。摘要：Beyond scaling",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11675v1",
-      "publishedAt": "2026-12-07T18:50:24+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal representations into language and re-encoding the resulting messages. We hypothesize that a learned latent communication medium can improve this information-computation trade-off by integrating distributed evidence in a persistent representation and directly modulating agent computation. We introduce HIVE (Hierarchical Intelligence via Emergence), an architecture for collectively adaptive language models in which a persistent probabilistic latent graph assimilates distributed experience and generates distinct SALM-style adaptations of individual observation and policy networks. The graph decouples the number of latent nodes from the number of agents and permits heterogeneous backbones, directed communication and shared uncertainty. We derive the unrestricted joint law and its independent first-order, fixed-connectivity and deterministic specializations, and develop Bayesian filtering, sequential importance sampling, variational learning and joint policy optimization. Shared graph uncertainty can induce action dependence even under conditionally independent policies. HIVE provides a framework for studying distributed memory, latent communication and collective adaptation. This is an architectural and mathematical preprint; empirical evaluation is ongoing."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Omer Haq",
-        "categories": [
-          "cs.LG",
-          "cs.AI",
-          "cs.CL",
-          "stat.ML"
-        ]
-      }
-    },
-    {
-      "id": "1ca119daa01fd3b98acefef6af19e1097ace9da362243de21e0637ba82a92c29",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy",
-      "summary": "MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy。作者：Liam Kenji Bray, Paxton Tran。摘要：Dr",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11671v1",
-      "publishedAt": "2026-12-07T18:48:41+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Drones that fly under dense canopy to see a lost person lose satellite navigation, and foliage absorbs their radio, so searching and communicating become one decision. MYCELIUM (Mobile-relaYed Coordination of Explorers for Lost-person search In Under-canopy Missions) makes it for a team of GPS-denied searchers among the trunks and relays above the canopy, minimising the time until the person is reliably located and responders know. Until the first detection, the team learns only from misses, so a team plan's expected cost has a closed form. This makes rollout over roles, which weighs each role switch against the current roles, cheap enough to run in flight. On 12 held-out forests built from public data, with the person possibly moving, MYCELIUM is expected to find and report the person in 127 of every thousand three-hour searches, against 77 for the best lawnmower sweep; it wins on every forest and reaches the sweep's three-hour total in about half an hour. It beats teams that stay connected or meet on a schedule and is statistically level with the strongest four-searcher teams. After a weak glimpse with no link, searching on is as good as any alternative tested; transmitting at once loses finds."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Liam Kenji Bray, Paxton Tran",
-        "categories": [
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "5186ac8c45686f42ef5ecd77b28ebf3cdae13ee35487de0049144773cd0b29fd",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
-      "summary": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics。作者：Olivier Gandouet, Paul",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11667v1",
-      "publishedAt": "2026-12-07T18:48:05+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because these conditions resist encoding as structured ratios or keyword rules, they rarely become maintained, point-in-time variables. We present SWELL, a pilot application that translates natural-language intents into persistent equity characteristics at a low marginal cost, which makes a hypothesis about disclosure about as cheap to test as a ratio. SWELL distills an LLM's judgment on a small passage sample into a lightweight classifier over frozen embeddings, which then propagates that judgment across the disclosure corpus and subsequent filings without further LLM inference. An equity research team has used SWELL on S&P500 annual filings since December 2025, as a screening instrument and as a source of findings; each characteristic is validated against conventional factor exposures, temporal persistence, and external market sensitivities before promotion. Against an exhaustive LLM reading of every passage on sixteen intents, the distilled classifier is the closest of the methods with no recurring cost on fifteen; across the production library it exceeds embedding retrieval on 91% of intents (61 of 67) under company-grouped cross-validation. The characteristics are persistent, and about half of their variance lies outside standard style and sector factors. We describe the system, the governance controls the pilot surfaced, and the work that remains before broader deployment."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Olivier Gandouet, Paul Kelendji, Armelle Jezequel et al.",
-        "categories": [
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "866d2598fc64eb18231bc657262ce7d9904c0cd6015b65eaddc5110af5c9db06",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
-      "summary": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection。作者：Jayanth Shreekumar, Sabine",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.11664v1",
-      "publishedAt": "2026-12-07T18:46:18+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected discontinuities arising from changes in system dynamics as they do not explicitly capture the causal relationships among system variables that govern the underlying nonlinear physical mechanisms. To address this gap, we introduce PIC-VAE, a physics-informed causal generative model for real-time anomaly detection that combines a variational autoencoder with a state-space structural causal model (SCM) that encodes the functional relationship of the system's physics. Physical priors constrain latent-state dependencies, while learned nonlinear mechanisms capture unknown causal interactions and temporal evolution. A structure-aware gated propagation mechanism enables context-only reconstruction for anomaly scoring and missing-measurement recovery. \\model also supports counterfactual ``what-if'' analyses for human-in-the-loop diagnosis. We evaluate PIC-VAE on real-world heavy-lift drone telemetry and the DAMADICS industrial actuator benchmark. On the drone data, we obtain lower nominal prediction errors than a fine-tuned Moirai transformer baseline. Ablations show that gated state propagation helps sustain anomaly detection under persistent corruption. On DAMADICS, we adapt the graph and retrain \\model to detect annotated real-world actuator faults. These results demonstrate that the PIC-VAE framework's potential to integrate physical causal knowledge with deep generative learning for robust anomaly detection across complex cyber-physical systems."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Jayanth Shreekumar, Sabine Brunswicker",
-        "categories": [
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "cda77c02c56389b85ee4bf4a4e2974833a3960238da0a4d554ab6ec6a37122cd",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as r",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "publishedAt": "2026-12-07T18:26:12+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "6abb1e4b4376cc0b825bb7c839f5d486dc5b255cce3648d2dbc00c1a5e48ff79",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "[双语]赌徒之刃连败狂赚76金 古风阵容到底怎么玩？Soju实战翻盘局 Lr0piD-lH7Y",
-      "summary": "UP主 声译看世界 · 1播放 · 62:47",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117746360654070",
-      "publishedAt": "2026-12-07T18:17:04+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "声译看世界",
-        "play": 1,
-        "bvid": "BV1krkXzVEUt",
-        "duration": "62:47"
-      }
-    },
-    {
-      "id": "38863059a59cfefa1130b2f3a889d882f7fb636548c245403c7763d6fbd53866",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "publishedAt": "2026-12-07T17:52:54+00:00",
-      "tags": [
-        "ai-news",
-        "Ars Technica"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "1a561ccb15de3a71ed7deb6477541627277690c8b94886f441f8be1752bb811c",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.08 录像",
-      "summary": "UP主 小叽播 · 7播放 · 300:7",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117746108996988",
-      "publishedAt": "2026-12-07T17:13:16+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 7,
-        "bvid": "BV1hPk9ztED8",
-        "duration": "300:7"
-      }
-    },
-    {
-      "id": "4cadf0a70a1a3cb7701c922f955bd610d138acdd74321b5749b9de76e45f344b",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "云顶之弈S19版本阵容攻略19.1花射德莱文组阵吃鸡思路详解",
-      "summary": "UP主 云顶王者课堂 · 1,369播放 · 7:15",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117746075436612",
-      "publishedAt": "2026-12-07T16:56:49+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "云顶王者课堂",
-        "play": 1369,
-        "bvid": "BV1ack9z8Ey2",
-        "duration": "7:15"
-      }
-    },
-    {
-      "id": "cba7a70e5cea8c8f885c67424a17aaeea947321b2e8b9538304c81aaeb3f362f",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal ju",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "publishedAt": "2026-12-07T15:47:33+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
       ],
       "body": [],
       "points": [],
