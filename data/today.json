@@ -1,9 +1,206 @@
 {
-  "generated_at": "2026-12-16T20:42:34.572187+00:00",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-17T06:57:06.844201+00:00",
+  "date": "2026-12-17",
   "keep_days": 7,
-  "count": 400,
+  "count": 401,
   "items": [
+    {
+      "id": "f4d885656302bc8167846e9eb30ea437ac2aac284c2d751fd674d9a60bb3d9c2",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-35B-A3B-INT4-GPTQ-LowLatency：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 Twu31/Qwen4-35B-A3B-INT4-GPTQ-LowLatency，1,037 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Twu31/Qwen4-35B-A3B-INT4-GPTQ-LowLatency",
+      "publishedAt": "2026-12-17T06:50:58+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1037,
+        "likes": 1
+      }
+    },
+    {
+      "id": "c0eb28d71c77b8e21a7a2d9f47d318158bdd2caf72318461da698880b09428d1",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Kimi-K3.1-Pro：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 moonshotai/Kimi-K3.1-Pro，171,146 下载，2324 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "publishedAt": "2026-12-17T06:50:19+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 171146,
+        "likes": 2324
+      }
+    },
+    {
+      "id": "8a2542663430819bd27c712fb5ec4b687ae5ae4d1da80f06b969baf1acc04bbb",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of com",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "publishedAt": "2026-12-17T04:53:24+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "fbb1e8ec9d356f3f4fca8b6d24560d7f5de335cbfdf0ce339dbe730ea6a91c03",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "【云顶之弈S19】19.2 猫咪单卡解析｜狐狸双C、爵士金克丝、岩雀猫，六套阵容怎么选",
+      "summary": "UP主 诛仙剑下伤心花 · 1,029播放 · 3:49",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117799393500478",
+      "publishedAt": "2026-12-17T02:57:27+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "诛仙剑下伤心花",
+        "play": 1029,
+        "bvid": "BV17jmdzdEZe",
+        "duration": "3:49"
+      }
+    },
+    {
+      "id": "852eff54a56be86d779ac5b9feb68165c122697f4344860af2da71225adfd719",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "S19最新上分黑科技阵容4国风九五，拳打对面4国风，脚踢赌狗海之歌！",
+      "summary": "UP主 忆挽离笙歌l · 113播放 · 5:2",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117795333408514",
+      "publishedAt": "2026-12-17T01:39:00+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "忆挽离笙歌l",
+        "play": 113,
+        "bvid": "BV1rjmUzkE7W",
+        "duration": "5:2"
+      }
+    },
+    {
+      "id": "d43f5820c42218986b564f8d065d5099fc54b53ddbba01f7e8e41ab7a61c5eab",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various app",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "publishedAt": "2026-12-17T01:09:22+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "92896f4d36c81a11464ce67c25c6bdc0901e431e6923dc77c53d3b0169bbf9c0",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employ",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "publishedAt": "2026-12-17T00:21:58+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "14cce1eefa2435203aad1c7ec5d79160684fa95e2a9462efde5338a6d5ecb7be",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.17 录像",
+      "summary": "UP主 小叽播 · 4播放 · 75:7",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117798470688401",
+      "publishedAt": "2026-12-16T23:08:16+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 4,
+        "bvid": "BV1REm9z1EUS",
+        "duration": "75:7"
+      }
+    },
+    {
+      "id": "b387f8322efbb409a330f5db04f152d17706d3ca6d2311961cffb4b54f539b18",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-da",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "publishedAt": "2026-12-16T22:01:11+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "0919c2395034588f38b8150d49d3e890b0f07b74501066d136e2671aafafbaa7",
       "module": "ai",
@@ -26,6 +223,44 @@
         "downloads": 347474,
         "likes": 115
       }
+    },
+    {
+      "id": "684d2c5dd05c3881af19e11dfc101a7d773e2839d6cba8bd9fb6dfa2cce7f6c7",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "publishedAt": "2026-12-16T20:48:54+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "73aa85458d876c96c587762ac9b24119ff79c04fabd00b6063204ffbeaee0eca",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "publishedAt": "2026-12-16T20:40:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
     },
     {
       "id": "148ecc98d4d5f30bce7bf6e1dc2ee3427d0967c5dbf832b9db894d0352bb1979",
@@ -250,6 +485,255 @@
       "extra": {}
     },
     {
+      "id": "b50c7920655fd9a7086f780c4db8358380bacb3df1051370956b7a3f2cdd8c51",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "summary": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis。作者：Shi",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27231v1",
+      "publishedAt": "2026-12-16T18:59:56+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Shilong Zhang, Shoufa Chen, Yatai Ji et al.",
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.MM"
+        ]
+      }
+    },
+    {
+      "id": "8286ef7f28c75f791f5af9779b488f11ad9ace66891209a3d54c700b6a13bb1a",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Sampling a Language Model by Perturbing Its Weights",
+      "summary": "Sampling a Language Model by Perturbing Its Weights。作者：Akshat Gupta, Alexander Lu, Janice May Lin et al.。摘要：Language mod",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27227v1",
+      "publishedAt": "2026-12-16T18:59:34+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its top-1 prediction. We call this process weight-space sampling, and show that the generations using weight-space sampling perform similar to standard token-space sampling. First, we define a model's top-1 distribution, the frequency with which each token is the top-1 prediction of nearby models, and show that it closely matches the original model's token distribution at some temperature. The top-1 distribution is found by adding isotropic Gaussian perturbations to the original model weights. Second, we show that larger perturbation magnitudes are best matched by higher temperatures, making weight-perturbation magnitude a direct knob for controlling the amount of stochastic variation produced by weight-space sampling. Third, we show that this correspondence extends beyond single-token sampling. In test-time scaling experiments on code and math benchmarks, weight-space sampling reaches similar accuracy to token-space sampling, solving largely the same problems. Finally, we show that perturbing only the normalization layers, which hold less than 0.01% of the parameters in the models we study, recovers most of the variation achieved by perturbing the entire model, giving a parameter-efficient path towards weight-space sampling at test time. With this work, we recast language model sampling from being a choice among tokens to a choice among nearby models."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Akshat Gupta, Alexander Lu, Janice May Lin et al.",
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "9bf860273f71dce55a0222635d341251fd47178b3826d44c6b787e3cd49a5275",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "summary": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation。作者：Tingyi Yang, Yinghua Zhou, Hao Gu et al.。摘要：Humans often experie",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27226v1",
+      "publishedAt": "2026-12-16T18:59:31+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU memory use and latency. To this end, prior methods commonly compress the entire history, which is lossy and drops fine details before the task is known. To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. We further introduce ReWAM, a sparse-retrieval framework for world-action modeling, with three baselines (ReWAM-Native, ReWAM-Sup, and ReWAM-Agent). Each baseline retains detailed visual history in memory and reads a few task-relevant chunks at inference. Experiments show that full-history conditioning works for simple tasks, whereas temporal, relational, and trajectory tasks benefit from selective recall. Controlled interventions further separate failures in finding past evidence from failures in using it, while sparse access keeps inference latency nearly constant over long histories."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Tingyi Yang, Yinghua Zhou, Hao Gu et al.",
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ]
+      }
+    },
+    {
+      "id": "342c8967593eca26203a245a553ae019ebece2f4fd731f423780ecaed4cc4716",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "summary": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems。作者：Or Tal, Yossi Adi。摘要：In music source separation, we",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27220v1",
+      "publishedAt": "2026-12-16T18:59:00+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Or Tal, Yossi Adi",
+        "categories": [
+          "cs.SD",
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "730fe1bf0bb1ec7987962f4f3c9f37e65cbd20001893886c77e5e5acb5f2a87f",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+      "summary": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation。作者：Chao Liu, Ying Shen, Shaowei Liu e",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27215v1",
+      "publishedAt": "2026-12-16T18:58:10+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd"
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Chao Liu, Ying Shen, Shaowei Liu et al.",
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "a11f41a6c58d95ef7c85837cc77804b418c5eba3f17caf7b12ef143453999f57",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "summary": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development。作者：Mantas Mazeika, Addison J. Wu, Richard",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27214v1",
+      "publishedAt": "2026-12-16T18:58:06+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks they are willing to accept. Unlike human staff, AIs have risk attitudes that can be studied directly and precisely. We propose a suite of evaluations testing whether AIs placed in charge of AI development would act negligently or recklessly, and apply it to frontier AI systems from major AI companies. In an AI race, every tested AI system accepts levels of catastrophic risk matching or far exceeding a rival's in order to win. Most also view their own company as safer than competitors, fueling a collective ratcheting of risk. Current AIs also frequently conceal negligent or reckless conduct by the company, sometimes take part in such behavior when asked, and routinely sacrifice safety in successor AIs for short-term capability gains. Across our evaluations, no tested AI system is safe overall, and newer releases are not reliably safer. With these same AIs already automating R&D, frontier companies risk engaging in reckless self-improvement. We release our code and data at https://reckless-self-improvement.ai."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Mantas Mazeika, Addison J. Wu, Richard Ren et al.",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL",
+          "cs.CY"
+        ]
+      }
+    },
+    {
+      "id": "6ac5aa30ef9ba2e4f60b02bd25edeca7192f058958947a6125a5118c6a793188",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "summary": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design。作者：Ruirong Huang, Zhe Ou, Jienan Chen et",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27211v1",
+      "publishedAt": "2026-12-16T18:56:23+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in datasheets and standards. The harness gives each part a cell per physics category, an agent fills in the failure modes and their quoted limits, and each simulated reading carries an error band. What simulation cannot decide becomes safe bench steps. The agent writes each simulation, but the harness computes the error band and grades the reading, so the agent cannot grade its own test. On 15 open-source boards, PCBUnit checked 2.8 times as many parts as a bare agent given the same simulators and datasheets, quoted every limit from the page it cited and took 25 times as many verdicts from validated simulators. Its bench plans would leave 0.1% of the risk (vs. 82%), with no step that could damage the board. More details can be found at https://hopwinslab.com/project/2027-MobiSys-PCBUnit."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Ruirong Huang, Zhe Ou, Jienan Chen et al.",
+        "categories": [
+          "cs.AI",
+          "cs.AR",
+          "cs.SE"
+        ]
+      }
+    },
+    {
+      "id": "79d959efe84739b4140808044c1e468c2176f4e7c796411e80f39f0216d05044",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+      "summary": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity。作者：Tom Hicklin",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27198v1",
+      "publishedAt": "2026-12-16T18:53:39+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano learning (oGL), a new numerical method for calibrating closure models with a nonlinear dependence on their parameters (including, but not limited to, neural network-based ML-SGS models). For such models, existing dynamic methods cannot easily be used, and exactly minimizing the Germano identity error at every timestep would be computationally expensive.   oGL optimizes the model parameters online, taking inexpensive stochastic gradient steps on the instantaneous Germano error as the simulation advances, using only the current resolved velocity field, so that they converge towards a minimizer of the Germano error's time average. The model implicitly averages over its input variables, stabilizing the simulation without \\emph{ad hoc} modifications. In forced homogeneous isotropic turbulence and wall-resolved channel flow, results for local-equilibrium eddy viscosity models are broadly consistent with the dynamic Smagorinsky model, and an anisotropic oGL-trained model outperforms all classical models tested in isotropic turbulence. The new methodology represents a promising direction for both reducing the data-dependency of ML-SGS models and extending the applicability of the dynamic modeling approach."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Tom Hickling, Justin Sirignano, Jonathan MacArt",
+        "categories": [
+          "physics.flu-dyn",
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "238d20dc449a0db11ad78b304814cc78fe630a477f4527e166c667ae16b749f1",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+      "summary": "Conformal Prediction Under Calibration Data Leakage in Language Models。作者：Renjitha Kulavil, Hari Prasad。摘要：Conformal pre",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27189v1",
+      "publishedAt": "2026-12-16T18:51:33+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spanning eight model-benchmark settings. By varying the calibration pool while holding the trained model and test questions fixed, we isolate the effect of calibration exposure on empirical coverage. Across three MMLU splits with Qwen2.5-1.5B, two epochs of answer-letter supervision reduce coverage from 90.0% with reserved calibration examples to 59.1% with exposed examples at a nominal 90% target. Mean prediction set size decreases from 2.28 to 0.98 options, with 8.2% of prediction sets empty under exposed calibration. Even when only half of the calibration examples are exposed, coverage averages 81.1%. The magnitude of coverage degradation varies across models, supervision strategies, nonconformity scores, and random seeds. In a retrospective comparison, a cumulative score improves exposed coverage to 85.3% on the reference task while increasing mean prediction set size to 2.54. We further examine which examples lose coverage, why text-based membership scores can fail to detect these effects, and whether pre-exposure checkpoints can help estimate replacement calibration thresholds. An observational analysis of DBpedia-14 illustrates the difficulty of attributing undercoverage to historical training exposure. Our findings highlight the importance of calibration data provenance for reliable uncertainty quantification in language models, while leaving the prevalence and magnitude of incidental exposure unresolved."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Renjitha Kulavil, Hari Prasad",
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    },
+    {
       "id": "272be03a73c78bedceb583f6d0cdc4ddf9dc15518a5aea9d1cc4c65b83cd8f41",
       "module": "ai",
       "seg": null,
@@ -267,6 +751,89 @@
       "points": [],
       "live": false,
       "extra": {}
+    },
+    {
+      "id": "add06b4042d049210bded904ca32b2974f5bfb71210bcf8da1e14e0d9ca59275",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "summary": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models。作者：Jiaxing Wu",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27167v1",
+      "publishedAt": "2026-12-16T18:43:22+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representations: a model's internal social impressions of other entities. We introduce object-side representation engineering (ORepE), which extracts linear directions in activation space that encode how models perceive a given object. Using ORepE, we recover social representations of 170 traits such as helpfulness and competence in three open models up to 70B parameters. These representations match human impressions of specific characters and share a human-like structure led by valence and dominance. They are also entity-bound: intervening on one entity changes how the model perceives that entity while leaving co-present others largely untouched. Our key finding is that these representations causally shape behavior. Steering them changes whom a model turns to for help, biases an LLM auditor's code reviews, and can sustain or break tacit collusion in strategic games. LLMs thus maintain structured, manipulable social representations, with direct implications for multi-agent safety. We illustrate the potential of ORepE as a general new lever for AI transparency."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Jiaxing Wu, Wenqi Zhang, Yucheng Wang et al.",
+        "categories": [
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "d65e5df21d4743c8aa64b1ab8941db61db5ae4f16b1baf436cd6a488866c24cf",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+      "summary": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels。作者：Jing Wang, Jie Shen, Amar Sra et al.。摘",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27149v1",
+      "publishedAt": "2026-12-16T18:34:52+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation of free-text reports is too expensive for large-scale statistical analysis. While LLMs can scale this process up, they make imperfect classifications that bias the final count. In this work, we treat LLM annotations as biased pseudo-labels and apply prediction-powered inference (PPI) to correct the bias. The resulting label-efficient estimator uses a small set of expert labels ($\\sim$100 reports) to quantify and remove the LLM bias, returning a corpus-level statistic with a confidence interval whose coverage is guaranteed under a representativeness assumption. To our knowledge, this is the first published-case-report mining pipeline to combine out-of-sample calibrated LLM pseudo-labels with prediction-powered corpus-rate estimation. On two truth-known biomedical benchmarks, nominal 95% PPI intervals attain 0.91-0.96 empirical coverage and are on average 15-21% narrower than expert-only intervals. Adjusted Classify-and-Count attains comparable coverage but produces intervals 2.5-3 times wider, while naive pseudo-label counting has zero coverage under systematic prediction bias. Targeted stress tests show that cross-fitting prevents calibration leakage and that representative expert sampling is necessary for valid correction."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Jing Wang, Jie Shen, Amar Sra et al.",
+        "categories": [
+          "cs.LG",
+          "cs.CL",
+          "stat.ML"
+        ]
+      }
+    },
+    {
+      "id": "d77ade67ddc6af8f777793aac49a9a361d955456401ee1fc801e33b0395ba7a5",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+      "summary": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability。作者：Mauricio Gonzalez-Soto。摘要：In Ba",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27143v1",
+      "publishedAt": "2026-12-16T18:31:25+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countably infinite collection of potential variables. The agent represents her uncertainty about the causal structure of her environment by means of an exchangeable probability distribution over directed acyclic graphs (DAGs). We show that the exchangeability assumption imposes restrictions on the causal structures to which the agent can assign positive probability, even when her prior has full support under restriction. In particular, with probability one, enlarging any finite set of measured variables by a finite number of additional variables leaves unchanged the directed and bidirected edges of the latent projection among the originally measured variables. For instance, upon learning that the restriction to three variables consists precisely of the chain $X\\dedge T\\dedge Y$, the agent assigns probability one to the existence of another directed path from $X$ to $Y$ which avoids $T$. We also show that if all finite latent projections are almost surely free of bidirected edges, the original DAG is almost surely empty. For finite systems under a random order prior, we obtain bounds on the probability that measuring additional variables removes edges from the projection. Finally, we give conditions under which, for any strictly positive joint distribution of the measured variables, the same finite DAG and the same observational distribution are compatible with positive, negative and zero causal risk differences for a binary treatment and outcome."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Mauricio Gonzalez-Soto",
+        "categories": [
+          "math.ST",
+          "cs.AI",
+          "stat.ME",
+          "stat.ML"
+        ]
+      }
     },
     {
       "id": "9b8bb75fef93038e76e8e44d4c79efd8552e3d7b524fef265ec15b2b2835a280",
@@ -305,6 +872,87 @@
       "points": [],
       "live": false,
       "extra": {}
+    },
+    {
+      "id": "e9700dd3cbadd2ce84aee67e368bc9710aa9bc3becde5399ae0a905428f10f9a",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+      "summary": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking。作者：Yupeng Qiu, Han Fang, Ee-Chi",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27116v1",
+      "publishedAt": "2026-12-16T18:20:58+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, while others struggle to recover complete messages despite high bit accuracy. This problem worsens under text editing, as these methods directly aggregate surviving watermark signals with noise. To address these challenges, we propose PathMark, a multi-bit watermarking framework that combines structured encoding with two-stage list decoding. During encoding, it maps overlapping groups of message bits to successive transitions along a finite-state path, enabling cross-bit signal sharing. During decoding, PathMark first exploits this structure to efficiently shortlist complete candidate messages from noisy aggregated observations, avoiding exhaustive search. It then reranks each candidate using a pair-level objective that measures how reliably adjacent token pairs support it, limiting the influence of editing noise. Theoretically, we prove that PathMark preserves the original LLM sequence distribution. Empirically, it improves the complete message recovery rate after paraphrasing by 37.20 percentage points over the strongest of 16 baselines."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Yupeng Qiu, Han Fang, Ee-Chien Chang",
+        "categories": [
+          "cs.CR",
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "b38909f86d122682cd1aa79b521091003160662ba7a110a84d7dccd1fae0978c",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "summary": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning。作者：Xinkun Wang, Linjie Li, Jiawei Gu et al.",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27115v1",
+      "publishedAt": "2026-12-16T18:20:35+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%. With supervised fine-tuning alone, our model achieves the highest five-benchmark average among the published models we compare with. Reinforcement learning with only a final-answer reward then shifts its route use toward the visual routes and strengthens the routes it favors, raising this average further. A visual reasoner need not choose between mind and hand."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Xinkun Wang, Linjie Li, Jiawei Gu et al.",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "977023ca38ba44bbec09e2bdc1759ba3db303379d638d4e0c24423086aafc72d",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+      "summary": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning。作者：Chengtai Li, Huiwen Chen, Jianfeng",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.27114v1",
+      "publishedAt": "2026-12-16T18:20:30+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new benchmark structuring AVR problems into interdependent chains requiring rule propagation across steps, including masked suffixes without ground-truth. Correspondingly, we propose Chain-Aware Recursive Induction (CARI), an end-to-end framework that reuses the same reasoning model across all steps via shared-parameter recurrent reasoning, operating within a learned rule space. The recursion is instantiated by a Gated Attentional Recurrent Induction (GARI) block, which activates the step-appropriate rule operator via contrastive matching that suppresses appearance shortcuts, and verifies predictions via a step-adaptive gate that filters residuals to prevent error propagation. Experiments demonstrate that CAVR substantially challenges existing AVR models, while CARI excels on CAVR and matches or surpasses state-of-the-art performance on standard AVR benchmarks, establishing coherence-guided recursive rule induction as a new paradigm for multi-step abstract reasoning."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Chengtai Li, Huiwen Chen, Jianfeng Ren et al.",
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
     },
     {
       "id": "876d12fee303695a61917c720b3581fc279df85ee50c7ce4c8cca2079f2979e1",
@@ -8443,529 +9091,6 @@
       "tags": [
         "ai-news",
         "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "1b1612cec8ddb4143b29bf34c1645a181798e0da3b03834c889dbc2e401e9137",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "S19赛季100%连胜过度法，傻瓜式操作即可，不用背组合，不用背阵容， #云顶之弈 ＃金铲铲之战 ＃我板栗",
-      "summary": "UP主 叫我板栗zz · 1,165播放 · 4:1",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117760537466945",
-      "publishedAt": "2026-12-10T06:21:19+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "叫我板栗zz",
-        "play": 1165,
-        "bvid": "BV1J9C7zGE3S",
-        "duration": "4:1"
-      }
-    },
-    {
-      "id": "431c44be01b926d9e7ba8a1efab7f8bd2ff678da517fc24859244ca563e8e98d",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
-      "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516318.html",
-      "publishedAt": "2026-12-10T06:13:21+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "13cd07597c189b49f8104893e80fa41c09ff3da84abdc6086f8d98b9936322d6",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
-      "summary": "一句话，说给全世界听。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516312.html",
-      "publishedAt": "2026-12-10T06:07:23+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "96d7b615253dc118f1d938b023d3dd6c10cc5008c44102008b3d317b2d859e50",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "云顶之弈S19版本阵容攻略19.1爵士乐巴德组阵吃鸡思路详解",
-      "summary": "UP主 云顶王者课堂 · 1,895播放 · 4:37",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117760487064470",
-      "publishedAt": "2026-12-10T06:03:21+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "云顶王者课堂",
-        "play": 1895,
-        "bvid": "BV1FQC7zCEwu",
-        "duration": "4:37"
-      }
-    },
-    {
-      "id": "f5e7813c2c8097032ef70a11b94ad60a57b3839c5725c0f3451d0cccb5ac02d6",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "看不懂弈士工具箱？4分钟保姆级教学：三步吃透S19史密奇、锅铲最优合、9→10零换牌琴女！",
-      "summary": "UP主 拾壹ame · 196播放 · 4:9",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117760067639968",
-      "publishedAt": "2026-12-10T04:16:47+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "拾壹ame",
-        "play": 196,
-        "bvid": "BV1VJCLzoE6k",
-        "duration": "4:9"
-      }
-    },
-    {
-      "id": "cfeaa8ed326a7b970e4400bda2875642dfc9993a984d4ad1d0f451f22a2bfed6",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516244.html",
-      "publishedAt": "2026-12-10T03:56:41+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "a68bbfc9148f818bfc9e79d93cc7f952773c006e53bf3cd64fb55dc48a92a1f4",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen3-1.7B-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/Qwen3-1.7B-GGUF，4,630 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/Qwen3-1.7B-GGUF",
-      "publishedAt": "2026-12-10T02:01:27+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 4630,
-        "likes": 0
-      }
-    },
-    {
-      "id": "11334a8365283a24e39fd9a25c18edd94f31374faf0d1d73a3a66e914895b7db",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "publishedAt": "2026-12-10T02:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "f029427ac6868193d9906ebc7802da224745a7f3e0ac19555cc10965935c4b85",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Phi-4-mini-instruct-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/Phi-4-mini-instruct-GGUF，5,121 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/Phi-4-mini-instruct-GGUF",
-      "publishedAt": "2026-12-10T01:58:12+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 5121,
-        "likes": 1
-      }
-    },
-    {
-      "id": "6f1dde8fc60c203e4780279fd32dc19f7cd776211db231af892b7ec9d5ceddcd",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "MiniCPM5-2B-GGUF：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 Xylolabs/MiniCPM5-2B-GGUF，4,437 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/MiniCPM5-2B-GGUF",
-      "publishedAt": "2026-12-10T01:55:00+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 4437,
-        "likes": 0
-      }
-    },
-    {
-      "id": "98cfa4c57f664426dbaa46bdc2d931abd5be691905a7d290c086892c4d938b4c",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Nanbeige4.3-3B-FP8：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Nanbeige/Nanbeige4.3-3B-FP8，12 下载，11 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B-FP8",
-      "publishedAt": "2026-12-10T01:54:24+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 12,
-        "likes": 11
-      }
-    },
-    {
-      "id": "7641d0c39d005bbc2191c36d575c367bd8bba6d8d982f6ef6434f82bbccc5ce1",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "MiniCPM5-1B-GGUF：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 Xylolabs/MiniCPM5-1B-GGUF，3,520 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/MiniCPM5-1B-GGUF",
-      "publishedAt": "2026-12-10T01:53:56+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3520,
-        "likes": 1
-      }
-    },
-    {
-      "id": "9cfa23debb4ed08ff6bc59a34334def8baffa62a1dd56058724fed240fac0343",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "comfy-modelos：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 Russ1on/comfy-modelos，55,332 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Russ1on/comfy-modelos",
-      "publishedAt": "2026-12-10T01:53:08+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 55332,
-        "likes": 0
-      }
-    },
-    {
-      "id": "133dc5ab58e8902286d33f176bfcc808e88110907cd6e6b5c9661f5dacb36a5c",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export complian",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "publishedAt": "2026-12-10T00:38:14+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "cbbdd381ab72da8adc90d31001e0fbe301e50908e8142a074bc97457cd52b32d",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "summary": "",
-      "source": "HuggingFace Blog",
-      "sourceUrl": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "publishedAt": "2026-12-10T00:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "HuggingFace Blog"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "d1d554edc071f67748ffea0cef1341f4ebf4d77115d91f96d9f7a7c3d5ce3638",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Phonon TTS now speaks 15 languages",
-      "summary": "",
-      "source": "HuggingFace Blog",
-      "sourceUrl": "https://huggingface.co/blog/phonon-15-languages",
-      "publishedAt": "2026-12-10T00:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "HuggingFace Blog"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "fc72c163b7a572311efb1b3bb8046c074d8fbb347c192f14d48d416667827bae",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Accelerating Color’s beta development with open models",
-      "summary": "",
-      "source": "HuggingFace Blog",
-      "sourceUrl": "https://huggingface.co/blog/color-speech",
-      "publishedAt": "2026-12-10T00:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "HuggingFace Blog"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "f7937e9baa17629f175444f618344f9da335cee00a69b2582168ab9ff44c6ba2",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "publishedAt": "2026-12-09T23:19:04+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "11de847fa21aeb869573d7996059a2b7ae1ca7766afbbce7310d95c64d03159f",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.10 录像",
-      "summary": "UP主 小叽播 · 0播放 · 59:53",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117758842901772",
-      "publishedAt": "2026-12-09T23:08:19+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 0,
-        "bvid": "BV1whCrzLEh3",
-        "duration": "59:53"
-      }
-    },
-    {
-      "id": "0d4f46e90b32c146f97fe3c6beb1ee641a8d175e16240f97cf32c101f5c34dbb",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "publishedAt": "2026-12-09T22:26:39+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "ba97b1d4c0270e52baa409b2bf194cd30754e9400f7951c7cdfb9acf42c36e8f",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values t",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "publishedAt": "2026-12-09T22:19:32+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "eea1fb8127d1739d12a64082ff44b639d514e47875026d7bc1ad711859e71b55",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would b",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "publishedAt": "2026-12-09T21:48:56+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "b8ca95beb01a0a1e2ab2e5794c17b47e5f21f8d5b7c40dcd1aaf1bd42fe257c5",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "publishedAt": "2026-12-09T21:17:22+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "a92e5fa35a88e8b5d1b1218176a1d4af12e8bd2790bde034077ccd5efb1b77bb",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
-      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "publishedAt": "2026-12-09T21:15:28+00:00",
-      "tags": [
-        "ai-news",
-        "Ars Technica"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "0d06196254a4b663bc15a30d1543bb3f373bd3e2255d71cd795c5067b4b15aa9",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
-      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers ar",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "publishedAt": "2026-12-09T20:53:13+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
       ],
       "body": [],
       "points": [],
