@@ -1,9 +1,346 @@
 {
-  "generated_at": "2026-12-18T06:18:58.962284+00:00",
+  "generated_at": "2026-12-18T17:15:36.284080+00:00",
   "date": "2026-12-18",
   "keep_days": 7,
   "count": 369,
   "items": [
+    {
+      "id": "3fa4b3f8209cfc3b458ae1897066719760403325a82c8ee7105e8a7ae1ad01fb",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Gemma-4-E4B-json-repair-V4-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 HenryBingleton/Gemma-4-E4B-json-repair-V4-GGUF，1,908 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/HenryBingleton/Gemma-4-E4B-json-repair-V4-GGUF",
+      "publishedAt": "2026-12-18T17:14:52+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1908,
+        "likes": 1
+      }
+    },
+    {
+      "id": "61cc31d7f2a96a76dce54657491b62fbc7dcff5b19629a7f0f1a83a28e2ed51d",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "kairos-sotos-3.5-moe-26b：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 Walkowicz/kairos-sotos-3.5-moe-26b，2,563 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Walkowicz/kairos-sotos-3.5-moe-26b",
+      "publishedAt": "2026-12-18T17:13:32+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2563,
+        "likes": 0
+      }
+    },
+    {
+      "id": "18c206131d1914fc9c4e8c794cbdba7d3ea7c480c58e33e8000b3c4be99d8856",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "kairos-sotos-3.5-1.7b：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 Walkowicz/kairos-sotos-3.5-1.7b，1,593 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Walkowicz/kairos-sotos-3.5-1.7b",
+      "publishedAt": "2026-12-18T17:13:25+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1593,
+        "likes": 0
+      }
+    },
+    {
+      "id": "120074f231bfe1c0fb9193b55def62bf396b2ec562aa0c3390703cd591494092",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.19 录像",
+      "summary": "UP主 小叽播 · 0播放 · 60:1",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117808386019383",
+      "publishedAt": "2026-12-18T17:11:27+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 0,
+        "bvid": "BV14hUvzUERg",
+        "duration": "60:1"
+      }
+    },
+    {
+      "id": "aa0d4d166ae48d54e8e4afd4e1099e1e33ccb8b1aa473680e34d4f512a49ac7b",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "NemoChonk-Flash-422B-A24B-Preview：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 mistralai/NemoChonk-Flash-422B-A24B-Preview，1,840 下载，477 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "publishedAt": "2026-12-18T17:04:41+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1840,
+        "likes": 477
+      }
+    },
+    {
+      "id": "cc2416c6927b9df823d9493cfbf905d26c017457c81a9645b995e38285dbd2ff",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "NemoChonk-Nano-95B-A7B-Preview：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 mistralai/NemoChonk-Nano-95B-A7B-Preview，6,081 下载，1314 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "publishedAt": "2026-12-18T17:04:27+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 6081,
+        "likes": 1314
+      }
+    },
+    {
+      "id": "a322e8a4e3f1c58b9a5a3089f106c141bf9cd8f16a0e54a9c105d9595f39be89",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen2.5-Coder-7B-Go-FIM-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 OpenInline/Qwen2.5-Coder-7B-Go-FIM-GGUF，1,409 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/OpenInline/Qwen2.5-Coder-7B-Go-FIM-GGUF",
+      "publishedAt": "2026-12-18T17:04:22+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1409,
+        "likes": 0
+      }
+    },
+    {
+      "id": "8aeb6b50b77d4446acd867fb4a7892c278ca90615030a57527d2181f655e11bf",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen2.5-Coder-1.5B-Go-FIM-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 OpenInline/Qwen2.5-Coder-1.5B-Go-FIM-GGUF，1,608 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/OpenInline/Qwen2.5-Coder-1.5B-Go-FIM-GGUF",
+      "publishedAt": "2026-12-18T17:04:16+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1608,
+        "likes": 0
+      }
+    },
+    {
+      "id": "b43eaee35e825a1b78ca877c109c92b47c6d35a9fabe393f47a867c988c67979",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "publishedAt": "2026-12-18T17:00:22+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "44865e2f1e485131802236014ce768228f8623fe61f669a0a532e49a1f13e2ad",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "publishedAt": "2026-12-18T16:33:45+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "4973f7e9ef87c3b3c78d4d341b93afb211e788261ae078957dd23f8241eff345",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "publishedAt": "2026-12-18T16:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "6d5acba1c9688af7451b74b81b296707a8636d6f89b425f34b7ab469b7acb748",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the com",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "publishedAt": "2026-12-18T13:00:03+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "8b37282b6c47db66701f1bb4560f1797db27b2fa3145b805d5fa9abd3d5b02e9",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "海斗16.24套路总结：夺萃重棍猴，AD塞拉斯，电刀AP熊，基克帝国开团坦克，法转物APEZ",
+      "summary": "UP主 化学催化剂i · 38,579播放 · 9:12",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117805181638626",
+      "publishedAt": "2026-12-18T10:00:00+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 强化 套路"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "化学催化剂i",
+        "play": 38579,
+        "bvid": "BV1w9U8zbEL3",
+        "duration": "9:12"
+      }
+    },
+    {
+      "id": "ab18a74f30b36b0f536fb86aec132ea7c1f5f9b036a5185cca95be263a067057",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "版本更新后《最强五大阵容排行》 19.2版本更新后，最新最强阵容，王者局只有这些阵容能玩，新手保姆级教学，全程高能干货，学会轻松上王者",
+      "summary": "UP主 游戏百科小知识 · 556播放 · 6:10",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117806322484646",
+      "publishedAt": "2026-12-18T08:20:30+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "游戏百科小知识",
+        "play": 556,
+        "bvid": "BV1LxUazxEUi",
+        "duration": "6:10"
+      }
+    },
+    {
+      "id": "986d0aed07ca9a9c8e80cca78b9f8d5c1d678bed65f937fc59a5acd767cba3ac",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "海斗战犯套路《队友为你的抽卡运气买单系列》魔切帽子影炎丢子卡莎",
+      "summary": "UP主 2026年度下饭UP主晚不安 · 83播放 · 0:23",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117806003652537",
+      "publishedAt": "2026-12-18T06:59:52+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 强化 套路"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "2026年度下饭UP主晚不安",
+        "play": 83,
+        "bvid": "BV1rRUazvESv",
+        "duration": "0:23"
+      }
+    },
     {
       "id": "28a004611e4e70e0011d691c5ea020e1c5126feba699f33e2bc7e114429fd0c4",
       "module": "ai",
@@ -200,6 +537,25 @@
       "extra": {}
     },
     {
+      "id": "3d5c4581bf7892f48f2fa92c892331a8f3d4eaf6f51b81fbf775687cb708ae67",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was comin",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "publishedAt": "2026-12-18T01:32:25+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
       "id": "8a8dd48bbeab43057404eb1c9a0fd7899202d9174f447365ba91b897fb47dfb4",
       "module": "ai",
       "seg": null,
@@ -212,6 +568,25 @@
       "tags": [
         "ai-news",
         "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "68b52ff94d7c64bae23992f87edb3ea6cd915cd72db14c05bc0d38e852243d2a",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "",
+      "source": "HuggingFace Blog",
+      "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "HuggingFace Blog"
       ],
       "body": [],
       "points": [],
@@ -7883,349 +8258,6 @@
           "stat.ML"
         ]
       }
-    },
-    {
-      "id": "aa5f9fc961fbb0568b74b2be8c973f118d60f890bd052dcbc5a4ae9ea1fd7378",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.12 录像",
-      "summary": "UP主 小叽播 · 46播放 · 300:8",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117768758232607",
-      "publishedAt": "2026-12-11T17:13:04+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 46,
-        "bvid": "BV1T1CdzwEJC",
-        "duration": "300:8"
-      }
-    },
-    {
-      "id": "2e6a1570a13be9c510762c6436e46e3d9a0efc2e6d2a03b8883db29790a27d83",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10%",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "publishedAt": "2026-12-11T16:10:27+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "371970cb08271ec8346e58b19c5186043d7f45026f6e1264bf0764b1ad1b6b11",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifesty",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "publishedAt": "2026-12-11T16:05:06+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "b05cc6c4913b0a350e7670f277e8c30bb607a7e52afd807cce8820597dbbec06",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "DopeRef：image-to-video 模型更新",
-      "summary": "HuggingFace 主流 image-to-video 模型 CCP6/DopeRef，1,063 下载，19 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/CCP6/DopeRef",
-      "publishedAt": "2026-12-11T16:02:50+00:00",
-      "tags": [
-        "huggingface",
-        "image-to-video",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1063,
-        "likes": 19
-      }
-    },
-    {
-      "id": "9b1d6cef4d657056161d43783e7d51050bf9ffcf8a0bdae2bddc6d21f12f80d3",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "reForge：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 rucheo83a/reForge，6,206 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/rucheo83a/reForge",
-      "publishedAt": "2026-12-11T16:01:23+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 6206,
-        "likes": 0
-      }
-    },
-    {
-      "id": "3c7e3f340e14653892e8a4bf747bd29734b0d593d7605957df424b56d0400e67",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Jensen Huang had another bad day in Congress",
-      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothin",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "publishedAt": "2026-12-11T15:59:27+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "de091ed271d5f7450a4fd81bf17959415105d7a50f6baf72faeb8c32003ffdce",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "The minimalist phones are starting to figure it out",
-      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "publishedAt": "2026-12-11T15:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "9f7ec08d3724152fb282c6f659bd51e679a008ff30f2bb595679a4cbd3534b65",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "金铲铲【摇钱树主唱艾希】俄洛伊每释放技能就能掉落金币，阵容成型强度还很高。更新后T0级赌狗阵容！！【金铲铲之战】",
-      "summary": "UP主 铲铲小辉 · 172播放 · 1:1",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117768087150505",
-      "publishedAt": "2026-12-11T14:16:46+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "铲铲小辉",
-        "play": 172,
-        "bvid": "BV1SHCoziE1E",
-        "duration": "1:1"
-      }
-    },
-    {
-      "id": "baedfb31b8a1bef8e6db5bd7e39577f2b8a7aaaae7930ebe02e690c4aa3a7cfe",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "summary": "两款语音模型，一并放送",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516661.html",
-      "publishedAt": "2026-12-11T14:12:47+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "48b8cc435811e83f81db464ab2f9dbdd0b97a2945a7cd6b998ca3a6b889534e7",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "summary": "SenseNova Realita",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516571.html",
-      "publishedAt": "2026-12-11T13:53:48+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "474c0ec08d5271b733205a1cf3900834878d88cd23caeaa61fce35d99176f2d2",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Meta’s Muse Charm is a little too cute",
-      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "publishedAt": "2026-12-11T13:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "2e439e9a7832357b936796d0b0721d205ac442ecbce6d8ebc3761e8740fc9a36",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI -",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "publishedAt": "2026-12-11T13:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "58572395e8132c130656af9ea2cdd3ead346f8732f8c4c2428f86a88d9aa12bd",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "summary": "“部分前沿研究能力超出预期”",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516558.html",
-      "publishedAt": "2026-12-11T10:59:39+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "eaed17bd09b934b64583a8d9cd5cc2a8eab32c12fb7964799d9ef4c90ed4aed3",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anyth",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "publishedAt": "2026-12-11T09:07:13+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "2a3f921404caf949ea075217d8c82bc7cf3d35afe2ad647d80ab4a6659a56cca",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516554.html",
-      "publishedAt": "2026-12-11T08:36:54+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "dd469bebe09b6686907cc0e532c1b33c416fb6f04a9d7235d37f6799d55b50cc",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "summary": "攻坚整机推理、端云协同与内生安全三道关",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516549.html",
-      "publishedAt": "2026-12-11T08:31:46+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "c67d5f1b413a6f02d44c2e4e07f208a110a4a4a2dbcdd90c92963c832499d493",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "publishedAt": "2026-12-11T07:41:20+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
     }
   ]
 }
