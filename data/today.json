@@ -1,9 +1,162 @@
 {
-  "generated_at": "2026-12-20T05:58:14.329876+00:00",
+  "generated_at": "2026-12-20T16:40:07.151099+00:00",
   "date": "2026-12-20",
   "keep_days": 7,
-  "count": 355,
+  "count": 350,
   "items": [
+    {
+      "id": "360d993e1bd32ee4a935d1d377919613a1eb04e32b62c02b374bd7eaf35d6cc3",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "tif1-lfm3-runs2：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 tracinginsights/tif1-lfm3-runs2，3,438 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/tracinginsights/tif1-lfm3-runs2",
+      "publishedAt": "2026-12-20T16:38:32+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3438,
+        "likes": 0
+      }
+    },
+    {
+      "id": "4a8181031bb6ebba1e75c8258796303dfc7dd336c275590d065e79242079bc94",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen3.5-4B-Base-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/Qwen3.5-4B-Base-GGUF，3,449 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Xylolabs/Qwen3.5-4B-Base-GGUF",
+      "publishedAt": "2026-12-20T16:38:23+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3449,
+        "likes": 0
+      }
+    },
+    {
+      "id": "7edd1a7f024d8eb25335b90d901f8e6784d43ef57d4acb621fd7686b5e882347",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "ScarletKc-3.0-Flash-ST-v3.6-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 RINMASHIRO/ScarletKc-3.0-Flash-ST-v3.6-GGUF，2,807 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/RINMASHIRO/ScarletKc-3.0-Flash-ST-v3.6-GGUF",
+      "publishedAt": "2026-12-20T16:34:39+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2807,
+        "likes": 0
+      }
+    },
+    {
+      "id": "e0cc75584aa0bf41db747b59b2e4af61797a4610eda58eaa7f5793c4caf0643f",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "RINMASHIRO-ST-QWEN-4-35B-A3B-v1.0-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 RINMASHIRO/RINMASHIRO-ST-QWEN-4-35B-A3B-v1.0-GGUF，1,872 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/RINMASHIRO/RINMASHIRO-ST-QWEN-4-35B-A3B-v1.0-GGUF",
+      "publishedAt": "2026-12-20T16:34:33+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1872,
+        "likes": 0
+      }
+    },
+    {
+      "id": "c582ea0a66efaff0e497f92f90da312ded0517900c59bf5388a0c8fba105fc09",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-35B-A3B-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 Xylolabs/Qwen4-35B-A3B-GGUF，214,920 下载，3 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Xylolabs/Qwen4-35B-A3B-GGUF",
+      "publishedAt": "2026-12-20T16:30:08+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 214920,
+        "likes": 3
+      }
+    },
+    {
+      "id": "bd1ff4f95c937e845d92132c5b992b4d0ff7b3c54257e72178fea028d53087f1",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "publishedAt": "2026-12-20T16:10:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "9cdca925f93b65d9b835ee55bd5be69cb201696e50290c63c3a7cb7ae6fba8c6",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some o",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "publishedAt": "2026-12-20T11:59:15+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "62d001e0eb0c2a5f68ebcaffa184e264d8587aaa5269dca4aa00bc19b63f37fa",
       "module": "ai",
@@ -7581,262 +7734,6 @@
         "bvid": "BV1z4CUzcEWZ",
         "duration": "297:41"
       }
-    },
-    {
-      "id": "8fb62d99f724357f890eef6e086b1231e3d00b2224298153bee0dcdfdfe71afa",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "publishedAt": "2026-12-13T16:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "fba228af2d187befe92084f46ba815abe40a8a48f6ba2830b6cd4fdf5d9e572b",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "publishedAt": "2026-12-13T15:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "45bc13780ef102e276c34cb8c3b12244b9f74ba02ff0a26007a2519c78817176",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "2026年度AI十大趋势发布｜量子位智库",
-      "summary": "如何组织智能成为关键命题",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516918.html",
-      "publishedAt": "2026-12-13T14:40:54+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "f4539d88aaa22f239a96a0e3adf6efe40bc8db72775c3216b0fe2742e4705c08",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
-      "summary": "量子计算将以“双指数规律”增长",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516805.html",
-      "publishedAt": "2026-12-13T14:35:32+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "b5be827972306289f4c8cc748f984db4f356b6c74a057f330a6c65269c52a115",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "ThoxDecide-3B：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Thox-ai/ThoxDecide-3B，1,055 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Thox-ai/ThoxDecide-3B",
-      "publishedAt": "2026-12-13T14:09:36+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1055,
-        "likes": 0
-      }
-    },
-    {
-      "id": "4295f51d27956695d00e73b5b968fa5616b280a4a39dacb61d4858817e7e39b5",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-35B-A3B-Dflash2-MLX-4bit：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 exa-quants/Qwen4-35B-A3B-Dflash2-MLX-4bit，1,489 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/exa-quants/Qwen4-35B-A3B-Dflash2-MLX-4bit",
-      "publishedAt": "2026-12-13T14:08:23+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1489,
-        "likes": 2
-      }
-    },
-    {
-      "id": "888d6ccf9c3ddbfb2fb5c3aa3b71d1a8cc0924278d2c9fd12ad6581a6942d3c7",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-35B-A3B-Dflash2-MLX-8bit：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 exa-quants/Qwen4-35B-A3B-Dflash2-MLX-8bit，1,660 下载，4 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/exa-quants/Qwen4-35B-A3B-Dflash2-MLX-8bit",
-      "publishedAt": "2026-12-13T14:08:22+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1660,
-        "likes": 4
-      }
-    },
-    {
-      "id": "1dd13916d26e92b4a03e92df76b12094d40cfd81475fa07968bda70b70fe2825",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "gemma-4-12B-ApertureLine-WIP-GGUF：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 shrugging-shoulders/gemma-4-12B-ApertureLine-WIP-GGUF，1,247 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/shrugging-shoulders/gemma-4-12B-ApertureLine-WIP-GGUF",
-      "publishedAt": "2026-12-13T14:03:28+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1247,
-        "likes": 1
-      }
-    },
-    {
-      "id": "560872a7135c8a26e53a79ef678bed38bccb5a98c0659ba3f364dbf6306255fb",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "【版本强势】编舞永恩厄斐琉斯 爆杀各路赌狗阵容【金铲铲之战】【云顶之弈】【s19】",
-      "summary": "UP主 珊璞_唻唻 · 608播放 · 2:12",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117778673572575",
-      "publishedAt": "2026-12-13T11:09:33+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "珊璞_唻唻",
-        "play": 608,
-        "bvid": "BV1QRCCziEkC",
-        "duration": "2:12"
-      }
-    },
-    {
-      "id": "70e5486b7923f1f13ad2df50ced0eef0c90c606bf47ce257d8e62b3410944fd5",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "【版本强势】5钢编舞永恩厄斐琉斯 爆杀各路赌狗阵容【金铲铲之战】【云顶之弈】【s19】",
-      "summary": "UP主 珊璞_唻唻 · 1,489播放 · 2:12",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117778673572575",
-      "publishedAt": "2026-12-13T11:09:33+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "珊璞_唻唻",
-        "play": 1489,
-        "bvid": "BV1QRCCziEkC",
-        "duration": "2:12"
-      }
-    },
-    {
-      "id": "5ec6b489ecb47a5a3ee11e5ce06dbb857361c4767bf7060a2813b56224b99f3f",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516849.html",
-      "publishedAt": "2026-12-13T06:52:53+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "30ac4ddedb8aab1b983f0b5c0b79e335d950460bda94d65568554c3f0fdee07b",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "OpenAI证明π与e代数独立，只用21页",
-      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/516837.html",
-      "publishedAt": "2026-12-13T06:30:06+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
     }
   ]
 }
