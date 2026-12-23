@@ -1,9 +1,450 @@
 {
-  "generated_at": "2026-12-23T06:57:28.205052+00:00",
+  "generated_at": "2026-12-23T18:33:39.348061+00:00",
   "date": "2026-12-23",
   "keep_days": 7,
-  "count": 374,
+  "count": 368,
   "items": [
+    {
+      "id": "dbc8a2ec4077598f00aa80e6fdfdbc7d17d33ae32b04343abe031265ed2426fe",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Pinn-Bilge-Kagan-Mogilyan-9B-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 tolgaeskii/Pinn-Bilge-Kagan-Mogilyan-9B-GGUF，2,292 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/tolgaeskii/Pinn-Bilge-Kagan-Mogilyan-9B-GGUF",
+      "publishedAt": "2026-12-23T18:30:57+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2292,
+        "likes": 0
+      }
+    },
+    {
+      "id": "a7bbe30498e50c95a363db66703083b3bc5bfd60f38817e441a1ef7d56bac1bf",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-35B-A3B-NPU：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 lucasllfsQ/Qwen4-35B-A3B-NPU，9,398 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/lucasllfsQ/Qwen4-35B-A3B-NPU",
+      "publishedAt": "2026-12-23T18:30:30+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 9398,
+        "likes": 1
+      }
+    },
+    {
+      "id": "f3370bca0ef37716150e68e4641b5aba6bef47859a9010185bbec4923e4d22c7",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "TinyLily-9B：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 meetpatel008/TinyLily-9B，1,527 下载，2 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/meetpatel008/TinyLily-9B",
+      "publishedAt": "2026-12-23T18:29:49+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1527,
+        "likes": 2
+      }
+    },
+    {
+      "id": "c5bfbb8a4d0afdde0688ed3b29039e7f590641eba36826cffb0d21ae5019a4e2",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Crowd-v1.7：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 CrowdGPT/Crowd-v1.7，2,512 下载，3 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/CrowdGPT/Crowd-v1.7",
+      "publishedAt": "2026-12-23T18:29:01+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2512,
+        "likes": 3
+      }
+    },
+    {
+      "id": "107ef26f35cd5b928314ae40227eebdf4bbe751cb9f72c5e0f5d3447477a1c24",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "gemma-4-12b-it-PHOTON-16x-MLX：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 goodmai/gemma-4-12b-it-PHOTON-16x-MLX，1,327 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/goodmai/gemma-4-12b-it-PHOTON-16x-MLX",
+      "publishedAt": "2026-12-23T18:26:40+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1327,
+        "likes": 0
+      }
+    },
+    {
+      "id": "4dd340b58ea889a43552350457d4c22f2fddd1d75bdbb05bd74cb0400c8a9233",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "aleph-10b-stage-100m-checkpoints：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 AlephFunk/aleph-10b-stage-100m-checkpoints，1,686 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/AlephFunk/aleph-10b-stage-100m-checkpoints",
+      "publishedAt": "2026-12-23T18:26:16+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1686,
+        "likes": 0
+      }
+    },
+    {
+      "id": "51bccfcea1cf28f5645b3a7987e961658183f9d16f65545754b40466147add81",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "multimodal.cpp-ggufs：text-to-speech 模型更新",
+      "summary": "HuggingFace 主流 text-to-speech 模型 KittenML/multimodal.cpp-ggufs，79,759 下载，3 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/KittenML/multimodal.cpp-ggufs",
+      "publishedAt": "2026-12-23T18:25:59+00:00",
+      "tags": [
+        "huggingface",
+        "text-to-speech",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 79759,
+        "likes": 3
+      }
+    },
+    {
+      "id": "653c04c5e15c8177bee2280968d67b32993bdd5ec36d910387c40c45ac97f62b",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "prelude-9b-agent-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 AjelixAI/prelude-9b-agent-GGUF，1,814 下载，2 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/AjelixAI/prelude-9b-agent-GGUF",
+      "publishedAt": "2026-12-23T18:22:04+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1814,
+        "likes": 2
+      }
+    },
+    {
+      "id": "f6436a5f7d03497c8acf1defbab505f3bf13eff999bac8f9e9312706c5b49bd1",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Legion-35B-A3B-MONK：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 FoolDev/Legion-35B-A3B-MONK，3,773 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/FoolDev/Legion-35B-A3B-MONK",
+      "publishedAt": "2026-12-23T18:21:17+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3773,
+        "likes": 0
+      }
+    },
+    {
+      "id": "8f999f523518d92a0ce04b82df26e90a745673183d4c9c37f5ad055ed49c39a8",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "publishedAt": "2026-12-23T17:22:03+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "ec222507129de43c5b30943c3fdb0580b509ee4c255fc736d6517403dd2c9d79",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.24 录像",
+      "summary": "UP主 小叽播 · 2播放 · 120:4",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117836689250779",
+      "publishedAt": "2026-12-23T17:10:24+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 2,
+        "bvid": "BV1okUQzLEgs",
+        "duration": "120:4"
+      }
+    },
+    {
+      "id": "a511498fca32578eacc192d696ee613788229aeb732a68a3a27ac765b31db144",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit over",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "publishedAt": "2026-12-23T16:43:29+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "53753ef549c1b1066c5351b036666cf7e5125974d7c834cc0420b1170b083bc8",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it w",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "publishedAt": "2026-12-23T16:07:21+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "2413167f7f7acba9d4d4514ecb5cb9c82cd93446685bc0954c6957a0bf0e328f",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "publishedAt": "2026-12-23T16:01:07+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "00328bd14f0feb178ccc0c910f00a1eb841f6e31d452c9a645384b5df5850e13",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Claude is refusing to do a ton of math now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models i",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "publishedAt": "2026-12-23T15:13:22+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "87822182bf943e0ed1e466b490b4515d9523dad65bc4dac620b9a96caa537a98",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519073.html",
+      "publishedAt": "2026-12-23T14:10:35+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "f04cc35b391ab76228a8032c84408cf86e57f8d663d760b369036df92e8c7786",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that fa",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "publishedAt": "2026-12-23T14:03:21+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "2def43f85eef96f299a2b73a7ad8aaf9329f1e78eb6aeeb0637fa657bb234e21",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for yea",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "publishedAt": "2026-12-23T12:30:00+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "5e5487c674f5962c4761d4efc52cfe4937cf5b1b6112a1461ea04445d1147795",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "No human in the loop",
+      "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview wi",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "publishedAt": "2026-12-23T12:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "bc69186e0359b8340f6b23808225794c154a7d67667b861c42c0a4694083a800",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "This $99 phone has a vibe-codable OS",
+      "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all o",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "publishedAt": "2026-12-23T10:39:56+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "8574b6355a1d9ffc3f2de24cf916ef6559f3e8f211aa3a20055a54ea385f4791",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519067.html",
+      "publishedAt": "2026-12-23T10:32:35+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "a6e089c408e72ce22a7297b962dfdb48128d5d282b994ca6ea75af9067975970",
       "module": "ai",
@@ -141,6 +582,63 @@
         "downloads": 56445,
         "likes": 197
       }
+    },
+    {
+      "id": "b8358108ad0e180d0f03c13c8c576e171b804f905aa72206c6b1d9762a1f8a05",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519046.html",
+      "publishedAt": "2026-12-23T06:35:16+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "bf84035deb4e66806b71903ef07a883ef5f575fdb96238016b7f818714a8ee0e",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "summary": "李开复2027最新AI认知分享。",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519021.html",
+      "publishedAt": "2026-12-23T05:52:33+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "3121bd46ba27606aac33082ba5278d35e703b8b5fa5b5d86dcc207d14c23a8b9",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "summary": "",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/518985.html",
+      "publishedAt": "2026-12-23T05:39:19+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
     },
     {
       "id": "065589613b7cdf2c0275e2614b3096822dab2273732d162f013651450f827be1",
@@ -7746,638 +8244,6 @@
           "stat.ML"
         ]
       }
-    },
-    {
-      "id": "d77ade67ddc6af8f777793aac49a9a361d955456401ee1fc801e33b0395ba7a5",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
-      "summary": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability。作者：Mauricio Gonzalez-Soto。摘要：In Ba",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.27143v1",
-      "publishedAt": "2026-12-16T18:31:25+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirements? In this work we consider an agent who is able to decide which variables to measure from a countably infinite collection of potential variables. The agent represents her uncertainty about the causal structure of her environment by means of an exchangeable probability distribution over directed acyclic graphs (DAGs). We show that the exchangeability assumption imposes restrictions on the causal structures to which the agent can assign positive probability, even when her prior has full support under restriction. In particular, with probability one, enlarging any finite set of measured variables by a finite number of additional variables leaves unchanged the directed and bidirected edges of the latent projection among the originally measured variables. For instance, upon learning that the restriction to three variables consists precisely of the chain $X\\dedge T\\dedge Y$, the agent assigns probability one to the existence of another directed path from $X$ to $Y$ which avoids $T$. We also show that if all finite latent projections are almost surely free of bidirected edges, the original DAG is almost surely empty. For finite systems under a random order prior, we obtain bounds on the probability that measuring additional variables removes edges from the projection. Finally, we give conditions under which, for any strictly positive joint distribution of the measured variables, the same finite DAG and the same observational distribution are compatible with positive, negative and zero causal risk differences for a binary treatment and outcome."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Mauricio Gonzalez-Soto",
-        "categories": [
-          "math.ST",
-          "cs.AI",
-          "stat.ME",
-          "stat.ML"
-        ]
-      }
-    },
-    {
-      "id": "9b8bb75fef93038e76e8e44d4c79efd8552e3d7b524fef265ec15b2b2835a280",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glas",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "publishedAt": "2026-12-16T18:30:00+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "89b063e7f2b15ecef1433610c0dc27d01fbc6197454725a8368625fb908150bd",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "publishedAt": "2026-12-16T18:20:59+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "e9700dd3cbadd2ce84aee67e368bc9710aa9bc3becde5399ae0a905428f10f9a",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
-      "summary": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking。作者：Yupeng Qiu, Han Fang, Ee-Chi",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.27116v1",
-      "publishedAt": "2026-12-16T18:20:58+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accurate recovery of the complete message. Some existing methods incur exponential decoding complexity, while others struggle to recover complete messages despite high bit accuracy. This problem worsens under text editing, as these methods directly aggregate surviving watermark signals with noise. To address these challenges, we propose PathMark, a multi-bit watermarking framework that combines structured encoding with two-stage list decoding. During encoding, it maps overlapping groups of message bits to successive transitions along a finite-state path, enabling cross-bit signal sharing. During decoding, PathMark first exploits this structure to efficiently shortlist complete candidate messages from noisy aggregated observations, avoiding exhaustive search. It then reranks each candidate using a pair-level objective that measures how reliably adjacent token pairs support it, limiting the influence of editing noise. Theoretically, we prove that PathMark preserves the original LLM sequence distribution. Empirically, it improves the complete message recovery rate after paraphrasing by 37.20 percentage points over the strongest of 16 baselines."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Yupeng Qiu, Han Fang, Ee-Chien Chang",
-        "categories": [
-          "cs.CR",
-          "cs.CL"
-        ]
-      }
-    },
-    {
-      "id": "b38909f86d122682cd1aa79b521091003160662ba7a110a84d7dccd1fae0978c",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
-      "summary": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning。作者：Xinkun Wang, Linjie Li, Jiawei Gu et al.",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.27115v1",
-      "publishedAt": "2026-12-16T18:20:35+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best across all tasks, and a model cannot turn to an alternative when its current route fails. We introduce ThinkMorph-MiHa (Mind and Hand), a single model that learns both, alongside direct answering and text reasoning. To make this possible, every route is demonstrated on the same questions, so that the choice of route is not tied to the dataset a question comes from. A small share of training trajectories also switch to the other visual route when the first one fails. Learned this way, the routes strengthen each other, and each route usually matches or beats the same route trained alone. When the first visual step fails on a navigation benchmark, training with the switching trajectories raises the accuracy from 44.7% to 65.2%. With supervised fine-tuning alone, our model achieves the highest five-benchmark average among the published models we compare with. Reinforcement learning with only a final-answer reward then shifts its route use toward the visual routes and strengthens the routes it favors, raising this average further. A visual reasoner need not choose between mind and hand."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Xinkun Wang, Linjie Li, Jiawei Gu et al.",
-        "categories": [
-          "cs.CV",
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "977023ca38ba44bbec09e2bdc1759ba3db303379d638d4e0c24423086aafc72d",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
-      "summary": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning。作者：Chengtai Li, Huiwen Chen, Jianfeng",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.27114v1",
-      "publishedAt": "2026-12-16T18:20:30+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning (CAVR), a new benchmark structuring AVR problems into interdependent chains requiring rule propagation across steps, including masked suffixes without ground-truth. Correspondingly, we propose Chain-Aware Recursive Induction (CARI), an end-to-end framework that reuses the same reasoning model across all steps via shared-parameter recurrent reasoning, operating within a learned rule space. The recursion is instantiated by a Gated Attentional Recurrent Induction (GARI) block, which activates the step-appropriate rule operator via contrastive matching that suppresses appearance shortcuts, and verifies predictions via a step-adaptive gate that filters residuals to prevent error propagation. Experiments demonstrate that CAVR substantially challenges existing AVR models, while CARI excels on CAVR and matches or surpasses state-of-the-art performance on standard AVR benchmarks, establishing coherence-guided recursive rule induction as a new paradigm for multi-step abstract reasoning."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Chengtai Li, Huiwen Chen, Jianfeng Ren et al.",
-        "categories": [
-          "cs.CV",
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "876d12fee303695a61917c720b3581fc279df85ee50c7ce4c8cca2079f2979e1",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "publishedAt": "2026-12-16T18:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "6102ca0a26aedd1cdd06fb4e6f74d64429a40e02aa068cf063c2710b6e58f6e4",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-      "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "publishedAt": "2026-12-16T17:49:10+00:00",
-      "tags": [
-        "ai-news",
-        "Ars Technica"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "e9954de596cd7b2f1466b361d2592ed4cd2a5fa95c434c1361abe679763150ea",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "publishedAt": "2026-12-16T17:39:53+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "056645c3093bae07c1f85019042cc2b7a898c1aed86d624b47aa4d3c7c2f9128",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.17 录像",
-      "summary": "UP主 小叽播 · 4播放 · 240:6",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117797061398897",
-      "publishedAt": "2026-12-16T17:23:13+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 4,
-        "bvid": "BV162mQzUE2n",
-        "duration": "240:6"
-      }
-    },
-    {
-      "id": "7ff1d098374e53a8a1fdd9fdf718103765b9fed22e8bf0f833c63155fdd9df34",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's developme",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "publishedAt": "2026-12-16T16:33:19+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "9156cb5b90f7e38ce13d6df74e09cb1a2d86e0db3a941bcb103565b2eff6a672",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "publishedAt": "2026-12-16T15:54:58+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "1d1cc234a365ef25119309afdc788f978a9a4a9cc8637fef5d8f205a689c7d1d",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block t",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "publishedAt": "2026-12-16T15:45:27+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "f0e9899ff457f7595fa79372a4b8d27c49917296939cb35f1ca33e91ce7f52c3",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "publishedAt": "2026-12-16T15:34:04+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "6a607c6ef5b58ed5547d09b7366c6c7e6ee9d04e3ef1503982b165d2e0fcbadc",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "publishedAt": "2026-12-16T14:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "6662c20db0becbc782ed53e25636f0bc8f3d38cb69c42ec460060619158219e1",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, i",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "publishedAt": "2026-12-16T13:13:06+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "096dafecf18f736177153edc50084e55b027b94b0ddeb000878b67a5a4b4733f",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voic",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "publishedAt": "2026-12-16T13:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "c98e055f489bccfdd0053da6dd2fef846b40466ed9d19eabded96de6bcadb3d0",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Hugging Face Memo Series",
-      "summary": "",
-      "source": "HuggingFace Blog",
-      "sourceUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "publishedAt": "2026-12-16T12:20:44+00:00",
-      "tags": [
-        "ai-news",
-        "HuggingFace Blog"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "2f187d986bacfe9896091c0cdcb70876906ca518108d1b49c93d4d07e4f3582d",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "publishedAt": "2026-12-16T12:15:53+00:00",
-      "tags": [
-        "ai-news",
-        "Ars Technica"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "ed157a73497f20dae9717641435e56eb6719e0253f4c8986cc65341ec3710753",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Fun-ASR-Nano-2512-hf：automatic-speech-recognition 模型更新",
-      "summary": "HuggingFace 主流 automatic-speech-recognition 模型 FunAudioLLM/Fun-ASR-Nano-2512-hf，35,418 下载，22 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512-hf",
-      "publishedAt": "2026-12-16T12:06:07+00:00",
-      "tags": [
-        "huggingface",
-        "automatic-speech-recognition",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 35418,
-        "likes": 22
-      }
-    },
-    {
-      "id": "826a95ca6008a8e330abdb0d5a7fa236fe04709b5cd48e9fa2d43674ef260ad7",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "InnovatorVL-v2-GGUF：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 mradermacher/InnovatorVL-v2-GGUF，1,569 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/mradermacher/InnovatorVL-v2-GGUF",
-      "publishedAt": "2026-12-16T12:05:53+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1569,
-        "likes": 0
-      }
-    },
-    {
-      "id": "95b6b5952235764ed686062d3c5c07b00c3378419136aafafce023e4cbe95a55",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "MiniMax-H3-AX8860：text-to-video 模型更新",
-      "summary": "HuggingFace 主流 text-to-video 模型 AXERA-TECH/MiniMax-H3-AX8860，37,094 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/AXERA-TECH/MiniMax-H3-AX8860",
-      "publishedAt": "2026-12-16T12:04:26+00:00",
-      "tags": [
-        "huggingface",
-        "text-to-video",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 37094,
-        "likes": 2
-      }
-    },
-    {
-      "id": "d54f4129c7d8941b94cf3ae8e009040b31a804c616e00237631048664050db99",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen3.8-27B-Abliterated-MTP-GGUF-Archive：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Archive，2,418 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/GCSA-AiLab/Qwen3.8-27B-Abliterated-MTP-GGUF-Archive",
-      "publishedAt": "2026-12-16T12:04:06+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2418,
-        "likes": 1
-      }
-    },
-    {
-      "id": "1b2aecc114aa994cf17bf0db58a8389c347ba3090c199bcfcbfa4d4294ec778c",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at th",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "publishedAt": "2026-12-16T12:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "7ae2668428e1211f136a66f2cefd89d497f9ef89db5dfd76ffe19e2cf9fb2cf8",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "李连杰，已经在用Seedance 2.6了！",
-      "summary": "用上了5年前的芯片",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/517567.html",
-      "publishedAt": "2026-12-16T10:43:47+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "720a066b8788841fa23e1066e471c3225b68258bd56dfc09c07fd2416080ca8b",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
-      "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/517585.html",
-      "publishedAt": "2026-12-16T10:42:32+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "424f375bcc2abff42a1b3910dd26de1b001a911f156a8fcd2135c63ead62bf36",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
-      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/517538.html",
-      "publishedAt": "2026-12-16T09:43:28+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "471874d190877062511763f8ea387df9865ced367d1e712d83040fce2b18a631",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "舞者永恩亚索，强度很高！ #金铲铲棱彩音乐盛典 #金铲铲之战 #金铲铲PC启动 #金铲铲s19 #金铲铲新版本上分阵容",
-      "summary": "UP主 游戏百科小知识 · 205播放 · 1:36",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117794880356544",
-      "publishedAt": "2026-12-16T07:51:14+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "游戏百科小知识",
-        "play": 205,
-        "bvid": "BV1gzmUzoEA2",
-        "duration": "1:36"
-      }
-    },
-    {
-      "id": "4d48838b51c28f8f01ddfcfe3b36e1cc85226e1312c87ebc8f824cd6724b8eb6",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/517531.html",
-      "publishedAt": "2026-12-16T07:33:27+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "8f9e0e84c4005165b2ed9eea3718805c79d4edbdf2ad6e29b86f61d6a94c93fc",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
-      "summary": "多场景交互AI硬件解决方案发布",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/517527.html",
-      "publishedAt": "2026-12-16T07:17:20+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
     }
   ]
 }
