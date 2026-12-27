@@ -1,9 +1,325 @@
 {
-  "generated_at": "2026-12-26T17:15:19.856793+00:00",
-  "date": "2026-12-26",
+  "generated_at": "2026-12-27T06:56:36.107965+00:00",
+  "date": "2026-12-27",
   "keep_days": 7,
-  "count": 332,
+  "count": 330,
   "items": [
+    {
+      "id": "f9ec5def7983beb44c15de6cd5ae43ca57810ec1c5343744614e622b81746b25",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "staging-assets-01：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 dongfangshuo/staging-assets-01，68,047 下载，3 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/dongfangshuo/staging-assets-01",
+      "publishedAt": "2026-12-27T06:55:55+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 68047,
+        "likes": 3
+      }
+    },
+    {
+      "id": "6a53338730de2baba55c2a46e29dbbac1153cea7d81c087a2deb298bcf648501",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Ternary-Vaachas-1.0-30B-GGUF：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 VaachasLabs/Ternary-Vaachas-1.0-30B-GGUF，1,147 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/VaachasLabs/Ternary-Vaachas-1.0-30B-GGUF",
+      "publishedAt": "2026-12-27T06:54:44+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1147,
+        "likes": 0
+      }
+    },
+    {
+      "id": "9419dd5a0a9b84b7eaa1e7ffbfabec27721365ddee8cc0f3fe049bcaed6dc81e",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "vibevoice-realtime-0.5b-GGUF：text-to-speech 模型更新",
+      "summary": "HuggingFace 主流 text-to-speech 模型 cstr/vibevoice-realtime-0.5b-GGUF，3,892 下载，8 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/cstr/vibevoice-realtime-0.5b-GGUF",
+      "publishedAt": "2026-12-27T06:53:58+00:00",
+      "tags": [
+        "huggingface",
+        "text-to-speech",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3892,
+        "likes": 8
+      }
+    },
+    {
+      "id": "edbd30da4ff27b3ec1b3425ff2e4b8f2c989dd85b0de70fd97d63b92884a5258",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "localzation-train：object-detection 模型更新",
+      "summary": "HuggingFace 主流 object-detection 模型 buggerlogger/localzation-train，17,142 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/buggerlogger/localzation-train",
+      "publishedAt": "2026-12-27T06:52:49+00:00",
+      "tags": [
+        "huggingface",
+        "object-detection",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 17142,
+        "likes": 1
+      }
+    },
+    {
+      "id": "b9d60f429844a1808843505f98ba2d1e6d37647b61a05d5ec7facb94d8f41efa",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Wicked-NemoChonk-95B-A7B-Mistral-5-Nano-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 MouseWurX/Wicked-NemoChonk-95B-A7B-Mistral-5-Nano-GGUF，14,382 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/MouseWurX/Wicked-NemoChonk-95B-A7B-Mistral-5-Nano-GGUF",
+      "publishedAt": "2026-12-27T06:46:54+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 14382,
+        "likes": 0
+      }
+    },
+    {
+      "id": "91ef7b775f2bb6519ffccd54cf42eaa1912ec9d69c276c4e87448bb9deed3575",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Wicked-Muse-Glimmer-1.5-30B-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 MouseWurX/Wicked-Muse-Glimmer-1.5-30B-GGUF，13,145 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/MouseWurX/Wicked-Muse-Glimmer-1.5-30B-GGUF",
+      "publishedAt": "2026-12-27T06:46:49+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 13145,
+        "likes": 0
+      }
+    },
+    {
+      "id": "5f61d2b389282c25d8a824cbc37266c569d9edd55a85d7127464ac9037184a55",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Wicked-Qwen4-35B-A3B-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 MouseWurX/Wicked-Qwen4-35B-A3B-GGUF，35,552 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/MouseWurX/Wicked-Qwen4-35B-A3B-GGUF",
+      "publishedAt": "2026-12-27T06:46:44+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 35552,
+        "likes": 0
+      }
+    },
+    {
+      "id": "f9bb5de1a32212c26c3f63948a3df36a708cf70942d7a4f3ff2a97bbd251ba2f",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Wicked-Cascade3-30B-A3B-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 MouseWurX/Wicked-Cascade3-30B-A3B-GGUF，14,033 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/MouseWurX/Wicked-Cascade3-30B-A3B-GGUF",
+      "publishedAt": "2026-12-27T06:46:41+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 14033,
+        "likes": 0
+      }
+    },
+    {
+      "id": "18d6e7f8163e4422fb2c1b82f577c9d79d71791996d5ad1dd31927dc7292f9fb",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "samantha-hands-gguf：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 trommatic/samantha-hands-gguf，1,824 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/trommatic/samantha-hands-gguf",
+      "publishedAt": "2026-12-27T06:44:02+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1824,
+        "likes": 0
+      }
+    },
+    {
+      "id": "5295cd4f262f5278de0d038321b4e62b557a4d284f510f1561bb003b372f40dc",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "DeepSeek-V4.1-Flash-1214-Uncensored-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 xiaobaiyuan666/DeepSeek-V4.1-Flash-1214-Uncensored-GGUF，2,832 下载，3 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/xiaobaiyuan666/DeepSeek-V4.1-Flash-1214-Uncensored-GGUF",
+      "publishedAt": "2026-12-27T06:44:00+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2832,
+        "likes": 3
+      }
+    },
+    {
+      "id": "9ffa9dbac1bebe7c5d429f535f3e7209b8d52d9ecef919f40e7e4d6525ea717d",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "DeepSeek-V4.1-Flash-1214-uncensored：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 xiaobaiyuan666/DeepSeek-V4.1-Flash-1214-uncensored，1,806 下载，608 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/xiaobaiyuan666/DeepSeek-V4.1-Flash-1214-uncensored",
+      "publishedAt": "2026-12-27T06:43:37+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1806,
+        "likes": 608
+      }
+    },
+    {
+      "id": "2d93226123b54036561363cf6668d15ee38d875b1f7a6e52a7d9309cdf7e8600",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.27 录像",
+      "summary": "UP主 小叽播 · 1播放 · 144:24",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117855093787308",
+      "publishedAt": "2026-12-26T23:09:16+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 1,
+        "bvid": "BV1id2VzNEV7",
+        "duration": "144:24"
+      }
+    },
+    {
+      "id": "8dec12e404220457185a7f6a22e8e23c4bad36e75afbd62b553a6e98197ef191",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "publishedAt": "2026-12-26T21:30:32+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "2b78f23771de776c670a5c62f2a16f998e591a8317f71068d255160028893e47",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "publishedAt": "2026-12-26T18:25:12+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "f4fd32ee13543915136cf744c0323329c51391423f7071a0531d873630bb2d0b",
       "module": "ai",
@@ -7136,370 +7452,6 @@
       "tags": [
         "ai-news",
         "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "62d001e0eb0c2a5f68ebcaffa184e264d8587aaa5269dca4aa00bc19b63f37fa",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "gemma-4-E4B-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/gemma-4-E4B-GGUF，5,495 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/gemma-4-E4B-GGUF",
-      "publishedAt": "2026-12-20T05:57:43+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 5495,
-        "likes": 1
-      }
-    },
-    {
-      "id": "89e9c83da3bbbb8e9382bc4f1b62e0a8b711cf4a5d9f7d289c34ee5d586dd627",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "gemma-4-E2B-it-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/gemma-4-E2B-it-GGUF，35,060 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/gemma-4-E2B-it-GGUF",
-      "publishedAt": "2026-12-20T05:57:38+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 35060,
-        "likes": 1
-      }
-    },
-    {
-      "id": "fc4c296c057d220eae85887cc49ea89acdfaaf770462e2a54146182b4ac98185",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "gemma-4-E2B-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/gemma-4-E2B-GGUF，29,831 下载，3 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/gemma-4-E2B-GGUF",
-      "publishedAt": "2026-12-20T05:57:23+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 29831,
-        "likes": 3
-      }
-    },
-    {
-      "id": "155cf89f82999ab88a4cdd2338c38859dd3434e7a378cfdb9a01c7174bf25461",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "aradegdoc-vlm-gguf：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 tahadhiab/aradegdoc-vlm-gguf，1,407 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf",
-      "publishedAt": "2026-12-20T05:57:10+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1407,
-        "likes": 0
-      }
-    },
-    {
-      "id": "a71356c3d27912a96aa99a1e4bdb25d493ec0139c381ba94a1d531d706cf3b1f",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "gemma-4-31B-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/gemma-4-31B-GGUF，18,806 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/gemma-4-31B-GGUF",
-      "publishedAt": "2026-12-20T05:57:01+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 18806,
-        "likes": 2
-      }
-    },
-    {
-      "id": "11e0ec63a5eb19ae1d805510316aa7c7a3c3f5bf4166938485c3857c36c2b660",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "gemma-4-26B-A4B-it-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/gemma-4-26B-A4B-it-GGUF，21,964 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/gemma-4-26B-A4B-it-GGUF",
-      "publishedAt": "2026-12-20T05:56:50+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 21964,
-        "likes": 1
-      }
-    },
-    {
-      "id": "f8ea93d9fdfbcaec7f72d024173f001fc275fc3e2905acdd5a9a90f39adce4af",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "gemma-4-26B-A4B-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/gemma-4-26B-A4B-GGUF，8,411 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/gemma-4-26B-A4B-GGUF",
-      "publishedAt": "2026-12-20T05:56:39+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 8411,
-        "likes": 2
-      }
-    },
-    {
-      "id": "f6f5c5bea801c5b21934b5a2e8d817e770de3af27b1dc8d646f2f58a5d817b61",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "gemma-4-12B-it-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/gemma-4-12B-it-GGUF，36,343 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/gemma-4-12B-it-GGUF",
-      "publishedAt": "2026-12-20T05:56:29+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 36343,
-        "likes": 2
-      }
-    },
-    {
-      "id": "c48b9dda3e6d2534bed0db6efe8623d53898d125d0543686f63657e758a5c35d",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "gemma-4-12B-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Xylolabs/gemma-4-12B-GGUF，29,362 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/gemma-4-12B-GGUF",
-      "publishedAt": "2026-12-20T05:56:18+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 29362,
-        "likes": 2
-      }
-    },
-    {
-      "id": "ac29c6638a2e0b1ddcacb47e21d58ab54ddeec35f8d7a74f5a61dcd5a25a9ce3",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "hybrid-gda2-mla-mhc-engram：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Yelloworldd/hybrid-gda2-mla-mhc-engram，1,777 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Yelloworldd/hybrid-gda2-mla-mhc-engram",
-      "publishedAt": "2026-12-20T05:56:08+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1777,
-        "likes": 0
-      }
-    },
-    {
-      "id": "dba20f8f64bf5f2bb632157df201053ae2341327ded206169c31b9148d88a6e2",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "clairic-flash-GGUF：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 Xylolabs/clairic-flash-GGUF，23,454 下载，3 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/clairic-flash-GGUF",
-      "publishedAt": "2026-12-20T05:55:57+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 23454,
-        "likes": 3
-      }
-    },
-    {
-      "id": "37be444558eadce95a9f4865c35ea342bb7de84c32c023491aa174d715c338e8",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "clairic-GGUF：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 Xylolabs/clairic-GGUF，18,095 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Xylolabs/clairic-GGUF",
-      "publishedAt": "2026-12-20T05:55:53+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 18095,
-        "likes": 1
-      }
-    },
-    {
-      "id": "71d46e0c95016111cb8488828e4de62b9d4bb1685dc8c862b252c1f9a8005807",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.20 录像",
-      "summary": "UP主 小叽播 · 3播放 · 116:39",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117815466000554",
-      "publishedAt": "2026-12-19T23:09:57+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 3,
-        "bvid": "BV1K2UnzGEwR",
-        "duration": "116:39"
-      }
-    },
-    {
-      "id": "b8e4cbd595b79c313904e1cd96655c7909ee8dd368503d1cd3cec09bf5b4877d",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "[双语]云顶之弈S19秒拿深掘强到什么程度？8羁绊爵士加26点增幅碾压全场 p8uHjhdPwqw",
-      "summary": "UP主 海外游戏汇 · 191播放 · 40:58",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117814979461425",
-      "publishedAt": "2026-12-19T21:01:26+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "海外游戏汇",
-        "play": 191,
-        "bvid": "BV1hSU7zkEy1",
-        "duration": "40:58"
-      }
-    },
-    {
-      "id": "9dfddde1835ed8729a9458073c63d4fc7926bad13c17c4899071c6622e7afec5",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "publishedAt": "2026-12-19T20:43:28+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "318414be97d56953565f74f81a28aa0556289ad1dbf643064181f5798898fa4e",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "publishedAt": "2026-12-19T20:05:57+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
       ],
       "body": [],
       "points": [],
