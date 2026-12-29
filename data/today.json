@@ -1,9 +1,332 @@
 {
-  "generated_at": "2026-12-29T07:57:08.068962+00:00",
+  "generated_at": "2026-12-29T19:32:01.147820+00:00",
   "date": "2026-12-29",
   "keep_days": 7,
-  "count": 306,
+  "count": 309,
   "items": [
+    {
+      "id": "183f2ee56720ecab331ac33e9752a6444303f5e284868e9d4b0ddadac96b27e4",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Coder-1.5B-Checkpoints：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 suryansh1914/Coder-1.5B-Checkpoints，2,202 下载，0 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/suryansh1914/Coder-1.5B-Checkpoints",
+      "publishedAt": "2026-12-29T19:31:27+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2202,
+        "likes": 0
+      }
+    },
+    {
+      "id": "71997a79038bc76b5cd9f32c3f108600eb61cbe3abce42b7bd91aa6b73cafe63",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Inkling-2-Mini-Thinkingless-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF，27,344 下载，46 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Ash-Eriga/Inkling-2-Mini-Thinkingless-GGUF",
+      "publishedAt": "2026-12-29T19:30:54+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 27344,
+        "likes": 46
+      }
+    },
+    {
+      "id": "1e95b4828479087f025faf18da32c7f8bc214ad470ca20f95f9602240a1f4478",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Swift-Qwen4-35B-A3B-IQR-Radiance：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 Martin1255/Swift-Qwen4-35B-A3B-IQR-Radiance，1,953 下载，3 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Martin1255/Swift-Qwen4-35B-A3B-IQR-Radiance",
+      "publishedAt": "2026-12-29T19:30:49+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1953,
+        "likes": 3
+      }
+    },
+    {
+      "id": "0f9b47d89a6cba1f2df7f2affb365ba811b59cd873c3804cb803afe48f71f206",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-35B-A3B-Uncensored-LangFix-Agentic-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 ToR-O3/Qwen4-35B-A3B-Uncensored-LangFix-Agentic-GGUF，2,740 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/ToR-O3/Qwen4-35B-A3B-Uncensored-LangFix-Agentic-GGUF",
+      "publishedAt": "2026-12-29T19:30:04+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2740,
+        "likes": 1
+      }
+    },
+    {
+      "id": "7f50322f50f00fddbac1b6e0f0e8e5e9962fa9e38ec0b210d5f360e25114df4c",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "mfft-checkpoints：image-classification 模型更新",
+      "summary": "HuggingFace 主流 image-classification 模型 MohsinElis/mfft-checkpoints，0 下载，13 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/MohsinElis/mfft-checkpoints",
+      "publishedAt": "2026-12-29T19:29:45+00:00",
+      "tags": [
+        "huggingface",
+        "image-classification",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 0,
+        "likes": 13
+      }
+    },
+    {
+      "id": "652709914441d3fa53fa937f7ee2a804b0c04eb135e9b1520c468f4df3e8257c",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "continual-learning-checkpoints-2：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 ood-lab/continual-learning-checkpoints-2，0 下载，11 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/ood-lab/continual-learning-checkpoints-2",
+      "publishedAt": "2026-12-29T19:29:33+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 0,
+        "likes": 11
+      }
+    },
+    {
+      "id": "69df1b5046d81cc7ab63cff19d294d3a82de7342320e009ebacf31a80343be77",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Runo-Models：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 HoppouAI/Runo-Models，3,701 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/HoppouAI/Runo-Models",
+      "publishedAt": "2026-12-29T19:29:14+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 3701,
+        "likes": 1
+      }
+    },
+    {
+      "id": "0977c391107fe93078d5f9208d31bf0d549b62fbe0ab0cb4a1e4a47003e37413",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "aegis-resume：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 Henrybarton/aegis-resume，0 下载，17 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Henrybarton/aegis-resume",
+      "publishedAt": "2026-12-29T19:29:01+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 0,
+        "likes": 17
+      }
+    },
+    {
+      "id": "02a5bc49ff823855f86c1934cb9dcbab0797cb777639eb52cdfb1143d4fdbf14",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.30 录像",
+      "summary": "UP主 小叽播 · 2播放 · 180:4",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117870663173116",
+      "publishedAt": "2026-12-29T17:11:38+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 2,
+        "bvid": "BV1LS2uz9E1J",
+        "duration": "180:4"
+      }
+    },
+    {
+      "id": "468978534ec089919c5e09a38fe2bbbbea224d59872d61fc24df557bcff2cafa",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the se",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "publishedAt": "2026-12-29T16:05:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "cd2cc9fe926f461089b613d00b5f138d3e02c8967605714b4097bae62f9e11ad",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "publishedAt": "2026-12-29T15:45:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "467ab43aa3ca5e934aa2cd0ba9f0471f3f378d38e6c9bb76f6d5b42438aa7f37",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for t",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "publishedAt": "2026-12-29T13:57:14+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "743105ce052eea1c541c360aeaf105bd1c49360cbc0cd1dea7abedb9c11fd26b",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people w",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "publishedAt": "2026-12-29T13:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "6c8beeaad8895eb03126531b6213cbe7f6be868e762390f17b7117bf1dde3f53",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll ge",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "publishedAt": "2026-12-29T13:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "f037693cf74ee1a66a4db20b71cbabf74daf9b54dfb197bb0db1ebc586aaf84f",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "publishedAt": "2026-12-29T11:11:29+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "5db43b09490f683149b9436baaa0359814f6ebacf04dd16d36e9bd242570c9e4",
       "module": "ai",
@@ -281,6 +604,82 @@
       }
     },
     {
+      "id": "b8065686280528b2553db8ff52e400f9887456242c165b5b109235ed6271d243",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "summary": "国产算力快速适配",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520025.html",
+      "publishedAt": "2026-12-29T06:47:36+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "70d53c8866726837985bc2bae8fef983717c5fbe2b2ff009bc53f52832c4fbda",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+      "summary": "OpenAI又把编程门槛打下来了！",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/520014.html",
+      "publishedAt": "2026-12-29T04:56:02+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "0a79bb09be678a00f7987195676aa6fa61e361ce1b660eb2eea6896daff6366c",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "summary": "教机器人新本领，只需三步",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519999.html",
+      "publishedAt": "2026-12-29T03:17:30+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "d8409d4662662c49b5dd882615b2979bd765a1f67170e1c63c2e473da18d7fa9",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+      "summary": "“Agent一天，地上一年”",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519988.html",
+      "publishedAt": "2026-12-29T02:51:21+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
       "id": "84249e43db5256f2eb2f10629be79bc88ffd25bbf934d8e3bfeb396fcc42f889",
       "module": "lol",
       "seg": "rune",
@@ -524,6 +923,410 @@
       "extra": {}
     },
     {
+      "id": "bf42b17b6a43b96b3bafdec809573df7606562ae2c7cc05cb4d6e3fb55404e9f",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "summary": "Reelvolve: Recursively Self-Evolving Code-Video Agents。作者：Merrick Lei, Yujia Zhang, Longbin Ji et al.。摘要：Code-video agen",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45391v1",
+      "publishedAt": "2026-12-28T18:59:43+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encoding evolvable production strategies shared across tasks. This allows the division of control between code and the video model to evolve with experience. Within a hierarchical program evolution space, the agent uses evidence from its own experiments to choose the granularity of its revisions. It can refine behavioral instructions, develop reusable tools, or restructure workflows to jointly improve scene construction and video conditioning. Through dual inheritance of programs and knowledge, Reelvolve preserves both validated production capabilities and insights gained during exploration. We further introduce CVRSI-Bench to evaluate recursive self-improvement in code-video agents. Experiments show that Reelvolve improves both spatiotemporal control and video quality through evolution. Its overall score exceeds that of the initial agent by 7.1% with MiniMax H3 and 6.0% with Seedance 2.5. Project page: https://reelvolve.github.io/"
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Merrick Lei, Yujia Zhang, Longbin Ji et al.",
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "acda2d336546b255b11a4e2e4b72c8fdb9a9a2ebf09fef02bc2b40879d9d3ba3",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "summary": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation。作者：Yu-Yang Sheng, Chan",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45387v1",
+      "publishedAt": "2026-12-28T18:59:09+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots' observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D features, and derives corresponding guidance for each Action Expert. The frozen Brain then guides independently adapted single-robot policies, enabling coordinated action while preserving their modularity. Experiments on RoboFactory and bimanual tasks in RoboTwin 2.0 demonstrate 86.8% and 73.5% average success rates, respectively, consistently outperforming decentralized and centralized baselines while preserving a modular interface that enables individual experts to be replaced without retraining the Brain or other controllers."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Yu-Yang Sheng, Chang-Hsun Wu, Kuei-Chun Wang et al.",
+        "categories": [
+          "cs.RO",
+          "cs.CV",
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "e294db4d7d50c8e37c03cfe377632454855f7c7d59ce2a12d871d2c400366649",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "summary": "LexA: Scaling Language Model Adaptation Beyond GPU Memory。作者：Woomin Song, JB Kim, Daewon Choi et al.。摘要：Parameter-effici",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45385v1",
+      "publishedAt": "2026-12-28T18:59:05+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compact GPU-resident module. LexA selects informative lexical patterns from the adaptation corpus and integrates their embeddings into the frozen backbone through context-dependent gating. Predictable lexical addressing enables early prefetching and fine-grained CPU-GPU transfers, while sparse access and deferred optimizer updates enable efficient training with the embedding bank residing in CPU memory. On a synthetic biography benchmark, expanding the lexical bank from 4K to 128K entries improves QA accuracy from 26.65% to 88.76% while keeping GPU-resident adapter parameters fixed at 10.10M, outperforming BoRA's 71.81% with 43.59M parameters. LexA also improves knowledge acquisition on WikiDYK (33.63% vs. 25.64% for LoRA) and achieves comparable or better performance on downstream tasks. Scaling the CPU-resident bank from 16K to 256K entries maintains nearly constant training throughput with modest GPU memory growth. Code is available at https://github.com/woominsong/LexA."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Woomin Song, JB Kim, Daewon Choi et al.",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "6c933048c31b49f83b8bab1a122e90fded9886c8f8e598d0c477ff4128a8f761",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+      "summary": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models。作者：Kinga T",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45380v1",
+      "publishedAt": "2026-12-28T18:58:01+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points on the same questions. We introduce the Paired Acceptance-Correctness Audit (PACA), which pairs responses before and after SFT and tracks acceptance and correctness separately. Auditing 15 checkpoints (270M-8B) on three English benchmarks with 300 questions, and five of them on 600 further questions, we find that most of the measured gain is acceptance, which rises by 38.37 points against 7.84 for accuracy. Because part of the newly accepted output is wrong, accepted errors rise by 23.17 points. Net gains also hide previously correct answers that become incorrect, and the choice of metric can change the verdict on SFT. When five checkpoints are rerun with longer generation limits on two benchmarks, the rise in accepted errors is stable, but the pooled accuracy change turns from positive to negative; training on permuted labels leaves the acceptance gain intact but not the accuracy gain. We recommend reporting acceptance, correctness, and paired transitions together."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy et al.",
+        "categories": [
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "399c530d0d231f8f455158a4f628d37673acb4b664d1590992e49bf405531b72",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "summary": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded。作者：Ely Sheikh。摘要：Developers say what their language",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45376v1",
+      "publishedAt": "2026-12-28T18:56:44+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its words up if it scored above average and down if below, so we can separate them again and see what was really rewarded.   The clearest case: we trained four 30B models on one log claiming twelve penalties and really applied all of them, none, or half. The log cannot tell them apart; the weights got every claim right, 48 of 48. The check held on 8B math full fine-tuning across AdamW, Hybrid Muon, averaged checkpoints and PPO, and broke when Pure Muon updated the output matrix directly. In public runs, weights gave away all 479 hidden steps and, read blind, named the rewarded response in 94% of pairs (against chance on an imitation model). In a sealed test on an unopened 120B run, weights exposed 194 of 200 falsified logs when told where to look, a text judge tuned afterwards exposed 192, and a 25 kB one-bit digest keeping weights private still exposed 193. Without a hint the 120B search failed, yet on twelve online runs a separate language model reading weight residuals separated hidden behavioral rules from clean runs and stated three of six in plain English with no clean false alarms. With LoRA, missing steps do not show, yet rewards do, from a midpoint copy or one pass over the log. Weights can contradict a log, not prove it."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Ely Sheikh",
+        "categories": [
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "6181dbdea1cc88fdc6ad91be7511dd3c82d5106b2975806ad206abc7d80304f2",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Trading Off Autonomy and Learning with Adaptive LLM Cascades",
+      "summary": "Trading Off Autonomy and Learning with Adaptive LLM Cascades。作者：Yilun Hua, Yoav Artzi。摘要：We present an adaptive system w",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45373v1",
+      "publishedAt": "2026-12-28T18:56:11+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "We present an adaptive system where two models, a large teacher and a small student, form a cascade in an online deployment scenario. As the queries stream in, a router decides whether the teacher model is needed for each query. We continually update the router and distill from the stronger, larger model to the smaller student, whenever the larger model is queried. This creates a non-stationary system, with both the router and the student constantly adapting. The process trades off the overall performance of the system and the autonomy of the small model, which reflects the privacy of the computation. We treat routing as a contextual bandit problem, and experiment with several non-stationary data stream distributions. Experiments demonstrate the effectiveness of our method, and show that competing incentives can be balanced to significantly advance the Pareto efficiency of LLM serving, even without access to the teacher's logits (i.e., with API models)."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Yilun Hua, Yoav Artzi",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "7f82162b1c09adccad7464e18da77369338ed76de70014a7e3ae423877c7aaae",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+      "summary": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space。作者：Winfried Ripken, Michael Plainer, Grego",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45361v1",
+      "publishedAt": "2026-12-28T18:50:34+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep molecular propagator, without generating reference trajectories. Our approach learns universal Hamiltonian flow maps (UHFMs) by combining instantaneous force matching with temporal self-consistency across integration timesteps. Trained on nearly four million static structures and quantum-mechanical force labels, a single UHFM generalizes across molecular systems, conformations and a continuous range of integration timesteps without per-system fine-tuning. At timesteps of 25fs, our model closely reproduces conformational populations and transition statistics of conventional MLFF simulations and achieves 27x higher throughput than a state-of-the-art MLFF for a system of 192,000 atoms. The same UHFM model captures complex biomolecular processes, including protein-ligand dissociation. By varying the timestep, simulations can automatically fast-forward through metastable states and slow down to resolve molecular events of interest in greater detail. Thus UHFMs enable learning of transferable finite-time dynamics. Our approach opens a scalable path to accelerating long-timescale molecular simulations."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Winfried Ripken, Michael Plainer, Gregor Lied et al.",
+        "categories": [
+          "physics.chem-ph",
+          "cs.LG",
+          "physics.comp-ph",
+          "q-bio.BM"
+        ]
+      }
+    },
+    {
+      "id": "589be03b0cda124db28691d3459ad0f7c2af24d6f7953fe61ac314b94424f47a",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "A predictive framework for non-stationary change-point detection",
+      "summary": "A predictive framework for non-stationary change-point detection。作者：Alex Huang, Jonghyeok Lee, Yao Xie。摘要：We study seque",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45359v1",
+      "publishedAt": "2026-12-28T18:49:54+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "We study sequential change detection when the post-change distribution is unknown and evolves with time since the change. We propose a predictive framework that combines CUSUM with window-limited estimation. For each candidate change point, the detector maintains a separate predictor based on either plug-in estimation or Bayesian posterior prediction. We use the supermartingale property of the predictive likelihood ratios under the no-change law to bound the average run length to false alarm from below. We then bound the worst-case detection delay in terms of cumulative prediction regret. When the time required to accumulate a given amount of information is asymptotically the same across change points, we derive a matching minimax lower bound. Under suitable regularity conditions, each procedure is first-order asymptotically optimal if the positive part of its cumulative prediction regret is negligible relative to the cumulative post-change Kullback--Leibler information. Numerical experiments illustrate how prediction error affects detection delay at targeted false-alarm rates."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Alex Huang, Jonghyeok Lee, Yao Xie",
+        "categories": [
+          "cs.LG",
+          "math.ST",
+          "stat.ME"
+        ]
+      }
+    },
+    {
+      "id": "37db384fd5bb2be9009808cf72b375501fb2bd55c728e8268f766fb2c02944c4",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Price Direction",
+      "summary": "RISTO and Intraday Context: Factored Order Book Tokenization and Session Memory for Predicting Limit Order Book Mid-Pric",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45357v1",
+      "publishedAt": "2026-12-28T18:49:10+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "We study two aspects of predicting mid-price direction from limit order book (LOB) events: input representation and temporal modeling. We evaluate discrimination, discrimination by confidence, calibration, and inference latency on 94 days of LOBSTER data for AAPL, TSLA, and NVDA. To isolate the representation, we fix an LSTM and a Transformer classifier and vary only the input. We introduce RISTO (Relative Invariant Structured Tokenization for Order Books), a factored tokenizer that combines discrete embeddings with continuous residuals, and compare it with a LOBERT-style joint-vocabulary encoding and a DeepLOB-style raw order book tensor. To isolate memory, we fix RISTO and compare eight models, from stateless attention and recurrence to cross-window stateful recurrence, attention-based retrieval, and four test-time-training neural memories. RISTO is the best calibrated representation under both models. It outperforms the raw book, and on the LSTM, it retains an advantage when the raw book is given the same event fields. Against the LOBERT-style encoding, it is level at low confidence, more discriminative from confidence 0.6 upward, and lower in expected calibration error (ECE). Carrying a recurrent state through the trading day makes an LSTM more discriminative in every asset and horizon and better calibrated on aggregate, within 1% of the stateless LSTM's latency. The test-time-training models are 7-25x slower, have higher ECE than every baseline, and trail the stateful LSTM by 0.046-0.072 macro-F1. At short event-time horizons, the compact intraday state outperforms both stateless models and test-time training; whether test-time adaptation shows improvement at wall-clock horizons remains open."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Jeremias Shadbolt, Henri Hansen, Juho Kanniainen",
+        "categories": [
+          "cs.CE",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "7c4aa65a2fa4fa2e85277a3b33469d5387894d479a36a41092c01b5920ce57aa",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+      "summary": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding。作者：Jiakun Fan, Min Xiao, Jiahao Liu et al.。摘要：Paral",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45354v1",
+      "publishedAt": "2026-12-28T18:48:13+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Parallel speculative drafters condition on target hidden states to propose multiple tokens in a single forward pass. As sequences grow longer, caching and attending to the full history of hidden states becomes increasingly expensive. Restricting the drafter to a local window bounds both costs but can exclude earlier passages that recur later in generation. We show that a small subset of target attention heads preferentially attends to positions whose subsequent tokens match the upcoming continuation. This signal is available before drafting begins. Building on this observation, we introduce DSparse, a parallel speculative drafter that augments local hidden-state conditioning with sparse retrieval from the target model's existing key-value (KV) cache. Four attention heads selected offline locate contiguous KV spans. DSparse aligns the rotary positions of the retrieved keys with the upcoming draft slots, allowing each draft layer to attend jointly to its local context and at most 32 retrieved entries per round. Across three target models, DSparse improves greedy mean acceptance length over DFlash 2 by 14.9%-21.2% and single-request decode speedup by 11.5%-19.2%, averaged over six long-context and agentic benchmarks. Our analysis on Qwen3.5-9B shows that accuracy improves most when matching continuations occur exclusively beyond the local window."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Jiakun Fan, Min Xiao, Jiahao Liu et al.",
+        "categories": [
+          "cs.CL",
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "341fb02be1b73e558bc81bc1da43ca426b3c45768d7051dcfbc126259996f126",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles",
+      "summary": "Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles。作者：Alex Saraev, John K. Delaney, Martin C. Fis",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45350v1",
+      "publishedAt": "2026-12-28T18:47:21+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "We address the problem of registering infrared image tiles to a high-resolution color image, without known tile positions or lens distortion. Infrared reflectography, widely used in cultural heritage imaging, reveals artists' preparatory sketches through reduced absorption and scattering of paint in the near and shortwave infrared. Comparing the underdrawing with the painted surface requires precise alignment, which is challenging because cross-modal contrast differences make conventional feature matching unreliable. Moreover, hundreds of overlapping small infrared images (tiles) must be aligned to sub-pixel precision to the color image. We propose a fully automatic, coarse-to-fine registration framework with three contributions. First, we investigate representations from the pretrained vision foundation model DINOv2 and find that intermediate-layer features substantially outperform final-layer features for cross-modal localization; combined with an off-the-shelf dense matcher (eLoFTR), they localize and align tiles without domain-specific training. Second, we introduce a lens distortion calibration that needs no calibration target and recovers one lens distortion model shared by all tiles from cross-modal matches, and a global optimization that refines all tiles jointly from these matches and tile overlaps. Third, we develop a quantitative evaluation strategy based on withheld image regions, which enables parameter selection and assessment without ground-truth correspondences. Experiments on three paintings from the 16th, 17th and 20th centuries place all 99, 148 and 150 infrared tiles, and lens correction reduces the median alignment error in withheld regions by up to one-third, to 0.2 pixels. Our mosaics agree with an independent registration of the same tiles by an established method to a median offset of 0.2-0.3 pixels."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Alex Saraev, John K. Delaney, Martin C. Fischer et al.",
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ]
+      }
+    },
+    {
+      "id": "a0ae00d039128becee6803248a13fc88d27646e753933beaf9826c7653b6214c",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs",
+      "summary": "SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45349v1",
+      "publishedAt": "2026-12-28T18:46:47+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Large language models (LLMs) read Chinese compounds as subword tokens, leaving the relation between characters implicit: jisuan 'to calculate' and suanji 'to scheme' share their characters but not their structure. SWWC-BNF (Six-Writings Word Coding in Backus-Naur Form) makes this structure explicit, writing each compound as a tree of operators; with its character-level counterpart SWPC-BNF, it gives Chinese a recursive representation that is interpretable and computable. We present the complete v2.2 formalism, with 29 operators in four layers. In earlier work, commercial LLMs applied the grammar from a single prompt, and a pipeline with human verification annotated 3,000 high-frequency words with it. Here we ask whether a small open model can internalize the grammar in its weights. We fine-tune Gemma 4 E4B with LoRA on 8,016 trilingual examples, writing the notation with 44 dedicated tokens. On held-out human-verified words, item accuracy rises from 6.9% with the rules in the prompt and 35.7% with two worked examples to 64-67% after fine-tuning. The fine-tuned model learns the notation and applies its realization rules almost perfectly. It learns the semantic choice of operator only in part: on the analysis task, it is right on only 53-55% of unseen words. Most errors confuse operator families, as the untrained model does. Dedicated tokens, morpheme rationales and longer training do not change this beyond seed variation. Grammar-constrained decoding, better lexical data and a study of inter-annotator agreement are the next steps."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Li Weigang, Felipe Ofugi Hara, Ana Sofia Schweizer Silvestre et al.",
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "1eea8d852cf5b303f6a8ebb3e967755ec92d5cf1eef4d77d01639ba0d1dd6d42",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+      "summary": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis。作者：Yunqiao Yang, Yuhao Li",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45348v1",
+      "publishedAt": "2026-12-28T18:46:40+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video separately for task satisfaction and fidelity to the guide. Our evaluation covers 12 coding agent configurations and ten video generators. For the six generators that support direct generation, the pipeline with untextured agent-built guides raises the mean task score by 25.17 points out of 100, about two thirds of the gain with reference guides. Generators also reproduce errors in the plans they follow. We change one event in each of ten reference programs while keeping the request fixed. Across four generators, we detect the specified violation in 31 of 40 videos from edited guides and in none of the 40 controls."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Yunqiao Yang, Yuhao Liu, Jiale Yuan et al.",
+        "categories": [
+          "cs.CL"
+        ]
+      }
+    },
+    {
+      "id": "dba3c475877ff8956e825aac2acbda7922ba5a8bda8c34deb55ed32c3439e17d",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "summary": "Constant Share: Compute-Optimal Recursive Self-Improvement。作者：Erfan Darzi, Aliasghar Pourghani, Shahab Rahimirad et al.。",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45343v1",
+      "publishedAt": "2026-12-28T18:43:47+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to completion (the full-run baseline) can yield fewer correct answers than the no-improvement baseline. Many loops stop when progress stalls, yet stalled runs gain as much in the next round as runs that just improved. We prove that if versions, the initial one included, arrive in random order, waiting for improvements cannot beat the best fixed number of candidates (proposed rewrites). The best share of calls for improvement is set by the elasticity of accuracy (its percentage gain per 1\\% more checks). Given only a range of elasticities, no rule that sees only its own run beats one constant share in the worst case, even if it sees the exact accuracy at every step. Our \\emph{constant-share rule} stops improving once 4\\% of all calls are spent, without observing scores. With its share set on separate runs and all calls priced alike, its average number of correct answers stays within 1\\% of that of the best single share in hindsight at all six total budgets tested, and it beats the no-improvement and full-run baselines and stall-based rules, and both baselines again on new models with longer runs."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Erfan Darzi, Aliasghar Pourghani, Shahab Rahimirad et al.",
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    },
+    {
+      "id": "1745cec8b58bda9158e318ddf27e7ab636520f664e94d8bd2b8f9479359a9372",
+      "module": "ai",
+      "seg": null,
+      "cat": "知识前沿",
+      "title": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection",
+      "summary": "RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection。作者：Suyu Zhang, Pengtao Ma, Jinlin Yu et",
+      "source": "arXiv",
+      "sourceUrl": "https://arxiv.org/abs/2612.45342v1",
+      "publishedAt": "2026-12-28T18:43:22+00:00",
+      "tags": [
+        "arxiv",
+        "research"
+      ],
+      "body": [
+        "Long-context modeling is a core capability of large language models. Continued pretraining on long-context data is a standard approach for extending model context windows. Effective long-context extension requires data with strong long-range dependencies, but simply increasing the length of training sequences does not reliably improve long-context capabilities. In this work, we introduce the Frequency-band Selection Gain (FSG), a distance-resolved measure that quantifies how individual RoPE frequency bands contribute to distinguishing attended keys from other keys at the same relative distance. Across multiple LLMs, we find that low-frequency bands consistently exhibit dominant FSG at long distances, and that the boundary separating the active low-frequency and high-frequency regions can be approximately predicted from the RoPE configuration and the distance scale. Based on this observation, we propose RoPE-Filter, which exploits this frequency-dependent long-range behavior for long-context data selection. Specifically, RoPE-Filter weakens the low-frequency contributions to attention logits only in long-range interactions and uses the resulting prediction damage relative to the original model to identify documents with stronger long-range dependencies. Experiments across widely used long-context benchmarks show that models trained on data selected by RoPE-Filter achieve better performance than those trained on data selected by existing open-source methods."
+      ],
+      "points": [],
+      "live": false,
+      "extra": {
+        "authors": "Suyu Zhang, Pengtao Ma, Jinlin Yu et al.",
+        "categories": [
+          "cs.CL"
+        ]
+      }
+    },
+    {
       "id": "87f216b61727e04d28eceb2245562cea28b5f21723c48a91342f39b5f36909f8",
       "module": "lol",
       "seg": "rune",
@@ -687,6 +1490,25 @@
       "tags": [
         "ai-news",
         "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "b650b5705a2b5a2d82a7c5aaf1e347e1d769d17e1413d41a293767ee06e313b5",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "刚刚，中国第一家年销百万的新势力诞生了",
+      "summary": "在慢行业里做确定的事",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519965.html",
+      "publishedAt": "2026-12-28T11:49:55+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
       ],
       "body": [],
       "points": [],
@@ -1095,6 +1917,44 @@
           "cs.CV"
         ]
       }
+    },
+    {
+      "id": "f7fa5a92470b6683257eacc56320df441e537321e437ce78d3a558459d73f361",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
+      "summary": "",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519961.html",
+      "publishedAt": "2026-12-28T09:56:53+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "55e3d63eacbe4f0b5898169de93f7e889aac54b30b0317cacfb7b0917a84bb1d",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "全球首个通用物理基础模型！仿真提速1000倍，打通设计、仿真、制造全闭环",
+      "summary": "工业仿真迎来Scaling新维度",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2026/12/519952.html",
+      "publishedAt": "2026-12-28T09:03:02+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
     },
     {
       "id": "5e8cec2d2602172f2e19747cfbbe628089de0b1f430918900e9928ae01068d88",
@@ -6131,816 +6991,6 @@
       "tags": [
         "ai-news",
         "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "d1b2b4fa53386177bb6d344b72a63cbd59d922239ca2c3a2b883ea3c76b483ae",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-      "summary": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE。作者：Chongjun Tu, Wei Cheng, Peng Ye et",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37744v1",
-      "publishedAt": "2026-12-22T18:59:11+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets. First, recalibrated backward expert ordering removes intact experts across memory boundaries using signed cross-expert interactions, refreshed layer inputs, and ending-position retention to preserve reasoning closure. Second, verifier-protected joint distillation trains pairs of sub-models on the same offline teacher responses. When the smaller sub-model passes verification, we block the larger sub-model's direct weight gradients on their overlapping routed experts for that prompt. Across seven multimodal MoE backbones (Qwen, GLM, and DeepSeek) and nine benchmarks, Nested-MoE achieves higher average accuracy than static expert pruning baselines before recovery, exceeds width-sliced supernets by 10 to 36 points after recovery, and surpasses Sandwich KD on six models. For example, at half capacity, Qwen3.5-35B-A3B retains 97.1% of teacher accuracy with 45.9% less BF16 weight memory, and DeepSeek-V4.1-Flash retains 98.4% with 134.5 GiB (28.8%) less memory. Our code is publicly available at https://github.com/Transl9/Nested-MoE and our models at https://huggingface.co/collections/Transl/nested-moe."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Chongjun Tu, Wei Cheng, Peng Ye et al.",
-        "categories": [
-          "cs.LG",
-          "cs.CV"
-        ]
-      }
-    },
-    {
-      "id": "07d111068135b70cde9483ca7bbe27a557467fc4c35627411abc380de8327d24",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
-      "summary": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strate",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37735v1",
-      "publishedAt": "2026-12-22T18:57:35+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limited. This study presents a unified framework for demographic bias assessment and mitigation using 84,000 images generated from 420 occupational prompts across four T2I models. Gender, age, and racial representation are assessed using DeepFace, FairFace, and zero-shot CLIP, supported by human validation. Prompt-based and embedding-based approaches are evaluated for gender debiasing. Baseline results reveal substantial male overrepresentation, with female representation ranging from 6.9% to 15.7% across all prompting conditions. Under neutral occupational prompts, prompt-based mitigation increases female representation from 5.3-17.5% to 41.5-50.8%, reducing Mean Absolute Deviation (MAD) from gender parity by 81-98% across the four models. Religion-conditioned prompts show lower female representation than neutral prompts, highlighting the influence of contextual framing. These findings demonstrate that improved overall gender balance does not necessarily eliminate occupation-specific disparities, emphasizing the importance of culturally sensitive demographic auditing and responsible T2I evaluation."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Adnan Faisal, Shiti Chowdhury, Ajwad Abrar",
-        "categories": [
-          "cs.CV",
-          "cs.AI",
-          "cs.CY"
-        ]
-      }
-    },
-    {
-      "id": "b7b5479643801de4aeaefe13e0c242b4f97a13bc1c230e9c35e74de55d168893",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-      "summary": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation。作者：Zhiyang Chen, Fan Long, Zhend",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37731v1",
-      "publishedAt": "2026-12-22T18:56:53+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and noisy with undefined behavior. We formulate this two-level orchestration problem and present FARM, a decoupled compiler-testing framework combining soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. Across 28 paired dual-rater GCC runs, decoupled short-context execution consistently cuts per-run LLM cost by 42%-47% compared to standalone Claude Code. In our 16-run end-to-end comparison, 2-worker FARM leads every arm under exact single-commit bisection in mean yield, cross-run bug union, and cost per valid bug (\\$2.84 vs. \\$13.16 for standalone Claude Code), though small-sample variance remains wide. Across our project, our agents filed 218 real-world bug reports (156 confirmed, 68 fixed), including 107 GCC wrong-code reports (87 confirmed, 36 fixed), 71 LLVM reports (44 confirmed, 15 fixed), and 40 reports across Solidity compilers, SMT solvers, and the formally verified C compiler CompCert (2 fixed)."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Zhiyang Chen, Fan Long, Zhendong Su",
-        "categories": [
-          "cs.PL",
-          "cs.AI",
-          "cs.CR",
-          "cs.SE"
-        ]
-      }
-    },
-    {
-      "id": "3dc7edde4038cdc90d95409fe7d7cde4eca454071b431f734f58cfa9a3b47e2c",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-      "summary": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions。作者：Mona Schirmer, Edward",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37726v1",
-      "publishedAt": "2026-12-22T18:55:53+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit researchers use to solve technical challenges evolves over time. Surprisingly, decades-old statistical techniques such as Holm correction spiked in 2027 as sharply as recent breakthroughs like agent harnesses. Unlike 99% of spiking tools in past years, however, 30% of tools in 2027 cannot be traced to a recent paper that popularized them, suggesting that LLMs recommended them. We find that the 28 tools that don't originate from recent work are a core contribution in 10% of the papers that use them. Our findings suggest that LLMs already heavily influence evaluation practices and are beginning to shape the design of new methods."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Mona Schirmer, Edward Eichhorn, Metod Jazbec et al.",
-        "categories": [
-          "cs.AI",
-          "cs.CL"
-        ]
-      }
-    },
-    {
-      "id": "fd9c654b3f9033caf7aa36ba3e1ecf4e6d3c745fa181e5eaf8bef3ef8527b531",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
-      "summary": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin。作者：Mehrdad Mohammadi, Douglas",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37718v1",
-      "publishedAt": "2026-12-22T18:53:32+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion between kernel mean embeddings, allowing timing information to arise from changes in the biomarker distribution rather than only from mean trajectories. We establish identification and consistency results, characterize the prediction information gap created by an unknown origin, and derive finite-history bounds showing how biomarker timing information, template accuracy, within-subject dependence, and optimization error affect origin recovery and prediction. DReg avoids specifying a parametric longitudinal biomarker model. In simulations, it outperforms mixed-model landmarking, joint-model and machine-learning competitors in most settings, and nearly always when the mixed and joint models use misspecified longitudinal working models. In the Multicenter AIDS Cohort Study, calibrated landmarking substantially improves discrimination relative to landmarking on the recorded clock. The approach is most useful when origin-time error affects prediction and the biomarker history contains information about biological progression."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Mehrdad Mohammadi, Douglas G. Simpson",
-        "categories": [
-          "stat.ML",
-          "cs.LG",
-          "stat.AP",
-          "stat.ME",
-          "stat.OT"
-        ]
-      }
-    },
-    {
-      "id": "459e16c8b077a8ac0c4548b60163ecabf7bc53b9e35b2267737682085e67023e",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
-      "summary": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding。作者：Marianne Arriola,",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37709v1",
-      "publishedAt": "2026-12-22T18:51:19+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework that uses the target model itself to verify the current proposal and draft next-round proposals in a single forward pass. Our framework equips the frozen target model with a LoRA adapter that enables parallel token drafting. Our key insight is that features already produced during drafting, such as draft confidence, can predict likely acceptance lengths, enabling provisional next-round drafting to proceed in parallel with exact verification. A lightweight micro-verifier estimates token-level acceptance probabilities from these features, guiding prefix selection for *selective next-round drafting* within the same forward pass as exact verification. Exact target verification determines which tokens are committed, preserving the target distribution. Across 8B to 27B target models on SPEED-Bench, FuseSpec delivers 30-51% faster decoding on average than DSpark, with 46-79% faster decoding at 16K context, while using 34-64% fewer additional parameters."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Marianne Arriola, Yonggan Fu, Nicolai Oswald et al.",
-        "categories": [
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "abcc52660b8b85778467d923272d8e0d57eab3c75db4175eb8391a42327791f6",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "VoxWM: A Self-Evolving Voxel World Model",
-      "summary": "VoxWM: A Self-Evolving Voxel World Model。作者：Xingjian Tian, Zhehan Tan, Hongyi Chen et al.。摘要：Interactive world models st",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37697v1",
-      "publishedAt": "2026-12-22T18:44:22+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame rendering (Vox2Pix). On closed-loop end-to-end benchmarks, VoxWM cuts long-horizon revisit LPIPS by 76%-81%, retains 100% of live structural edits after extended excursions, and improves off-screen dynamic evolution IoU by 3.4x-4.4x, with component benchmarks confirming strong evolution stability, coherent 3D completion, and drift-free rendering. These results highlight explicit external 3D state paired with modular neural operators as an effective, promising design for persistent, self-evolving world models."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Xingjian Tian, Zhehan Tan, Hongyi Chen et al.",
-        "categories": [
-          "cs.CV",
-          "cs.AI",
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "8ec8204346eb9aefb575ac05b447c1b9579196c1b790da77c398a84f3303bcff",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
-      "summary": "Learning Conditional and Joint Transmitter Placement from City Maps。作者：Çağkan Yapar。摘要：Transmitter placement is usually",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37681v1",
-      "publishedAt": "2026-12-22T18:38:49+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instead train networks to place interacting transmitters directly from the city map, so that a new map needs no search beyond ranking a shortlist of candidates. We study adding a transmitter next to an existing one whose radio map is known (conditional placement) and placing two transmitters jointly. For 60,000 urban maps, exhaustive search with a learned propagation model provides optimal reference deployments under coverage, signal-to-interference-plus-noise ratio (SINR) and capacity objectives. In conditional placement, predicting each site's objective value reaches 98.6% of the optimum. Joint placement has too many pairs for such a prediction, but each site has a value: the best objective of any pair containing it. Predicting these values and pairing the highest-ranked sites with partners proposed by the conditional models reaches 97.6% of the optimum with one propagation model evaluation and 99.1% with 86 on average; timed grid searches that do better on average take at least eight times as long. Interacting transmitters can thus be placed near-optimally from the city map with few propagation model evaluations."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Çağkan Yapar",
-        "categories": [
-          "cs.LG",
-          "cs.NI",
-          "eess.SP"
-        ]
-      }
-    },
-    {
-      "id": "ea0e341687dc4faf1717e51e80f209ec23bc734a430707cd3d5934e9f2971e06",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Gryphe-Gemma-4-31B-StyleTune-GGUF：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 dgdevel/Gryphe-Gemma-4-31B-StyleTune-GGUF，2,036 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/dgdevel/Gryphe-Gemma-4-31B-StyleTune-GGUF",
-      "publishedAt": "2026-12-22T18:37:54+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2036,
-        "likes": 0
-      }
-    },
-    {
-      "id": "ebc77c21e27a2757091e99e0dfc3d69d3586e7b91d1347902ef38c8c7579db62",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
-      "summary": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media。作者：Junheng Gao, Qi Xie, Jiangjun Pen",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37678v1",
-      "publishedAt": "2026-12-22T18:37:30+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receives a heterogeneous coefficient field. At each of five resolutions, we map the signed displacement from the source to each feature location into channelwise multipliers. We compare this construction with broadcasting a learned source vector at the same five sites in a quarter-turn equivariant architecture. We train separate models for first-arrival traveltimes and steady heat conduction. When both the OpenFWI velocity family and source region change, relative conditioning reduces mean absolute traveltime error by 35.2% and 22.8% in the two transfer directions, averaged over three training seeds. For heat conduction, a single training seed gives mean relative $L^2$ errors of 6.560% versus 7.407% on familiar correlation lengths and 5.258% versus 5.785% on longer ones. Restricting heat sources to the central region during training leaves large peripheral errors. Moreover, conditioning at five resolutions increases mean heat imbalance relative to conditioning only at the coarsest resolution. These results distinguish the benefits of spatial source information from the effects of source coverage and discrete conservation."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Junheng Gao, Qi Xie, Jiangjun Peng",
-        "categories": [
-          "cs.CV",
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "d9aa565affa3e3732e30a5c64667f2b24dba2dc2f3841f4491ef89cb476165e4",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
-      "summary": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect I",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37674v1",
-      "publishedAt": "2026-12-22T18:36:09+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochastic games with imperfect information, augmented with records of agents' perceptions. We separate causal contribution, measured by a Shapley-style counterfactual measure applied to policies and to individual acts on a realised run, from blameworthiness, determined defeasibly by an external adjudicator. The adjudicator observes the run and the recovered records, but not the agents' sensors, and assesses causation, fault (whether a foreseeably safer act was available), and foreseeability at each decision point. Conflicting records induce alternative scenarios, and the verdict is responsible, contested, or not responsible. Under stated conditions on the records, the verdict is sound, optimal behaviour never incurs responsibility, and agents have an incentive to retain records. Computationally, fault assessment reduces to partially observable Markov decision processes (POMDPs), and contribution assessment to decentralised POMDPs. With unrestricted sensing claims, determining the verdict is coNP- or NP-complete already for one-step runs."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Chunyan Mu, Muhammad Najib, Nir Oren",
-        "categories": [
-          "cs.AI"
-        ]
-      }
-    },
-    {
-      "id": "3838e94ca424b3e3c50ed1cc8fea3e6eeaa063d9105a23efa7bde325ce41aa01",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Cohere-Transcribe-2.0-Nano-llama.cpp-GGUF-Q4：automatic-speech-recognition 模型更新",
-      "summary": "HuggingFace 主流 automatic-speech-recognition 模型 strangelab/Cohere-Transcribe-2.0-Nano-llama.cpp-GGUF-Q4，2,218 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/strangelab/Cohere-Transcribe-2.0-Nano-llama.cpp-GGUF-Q4",
-      "publishedAt": "2026-12-22T18:35:47+00:00",
-      "tags": [
-        "huggingface",
-        "automatic-speech-recognition",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2218,
-        "likes": 0
-      }
-    },
-    {
-      "id": "9fd1ca51fbca40abe38b2974360f73ff9765f7e637d1c991359abce15ebac077",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Cohere-Transcribe-2.0-llama.cpp-GGUF-Q4：automatic-speech-recognition 模型更新",
-      "summary": "HuggingFace 主流 automatic-speech-recognition 模型 strangelab/Cohere-Transcribe-2.0-llama.cpp-GGUF-Q4，5,619 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/strangelab/Cohere-Transcribe-2.0-llama.cpp-GGUF-Q4",
-      "publishedAt": "2026-12-22T18:35:42+00:00",
-      "tags": [
-        "huggingface",
-        "automatic-speech-recognition",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 5619,
-        "likes": 0
-      }
-    },
-    {
-      "id": "6a5bce02d9fe7b0b6ba08b31843b019e04d2e79a73fc44696ac0935c28cefff7",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
-      "summary": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths。作者：Lorenzo Benedetti, Simone Magis",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37670v1",
-      "publishedAt": "2026-12-22T18:35:22+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model depths differ. To relax this constraint, we extend these methods with a weighted formulation that assigns correspondence weights between source and target layers. For each target layer, these weights combine representations from different source layers for alignment and their corresponding layer-wise task vectors for transfer. To jointly estimate these weights, we propose Optimal Transport Layer Alignment (OTLA), a training-free method that casts layer correspondence estimation as a relaxed optimal transport problem. Using a small unlabeled calibration set, OTLA defines a transport cost combining representational dissimilarity using Centered Kernel Alignment with a relative-depth prior. Relaxed marginal constraints allow unequal contributions across source and target layers. Our approach supports expansion and compression across model depths in vision and language models without source architecture modification or additional fine-tuning. Across eight vision tasks, three Vision Transformer scales, and both model expansion and compression, OTLA achieves the highest average accuracy when integrated into existing re-basin methods. On Qwen2.5, it improves all four IFEval metrics in both expansion and compression. Code is publicly available at https://github.com/lorenzo-27/otla-rebasin"
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Lorenzo Benedetti, Simone Magistri, Aniello Panariello et al.",
-        "categories": [
-          "cs.LG"
-        ]
-      }
-    },
-    {
-      "id": "2f46d0de572d6555fb7ac07281454a127b03c8c86c5762fa7c9eaf2220fe72cf",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "EleMo-V4-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Earlychildhoodeducation/EleMo-V4-GGUF，2,884 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Earlychildhoodeducation/EleMo-V4-GGUF",
-      "publishedAt": "2026-12-22T18:34:22+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2884,
-        "likes": 0
-      }
-    },
-    {
-      "id": "77dae67394475d898092da31ab9231250b5bad138a78678373a2e64c753f882d",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "imagetoolbox-litert-models：image-segmentation 模型更新",
-      "summary": "HuggingFace 主流 image-segmentation 模型 T8RIN/imagetoolbox-litert-models，3,208 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/T8RIN/imagetoolbox-litert-models",
-      "publishedAt": "2026-12-22T18:33:50+00:00",
-      "tags": [
-        "huggingface",
-        "image-segmentation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3208,
-        "likes": 0
-      }
-    },
-    {
-      "id": "ba0d91ec3b46c1739be8480d18170ed800ef4659af9cf16ccf80b203fd17aaa4",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "euphon-vad-r：voice-activity-detection 模型更新",
-      "summary": "HuggingFace 主流 voice-activity-detection 模型 tetiai/euphon-vad-r，1,148 下载，8 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/tetiai/euphon-vad-r",
-      "publishedAt": "2026-12-22T18:31:34+00:00",
-      "tags": [
-        "huggingface",
-        "voice-activity-detection",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1148,
-        "likes": 8
-      }
-    },
-    {
-      "id": "41e1cd59451d8490f833ab79fb1ad2375b3f9b1dd6c0ab712791420ad5ff7163",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "FLUX.2-klein-4B-LiteRT：text-to-image 模型更新",
-      "summary": "HuggingFace 主流 text-to-image 模型 litert-community/FLUX.2-klein-4B-LiteRT，7,059 下载，11 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/litert-community/FLUX.2-klein-4B-LiteRT",
-      "publishedAt": "2026-12-22T18:31:22+00:00",
-      "tags": [
-        "huggingface",
-        "text-to-image",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 7059,
-        "likes": 11
-      }
-    },
-    {
-      "id": "bcaf939c098f13c4eeb78498564b67261c1566dcf05328be083842325d3adeb5",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
-      "summary": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection。作者：Ahmed Mujtaba, Gleb Radchenko,",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37660v1",
-      "publishedAt": "2026-12-22T18:26:51+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn each client's data distribution and filter out-of-distribution (OOD) proxy samples, adding a distribution-learning stage whose cost grows from linear to cubic with the number of samples, overloading resource-constrained edge platforms. We propose Fed-OOD, which applies post-hoc OOD detection to proxy data, removing the distribution-learning stage and reducing the filtering overhead by reusing each client's own outputs. Across model initialization regimes and extreme data and model heterogeneity, Fed-OOD achieves the highest performance in 14 of 20 settings compared to baseline methods, while on-device profiling on an NVIDIA Jetson AGX Orin shows Fed-OOD filtering consumes substantially fewer computational resources than density-ratio estimators. Overall, our results demonstrate that Fed-OOD is a lightweight framework suitable for edge platforms and maintains competitive distillation performance across heterogeneous edge environments."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Ahmed Mujtaba, Gleb Radchenko, March Masana et al.",
-        "categories": [
-          "cs.LG",
-          "cs.AI",
-          "cs.DC"
-        ]
-      }
-    },
-    {
-      "id": "f3644e6edb87c0ae9e297041e5c3d6af1f7260d3d31580fc90f4aea4e3800021",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
-      "summary": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games。作者：Dylan Bouchard, Huiwen Hu。摘要：La",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37656v1",
-      "publishedAt": "2026-12-22T18:24:47+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Large language models (LLMs) increasingly make strategic decisions in settings where optimal actions depend on the behavior of other decision-makers. While prior work has examined the strategic rationality of LLMs, considerably less is known about what their uncertainty reveals about individual decisions and collective outcomes in strategic games. We evaluate uncertainty quantification methods based on self-consistency, reflexive assessment, and token-probabilities across nine classical game families and five open-weight LLMs. Self-consistency in strategy space predicts best responses to specified opponent strategies with a mean AUROC of 0.89. When averaged across the two players, it predicts whether they reach a Nash equilibrium with a mean AUROC of 0.81 in single-turn games. In repeated games, this mean AUROC increases from 0.82 in the first round to 0.89 in the fifth. In common-value auctions, however, self-consistency can decrease as bidders receive more information. Uninformed bidders exhibit higher self-consistency than informed bidders, and providing an additional public signal further reduces self-consistency. Among LLM bidders with the same information, self-consistency nonetheless predicts whether a bidder correctly estimates the expected value of the auctioned item given its information, with a mean AUROC of 0.88. These findings suggest that LLM uncertainty can reveal both individual rationality and collective strategic outcomes, while greater self-consistency need not imply an informational advantage."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Dylan Bouchard, Huiwen Hu",
-        "categories": [
-          "cs.GT",
-          "cs.CL"
-        ]
-      }
-    },
-    {
-      "id": "907c4ab6c410fede787a76becafd978e76541f0691610c8e8a2d7cd3b4b10c21",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
-      "summary": "PurpAgent: Integrating Security Reasoning into Coding Agents。作者：Yifeng Ding, Zhe Wang, Haoyu Zhai et al.。摘要：Large langua",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37651v1",
-      "publishedAt": "2026-12-22T18:21:19+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget. In this paper, we introduce PurpAgent Harness, the first scaffold that seamlessly integrates security reasoning into coding agents. Its key idea is to translate repository evidence into explicit security obligations that guide verification and repair in the original coding trajectory. We further develop PurpAgent 27B by applying mutual supervised fine-tuning on synthesized coding and security-review trajectories, equipping a single model to perform both agent roles natively. On SusVibes, PurpAgent Harness improves the joint functional and security pass rate (SecPass) by 2.15-14.52 percentage points over mini-SWE-agent across seven LLM backends, while maintaining or improving the functional pass rate (FuncPass) in general. Within the same harness, PurpAgent 27B achieves 36.56% FuncPass and 17.74% SecPass, improving over its base model by 11.29 and 6.99 percentage points, respectively, and leading open-source models of comparable size on both metrics. Third-party red-teaming further shows that PurpAgent Harness increases the proportion of Secure Apps from 35.0% to 55.0% with PurpAgent 27B, demonstrating improved robustness against adaptive exploitation attempts."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Yifeng Ding, Zhe Wang, Haoyu Zhai et al.",
-        "categories": [
-          "cs.CR",
-          "cs.CL",
-          "cs.LG",
-          "cs.SE"
-        ]
-      }
-    },
-    {
-      "id": "cd57a55f9568acc9d481d3ad8137d28bed8bcebb5f2f9ffc5e86bebf461a7894",
-      "module": "ai",
-      "seg": null,
-      "cat": "知识前沿",
-      "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
-      "summary": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents。作者：Dimitri Staufer, Meira",
-      "source": "arXiv",
-      "sourceUrl": "https://arxiv.org/abs/2612.37647v1",
-      "publishedAt": "2026-12-22T18:20:12+00:00",
-      "tags": [
-        "arxiv",
-        "research"
-      ],
-      "body": [
-        "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind of CTP discussed, e.g., named other), Identifiability (how readily the CTP can be identified, e.g., directly identifiable), and Purpose (what the CA is asked to do, e.g., edit or transform material). We develop a pipeline that screens messages for CTPs and annotates them along these dimensions. Applied to WildChat-4.8M, the pipeline classified 65% of screened messages (200,829 of 308,962) as involving CTPs and found more than 370,000 directly identifiable CTP referent annotations. DRIP subcategories co-varied: how and why CTPs are discussed often depends on the referent type (e.g., fictional character vs. named other). This co-variation points to cross-sections of DRIP that may pose a greater risk of privacy violations and other harms. To illustrate, we examine real WildChat messages from these cross-sections and show how targeted harm assessments could be conducted. Ultimately, we argue that evaluating and governing CAs requires looking beyond the user to the people who are discussed but absent, and that risk is concentrated in particular kinds of CTP references rather than spread evenly across them. DRIP offers a shared vocabulary for identifying those cases and directing safeguards toward them."
-      ],
-      "points": [],
-      "live": false,
-      "extra": {
-        "authors": "Dimitri Staufer, Meira Gilbert, Mareike Lisker et al.",
-        "categories": [
-          "cs.CY",
-          "cs.AI",
-          "cs.CR",
-          "cs.HC"
-        ]
-      }
-    },
-    {
-      "id": "f1f8a609755e0550bf6ad39e39e02b8f5164de1cb0b0b85cd25654ab2d44124a",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-      "source": "Ars Technica",
-      "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "publishedAt": "2026-12-22T17:20:26+00:00",
-      "tags": [
-        "ai-news",
-        "Ars Technica"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "a057d650f54a71a46bbbb16bde2d89abda1c8effd363d85f95ae20fb9033760e",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.23 录像",
-      "summary": "UP主 小叽播 · 0播放 · 120:3",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117831035263577",
-      "publishedAt": "2026-12-22T17:11:33+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 0,
-        "bvid": "BV1sQUCzTE7j",
-        "duration": "120:3"
-      }
-    },
-    {
-      "id": "a700a8ec809d0aab2cf32df4cb8407bbf7acc4c6a2cf3b9f22b8c31e91b10e4e",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their compu",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "publishedAt": "2026-12-22T16:41:50+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "13ef1d37cc0d05a1f9227f8a06e95446e15cf24356eb1b25cc5e766eb6d6b49e",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends a",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "publishedAt": "2026-12-22T15:45:15+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "1d33ac8ee63ffce4cf913e4377ffc35a735909c6a9096bf34150d65a2c119762",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "publishedAt": "2026-12-22T15:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "09a7b2a11cbacd9dc6e0a2fb861f80b2e2dde1f46f57a1c491d07b5086d392a5",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
-      "summary": "允悲！",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/518871.html",
-      "publishedAt": "2026-12-22T14:06:26+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "02138ceb1bbab0c84059a06d278b1c349b0b057969f7a3b6f2acc4ab4560c7a6",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "publishedAt": "2026-12-22T13:33:18+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "b4c9a0a07a8a692e6d838bd8aa2275e8f14db15f6a348ca117f3152c7d027381",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sou",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "publishedAt": "2026-12-22T13:27:18+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "e6be25614784152ded72d7cffd1e7ef12e91d90d9e279cf8504784089a3ed94a",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
-      "summary": "",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/518852.html",
-      "publishedAt": "2026-12-22T12:54:47+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "2f1c716e5909d615dde6f5e314feef6939aa072d9c0e6d75cfa6b6b92eb3a769",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-      "summary": "WALL-B具身通用模型撑起复杂任务",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/518834.html",
-      "publishedAt": "2026-12-22T11:40:54+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "e30ad75129054e487974198482fa31798c3740eb990252d76f3deaca79af2c57",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Meta Muses can now talk to each other",
-      "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly ann",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "publishedAt": "2026-12-22T10:41:22+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "86e667e74dbf2b832de00af01f192aa5524d897d87df0d0c236ed44f8b554b41",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "腾势Z9S预售，迪迪虾也要上车了",
-      "summary": "纯电续航1100km",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/518830.html",
-      "publishedAt": "2026-12-22T09:50:34+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
       ],
       "body": [],
       "points": [],
