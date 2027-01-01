@@ -1,9 +1,248 @@
 {
-  "generated_at": "2027-01-01T07:55:52.348614+00:00",
+  "generated_at": "2027-01-01T19:21:09.730514+00:00",
   "date": "2027-01-01",
   "keep_days": 7,
   "count": 292,
   "items": [
+    {
+      "id": "0f8260f222f8cec214bf742c9b7d46625d07557ff6bcca5fc8ca431a19d49e70",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Imperator-WOSB-480B：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 privetleukf/Imperator-WOSB-480B，1,303 下载，1 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/privetleukf/Imperator-WOSB-480B",
+      "publishedAt": "2027-01-01T19:20:02+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1303,
+        "likes": 1
+      }
+    },
+    {
+      "id": "b4140cebda687b7e48db16d3281d5365d5db0f60b7187bb5a4cbfa6ea8fffed9",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Neutrino-2-GGUF：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 shurenberg23/Neutrino-2-GGUF，27,650 下载，30 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/shurenberg23/Neutrino-2-GGUF",
+      "publishedAt": "2027-01-01T19:19:06+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 27650,
+        "likes": 30
+      }
+    },
+    {
+      "id": "00484ab759eb3a7cbeb58259de282194d0a39a449e9b7c64f895595583fc8f4d",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Smaug-gemma-4-12B-it-faithful-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 abacusai/Smaug-gemma-4-12B-it-faithful-GGUF，1,581 下载，2 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/abacusai/Smaug-gemma-4-12B-it-faithful-GGUF",
+      "publishedAt": "2027-01-01T19:18:55+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 1581,
+        "likes": 2
+      }
+    },
+    {
+      "id": "3ea0693c11a56990300b9cae415e032bdfe0d78cb11818422e84e0eeec2307c4",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "qwen4-reactive-redteam：text-generation 模型更新",
+      "summary": "HuggingFace 主流 text-generation 模型 reactive-security/qwen4-reactive-redteam，79,390 下载，7 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/reactive-security/qwen4-reactive-redteam",
+      "publishedAt": "2027-01-01T19:18:05+00:00",
+      "tags": [
+        "huggingface",
+        "text-generation",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 79390,
+        "likes": 7
+      }
+    },
+    {
+      "id": "511aef2188f33b0d34471a2c67dcd950b2377164d6af606e158837d6bfc4e27d",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "MyModels：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 DatPySci/MyModels，0 下载，13 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/DatPySci/MyModels",
+      "publishedAt": "2027-01-01T19:17:03+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 0,
+        "likes": 13
+      }
+    },
+    {
+      "id": "8b8743bd84492404a847d12a507bfaf558200fe040cc79e506f6e7a028feac65",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "qwen2.5-7b-prompt-engineering-lora：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 escap-abdo/qwen2.5-7b-prompt-engineering-lora，2,296 下载，13 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/escap-abdo/qwen2.5-7b-prompt-engineering-lora",
+      "publishedAt": "2027-01-01T19:15:36+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 2296,
+        "likes": 13
+      }
+    },
+    {
+      "id": "d90379e7bfa1e27c9cbf779d8d07e726d6094124676c02fe5ee6d76e2c549d08",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social me",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "publishedAt": "2027-01-01T18:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "TechCrunch"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "bc32660bcf23fe9dc99bbf28117861588bc4cc8330e50037802ef0148ce3dec6",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2027.01.02 录像",
+      "summary": "UP主 小叽播 · 0播放 · 180:5",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117887658364498",
+      "publishedAt": "2027-01-01T17:10:00+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 0,
+        "bvid": "BV1ii2qzKEXU",
+        "duration": "180:5"
+      }
+    },
+    {
+      "id": "6dc25369976dbb258f63512342bf740831364ba7c1382a005f325e43cfb1a593",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platfo",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "publishedAt": "2027-01-01T16:56:47+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "25c620aa7171c8dbb158f8ec4495264d3f79f8e597f7470ab40f45e60f94467f",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health haz",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "publishedAt": "2027-01-01T13:00:00+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "f166c59a897e60845f447ea132abc820182659625b3de9f694d6bbe3132715e7",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "source": "Ars Technica",
+      "sourceUrl": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "publishedAt": "2027-01-01T12:00:59+00:00",
+      "tags": [
+        "ai-news",
+        "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "ccf8691e802e44afceb0a6119efcb48e99f2541df802899755abc1cc182cf000",
       "module": "ai",
@@ -163,6 +402,56 @@
       "extra": {
         "downloads": 0,
         "likes": 17
+      }
+    },
+    {
+      "id": "bbce25efaa61766d55103dd84652147995223087cd5be2f542a71bd9dcb81151",
+      "module": "lol",
+      "seg": "rift",
+      "cat": "峡谷攻略",
+      "title": "【LOLM】最新剑魔出装天赋教学",
+      "summary": "UP主 电竞水水 · 317播放 · 18:47",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117884655305763",
+      "publishedAt": "2027-01-01T04:19:40+00:00",
+      "tags": [
+        "lol",
+        "rift",
+        "英雄联盟 上单 出装 攻略 教学"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "电竞水水",
+        "play": 317,
+        "bvid": "BV18H2az3EN4",
+        "duration": "18:47"
+      }
+    },
+    {
+      "id": "fbba4a6b60e7d85183cea291320544d0836dcad3b4cbe828f61ae6f7238c343e",
+      "module": "lol",
+      "seg": "rift",
+      "cat": "峡谷攻略",
+      "title": "【LOLM】最新剑魔出装天赋教学",
+      "summary": "UP主 电竞水水 · 698播放 · 14:22",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117884588130549",
+      "publishedAt": "2027-01-01T04:06:17+00:00",
+      "tags": [
+        "lol",
+        "rift",
+        "英雄联盟 上单 出装 攻略 教学"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "电竞水水",
+        "play": 698,
+        "bvid": "BV1EA2azWEtY",
+        "duration": "14:22"
       }
     },
     {
@@ -6454,305 +6743,6 @@
         "play": 6,
         "bvid": "BV1GMSGzFEFq",
         "duration": "68:36"
-      }
-    },
-    {
-      "id": "41fa2d7744aca8b197a6ae065bf16ad1b8d4240bd36e8059b9687b0d0f79db30",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "penra-models：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 PenraApp/penra-models，1,274 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/PenraApp/penra-models",
-      "publishedAt": "2026-12-25T18:11:31+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1274,
-        "likes": 0
-      }
-    },
-    {
-      "id": "a07ee9dad14b93a28a4b8e1b79777eed8ee70d8a0e8210f9cc8ffce8157c85a6",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "GLM-5.4-cmf：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 infosave/GLM-5.4-cmf，6,306 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/infosave/GLM-5.4-cmf",
-      "publishedAt": "2026-12-25T18:10:31+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 6306,
-        "likes": 1
-      }
-    },
-    {
-      "id": "a452bdf0fc5e93262e68ded1479a72a0f9be2747a81a284aa3c78492c18272a4",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Bienenelfe-1.1-NumaroQ-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Numaro/Bienenelfe-1.1-NumaroQ-GGUF，2,596 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Numaro/Bienenelfe-1.1-NumaroQ-GGUF",
-      "publishedAt": "2026-12-25T18:09:04+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2596,
-        "likes": 1
-      }
-    },
-    {
-      "id": "356a291bba163f02416593bbbcd9da3fba3bdb12f7099608e1d5581676a58812",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-35B-A3B-NumaroQ-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Numaro/Qwen4-35B-A3B-NumaroQ-GGUF，9,834 下载，65 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Numaro/Qwen4-35B-A3B-NumaroQ-GGUF",
-      "publishedAt": "2026-12-25T18:09:01+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 9834,
-        "likes": 65
-      }
-    },
-    {
-      "id": "d301d86ec1569e4e2f37347227d18a749f6a3f84c01819803aafd870af39230c",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "NemoChonk-Nano-95B-A7B-Preview-NumaroQ-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Numaro/NemoChonk-Nano-95B-A7B-Preview-NumaroQ-GGUF，5,556 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Numaro/NemoChonk-Nano-95B-A7B-Preview-NumaroQ-GGUF",
-      "publishedAt": "2026-12-25T18:08:57+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 5556,
-        "likes": 1
-      }
-    },
-    {
-      "id": "d50abd1f3646f3b60d0d7d2695e66f3d41863a443f1eaa8718e44cbb643b90a8",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-35B-A3B-Uncensored-Aggressive-i1-GGUF：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 mradermacher/Qwen4-35B-A3B-Uncensored-Aggressive-i1-GGUF，1,485 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/mradermacher/Qwen4-35B-A3B-Uncensored-Aggressive-i1-GGUF",
-      "publishedAt": "2026-12-25T18:05:11+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1485,
-        "likes": 0
-      }
-    },
-    {
-      "id": "ff4dcc037caca3ec61601a72a2efd810446c33eb81a591ff3403af388b792c74",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Chotu-TTS-v0.3：text-to-speech 模型更新",
-      "summary": "HuggingFace 主流 text-to-speech 模型 KingNish/Chotu-TTS-v0.3，2,973 下载，427 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
-      "publishedAt": "2026-12-25T18:02:53+00:00",
-      "tags": [
-        "huggingface",
-        "text-to-speech",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2973,
-        "likes": 427
-      }
-    },
-    {
-      "id": "2d0a1f1878923cc50596c81a5388f779d4f1e856523f18ad1ab7967a7a50b934",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "voxlock：audio-to-audio 模型更新",
-      "summary": "HuggingFace 主流 audio-to-audio 模型 arbazsiddiqui/voxlock，4,957 下载，66 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/arbazsiddiqui/voxlock",
-      "publishedAt": "2026-12-25T18:01:37+00:00",
-      "tags": [
-        "huggingface",
-        "audio-to-audio",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 4957,
-        "likes": 66
-      }
-    },
-    {
-      "id": "9bdd9ffbe0e1a7aac5e007b2b2fafee738c5ef8c13b3b71044601960eb9aaf1e",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Alpie_seed-i1-GGUF：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 mradermacher/Alpie_seed-i1-GGUF，4,528 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/mradermacher/Alpie_seed-i1-GGUF",
-      "publishedAt": "2026-12-25T18:01:37+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 4528,
-        "likes": 1
-      }
-    },
-    {
-      "id": "d88e4c7b09f3cfc7cfdaca1ab8e208b28e1ca0951ed999b860634b95d0c034ec",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "DFlash2-Muse-Glimmer-1.5-30B-LowVRAM：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 ARRANCORE/DFlash2-Muse-Glimmer-1.5-30B-LowVRAM，12,557 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/ARRANCORE/DFlash2-Muse-Glimmer-1.5-30B-LowVRAM",
-      "publishedAt": "2026-12-25T17:58:40+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 12557,
-        "likes": 1
-      }
-    },
-    {
-      "id": "68a35e0f492313dca5fef0c81c3ec32b2fd3579e505152d4a65ae927d2bcdf62",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.26 录像",
-      "summary": "UP主 小叽播 · 2播放 · 120:3",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117848013806551",
-      "publishedAt": "2026-12-25T17:09:18+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 2,
-        "bvid": "BV12dSgzEE2p",
-        "duration": "120:3"
-      }
-    },
-    {
-      "id": "7c56b88924dee164d151f02bcf33f755050a31e20c78f0b4a00159a2b12703c7",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would ad",
-      "source": "The Verge",
-      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "publishedAt": "2026-12-25T12:00:00+00:00",
-      "tags": [
-        "ai-news",
-        "The Verge"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "8b5aee27825fc7fe9685f4b26531c982235d2503bfd178cc3deda3696b8cc43e",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "金铲铲【12羁绊闭环卡密薇恩】更新后最强偷分阵容，体系中多C。后续依靠卡牌经济轻松拉10，拉满上限！！【金铲铲之战】",
-      "summary": "UP主 铲铲小辉 · 2,058播放 · 1:33",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117846487078702",
-      "publishedAt": "2026-12-25T10:32:47+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "铲铲小辉",
-        "play": 2058,
-        "bvid": "BV13NSgzWED6",
-        "duration": "1:33"
       }
     }
   ]
