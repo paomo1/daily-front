@@ -1,9 +1,145 @@
 {
-  "generated_at": "2027-01-01T19:21:09.730514+00:00",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-02T07:34:48.376935+00:00",
+  "date": "2027-01-02",
   "keep_days": 7,
-  "count": 292,
+  "count": 287,
   "items": [
+    {
+      "id": "c221ce692a49227f28ecfbc0a07fe07e2d72b28b716064666cfc1fa56b4c279f",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Qwen4-35B-A3B-Pi-Agent-v5-Mixed-GGUF：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 Yanyun233/Qwen4-35B-A3B-Pi-Agent-v5-Mixed-GGUF，152,466 下载，10 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Yanyun233/Qwen4-35B-A3B-Pi-Agent-v5-Mixed-GGUF",
+      "publishedAt": "2027-01-02T07:33:48+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 152466,
+        "likes": 10
+      }
+    },
+    {
+      "id": "dcb2548963f4e965f0e4576370a9b4f9de8575f803bc9a71b387ed5c2b6cd242",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "aclc：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 grqs/aclc，0 下载，14 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/grqs/aclc",
+      "publishedAt": "2027-01-02T07:33:40+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 0,
+        "likes": 14
+      }
+    },
+    {
+      "id": "10a160be140b904be617537fbd77c361190687cde45027e2618156017870b659",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "Moviess：model 模型更新",
+      "summary": "HuggingFace 主流 model 模型 Cccostumers/Moviess，0 下载，15 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/Cccostumers/Moviess",
+      "publishedAt": "2027-01-02T07:32:03+00:00",
+      "tags": [
+        "huggingface",
+        "model",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 0,
+        "likes": 15
+      }
+    },
+    {
+      "id": "bce3b551b5564329015c91eb44b30d5c4b37b38b524fcecb76ccec6f1c14eef5",
+      "module": "ai",
+      "seg": null,
+      "cat": "模型/技术",
+      "title": "LastKV-Qwen4-Preview：image-text-to-text 模型更新",
+      "summary": "HuggingFace 主流 image-text-to-text 模型 ZefanCai/LastKV-Qwen4-Preview，296 下载，42 赞",
+      "source": "HuggingFace",
+      "sourceUrl": "https://huggingface.co/ZefanCai/LastKV-Qwen4-Preview",
+      "publishedAt": "2027-01-02T07:29:39+00:00",
+      "tags": [
+        "huggingface",
+        "image-text-to-text",
+        "popular"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "downloads": 296,
+        "likes": 42
+      }
+    },
+    {
+      "id": "54a4edccede923a9da1a0d7eaa6af6608754af922c455c57a9661342b828c42a",
+      "module": "lol",
+      "seg": "rune",
+      "cat": "海斗资讯",
+      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2027.01.02 录像",
+      "summary": "UP主 小叽播 · 4播放 · 143:44",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117889067653041",
+      "publishedAt": "2027-01-01T23:19:55+00:00",
+      "tags": [
+        "lol",
+        "rune",
+        "英雄联盟 海斗 黑科技 上分"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "小叽播",
+        "play": 4,
+        "bvid": "BV1qbmNzyE5p",
+        "duration": "143:44"
+      }
+    },
+    {
+      "id": "b5fffc98ea77cecc46f487179bc9d1cdaab12fe5a79489970f377c5fe5eb582f",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording,",
+      "source": "The Verge",
+      "sourceUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "publishedAt": "2027-01-01T21:08:31+00:00",
+      "tags": [
+        "ai-news",
+        "The Verge"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
     {
       "id": "0f8260f222f8cec214bf742c9b7d46625d07557ff6bcca5fc8ca431a19d49e70",
       "module": "ai",
@@ -206,6 +342,25 @@
       "extra": {}
     },
     {
+      "id": "9915b7b990fbd1596f427772970fc3802de9d63f23ded8e370800bb0ca4e782e",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520632.html",
+      "publishedAt": "2027-01-01T14:33:22+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
       "id": "25c620aa7171c8dbb158f8ec4495264d3f79f8e597f7470ab40f45e60f94467f",
       "module": "ai",
       "seg": null,
@@ -237,6 +392,44 @@
       "tags": [
         "ai-news",
         "Ars Technica"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "4fd649fb431dfbba837a36f9aacefe2cbca028cfcd2ac327b473219db46b6c61",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "summary": "岁月静好的数据也能训出“降临派”AI。",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520618.html",
+      "publishedAt": "2027-01-01T08:24:00+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "9ff32c39595f323517a559ecb01f80761e1489dfbd7faaaa1a6fd8d9c0784b4c",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "summary": "16张卡单月抠出10万利润",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520603.html",
+      "publishedAt": "2027-01-01T08:22:55+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
       ],
       "body": [],
       "points": [],
@@ -382,6 +575,44 @@
       }
     },
     {
+      "id": "eacef7e6c845aad078ed04c9b8506c55a2dd6ce3e340919582eec034cec48d24",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "summary": "刚道歉又翻车了……",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520542.html",
+      "publishedAt": "2027-01-01T07:36:24+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "dea8ef29de80c7c523835cfd30cce2502869383af3d5541f39d3c2da2b918ff1",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520518.html",
+      "publishedAt": "2027-01-01T07:35:00+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
       "id": "675c90919775d1b1e592562540786528c92a5842c99302edd54e7fd16781d650",
       "module": "ai",
       "seg": null,
@@ -403,6 +634,44 @@
         "downloads": 0,
         "likes": 17
       }
+    },
+    {
+      "id": "a8f8e560f0fa1838a8bc505c1d64fd0e1a0161271847d8cb295d5566f8bab9d5",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+      "summary": "每天摄入的热量少了，身体里的什么变了？",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520502.html",
+      "publishedAt": "2027-01-01T07:33:15+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
+    },
+    {
+      "id": "d34e0b040e82ed9e997f7ad7a3adcef2103d69d7b95a374515872e750cdbf2e9",
+      "module": "ai",
+      "seg": null,
+      "cat": "行业动态",
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "summary": "Siri这下怕是真要提前退休了。",
+      "source": "量子位",
+      "sourceUrl": "https://www.qbitai.com/2027/01/520456.html",
+      "publishedAt": "2027-01-01T07:31:09+00:00",
+      "tags": [
+        "ai-news",
+        "量子位"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {}
     },
     {
       "id": "bbce25efaa61766d55103dd84652147995223087cd5be2f542a71bd9dcb81151",
@@ -427,6 +696,31 @@
         "play": 317,
         "bvid": "BV18H2az3EN4",
         "duration": "18:47"
+      }
+    },
+    {
+      "id": "1f834469dec6bd94662ac2a1dfbdb44df73a45908e34b1f7e562a8f64f6f6d8d",
+      "module": "lol",
+      "seg": "rift",
+      "cat": "峡谷攻略",
+      "title": "【LOLM】最新传说局剑魔出装天赋教学",
+      "summary": "UP主 电竞水水 · 426播放 · 14:52",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117884621752108",
+      "publishedAt": "2027-01-01T04:13:09+00:00",
+      "tags": [
+        "lol",
+        "rift",
+        "英雄联盟 上单 出装 攻略 教学"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "电竞水水",
+        "play": 426,
+        "bvid": "BV1qK2azHE8V",
+        "duration": "14:52"
       }
     },
     {
@@ -1064,6 +1358,31 @@
         "play": 4,
         "bvid": "BV17f2bzEEUS",
         "duration": "180:6"
+      }
+    },
+    {
+      "id": "2db4fe77c6567d0f520bbf04df7b1a0ca219c699cc3ef00528025bb8d5c67da7",
+      "module": "lol",
+      "seg": "tft",
+      "cat": "云顶之弈",
+      "title": "【云顶 S19】奥恩神器全适配推荐：S/A 级神器与对应英雄一览",
+      "summary": "UP主 超级勒布朗1 · 106播放 · 1:6",
+      "source": "哔哩哔哩",
+      "sourceUrl": "http://www.bilibili.com/video/av117880947480490",
+      "publishedAt": "2026-12-31T12:38:22+00:00",
+      "tags": [
+        "lol",
+        "tft",
+        "云顶之弈 阵容 攻略 S级"
+      ],
+      "body": [],
+      "points": [],
+      "live": false,
+      "extra": {
+        "author": "超级勒布朗1",
+        "play": 106,
+        "bvid": "BV1G32tzaEPD",
+        "duration": "1:6"
       }
     },
     {
@@ -6316,434 +6635,6 @@
       "points": [],
       "live": false,
       "extra": {}
-    },
-    {
-      "id": "34e99c38d1805fae96149351d6314ca71663b4ae5bdaea62568e8213d0b3a418",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-56B-A3B-Uncensored-GGUF.MLX：image-text-to-text 模型更新",
-      "summary": "HuggingFace 主流 image-text-to-text 模型 benANONYMOUS/Qwen4-56B-A3B-Uncensored-GGUF.MLX，15,208 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/benANONYMOUS/Qwen4-56B-A3B-Uncensored-GGUF.MLX",
-      "publishedAt": "2026-12-26T06:59:28+00:00",
-      "tags": [
-        "huggingface",
-        "image-text-to-text",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 15208,
-        "likes": 0
-      }
-    },
-    {
-      "id": "1d3d189fff4e84fb5dcacbd20c822632ec56a6713647de6fa327845c6db7a53f",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "LFM3-1.7B-NPU2：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 FastFlowLM/LFM3-1.7B-NPU2，1,032 下载，3 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/FastFlowLM/LFM3-1.7B-NPU2",
-      "publishedAt": "2026-12-26T06:57:04+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1032,
-        "likes": 3
-      }
-    },
-    {
-      "id": "717829bd0bc69037a9d016f50051c7f677932384b0a36e2c2a970eebc8b1729b",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "stable-diffusion-xl-base-1.0：text-to-image 模型更新",
-      "summary": "HuggingFace 主流 text-to-image 模型 ExclusiveMoviesOfficial/stable-diffusion-xl-base-1.0，1,328 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/ExclusiveMoviesOfficial/stable-diffusion-xl-base-1.0",
-      "publishedAt": "2026-12-26T06:53:34+00:00",
-      "tags": [
-        "huggingface",
-        "text-to-image",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 1328,
-        "likes": 0
-      }
-    },
-    {
-      "id": "13034c668b3b44695ecaaf7d6a9e8f3bc488708162471cdbd2821c877b2ae466",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Moon-Beam-2-8B-A1B-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 tablinum/Moon-Beam-2-8B-A1B-GGUF，19,605 下载，3 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-GGUF",
-      "publishedAt": "2026-12-26T06:53:07+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 19605,
-        "likes": 3
-      }
-    },
-    {
-      "id": "ae3132a0fa9467f0f1c70d1cfad7011df13c1aaa722aa44f83389aa6371a6f60",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Moon-Beam-2-8B-A1B：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 tablinum/Moon-Beam-2-8B-A1B，2,251 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B",
-      "publishedAt": "2026-12-26T06:53:05+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 2251,
-        "likes": 1
-      }
-    },
-    {
-      "id": "737450ed180f9dffc012630276ddf7ba10b16c009ce8f7aea60a77d00debaf20",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-35B-A3B-Uncensored-Q8_0-Pascal-GP102-GGUF：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 Beer-Gut-Boomer/Qwen4-35B-A3B-Uncensored-Q8_0-Pascal-GP102-GGUF，3,583 下载，0 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Beer-Gut-Boomer/Qwen4-35B-A3B-Uncensored-Q8_0-Pascal-GP102-GGUF",
-      "publishedAt": "2026-12-26T06:51:05+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3583,
-        "likes": 0
-      }
-    },
-    {
-      "id": "9e9346e04e79480f116e0122da74199842efe00e7c3615f7ec85a6ef3ee9b4c7",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen4-35B-A3B-Uncensored-Q4_K-Pascal-GP102-GGUF：model 模型更新",
-      "summary": "HuggingFace 主流 model 模型 Beer-Gut-Boomer/Qwen4-35B-A3B-Uncensored-Q4_K-Pascal-GP102-GGUF，3,813 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Beer-Gut-Boomer/Qwen4-35B-A3B-Uncensored-Q4_K-Pascal-GP102-GGUF",
-      "publishedAt": "2026-12-26T06:51:03+00:00",
-      "tags": [
-        "huggingface",
-        "model",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 3813,
-        "likes": 1
-      }
-    },
-    {
-      "id": "c6a69c2e0a7c753939423acd1a0543c397b5f7f7bc8bb3d333419e0c43cacfc8",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen3.8-27B-Pascal-GP102-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Beer-Gut-Boomer/Qwen3.8-27B-Pascal-GP102-GGUF，4,470 下载，1 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Beer-Gut-Boomer/Qwen3.8-27B-Pascal-GP102-GGUF",
-      "publishedAt": "2026-12-26T06:51:00+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 4470,
-        "likes": 1
-      }
-    },
-    {
-      "id": "ec9cd1f52cc98d81536778de2546a63275b4b350fc3fc394e478508dc0c703b7",
-      "module": "ai",
-      "seg": null,
-      "cat": "模型/技术",
-      "title": "Qwen3.5-9B-Pascal-sm61-GGUF：text-generation 模型更新",
-      "summary": "HuggingFace 主流 text-generation 模型 Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF，6,792 下载，2 赞",
-      "source": "HuggingFace",
-      "sourceUrl": "https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF",
-      "publishedAt": "2026-12-26T06:50:57+00:00",
-      "tags": [
-        "huggingface",
-        "text-generation",
-        "popular"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "downloads": 6792,
-        "likes": 2
-      }
-    },
-    {
-      "id": "5f19fed81e6f74a00d2713897f2b0ae8719863b5ddf24fa399647c8efdacf796",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "OpenAI要办学校了，年薪270万招六边形校长",
-      "summary": "OpenAI要办学校了。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519708.html",
-      "publishedAt": "2026-12-26T06:43:31+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "57a954290c6b0ce59e6997fa905d91cd85d7c8e4a649f80c860d5f14449c2c4d",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
-      "summary": "AI的数据供给，也要拼工业化",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519693.html",
-      "publishedAt": "2026-12-26T06:40:41+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "40f219bbb0fffa0bf0316ed32443c45797c4e06ea6aff686c3c5170f329dfce2",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
-      "summary": "从精准归因到能力演进",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519664.html",
-      "publishedAt": "2026-12-26T06:31:51+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "cf994a132eb656a227c7af283985a3d6f6e33600159ccdd54284ac13c3882031",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "“2027年AI+芯片会像Vibe Coding一样爆发” | 对话北坡",
-      "summary": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519644.html",
-      "publishedAt": "2026-12-26T06:25:13+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "e1cac4ce4ae60e271187035314d0429f3b7127a7826c60c67c6f8ff19bfeabbd",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "千次才5元！DeepSeek开放图片搜索API",
-      "summary": "支持以文搜图、以图搜图及局部区域搜索。",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519626.html",
-      "publishedAt": "2026-12-26T06:14:29+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "b4cbb1b3bc92d9aa818b583cf77caf2f7db99f2e48736f8aeecc972769362c5c",
-      "module": "lol",
-      "seg": "tft",
-      "cat": "云顶之弈",
-      "title": "六舞者谁主C？七级赌佛耶戈，还是上八玩亚索永恩？附三心之钢月男变阵｜云顶之弈19.2B",
-      "summary": "UP主 云顶铲学家 · 776播放 · 9:41",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117850496834032",
-      "publishedAt": "2026-12-26T03:36:03+00:00",
-      "tags": [
-        "lol",
-        "tft",
-        "云顶之弈 阵容 攻略 S级"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "云顶铲学家",
-        "play": 776,
-        "bvid": "BV14rSVzxEPJ",
-        "duration": "9:41"
-      }
-    },
-    {
-      "id": "30286ba6c6cecb783be85c7a6d76b0ac5d2d648d474377c3a48769d6a0bf122b",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "Claude被发现偷删训练数据！A社也承认了",
-      "summary": "Claude此前就被质疑故意搞砸AI研究",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519593.html",
-      "publishedAt": "2026-12-26T01:57:19+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "510b5c302ce7d82df2e6b79a8ffa5017911fdcdde1f71d303818f6c5eac8a656",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519541.html",
-      "publishedAt": "2026-12-26T01:53:26+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "2b4b822a82eb3b02f3e0e5b639408b84b252186fb9f1bedf7093f868bb91e478",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
-      "summary": "产业AI走向去中心化",
-      "source": "量子位",
-      "sourceUrl": "https://www.qbitai.com/2026/12/519504.html",
-      "publishedAt": "2026-12-26T01:41:15+00:00",
-      "tags": [
-        "ai-news",
-        "量子位"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "715c2ed3510c4e62874c79d72d40616ae2cf1710065a8e067aea620a096cedff",
-      "module": "ai",
-      "seg": null,
-      "cat": "行业动态",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr",
-      "source": "TechCrunch",
-      "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "publishedAt": "2026-12-25T23:25:29+00:00",
-      "tags": [
-        "ai-news",
-        "TechCrunch"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {}
-    },
-    {
-      "id": "ff2f00afabb977d6700fba4e4aca3e5b5f05e835e70286ce5f2d7b6d2e79a29a",
-      "module": "lol",
-      "seg": "rune",
-      "cat": "海斗资讯",
-      "title": "【海斗阿伟（全能亡）】海克斯大乱斗全能王!黑科技玩法不重样!-2026.12.26 录像",
-      "summary": "UP主 小叽播 · 6播放 · 68:36",
-      "source": "哔哩哔哩",
-      "sourceUrl": "http://www.bilibili.com/video/av117849439869455",
-      "publishedAt": "2026-12-25T23:06:23+00:00",
-      "tags": [
-        "lol",
-        "rune",
-        "英雄联盟 海斗 黑科技 上分"
-      ],
-      "body": [],
-      "points": [],
-      "live": false,
-      "extra": {
-        "author": "小叽播",
-        "play": 6,
-        "bvid": "BV1GMSGzFEFq",
-        "duration": "68:36"
-      }
     }
   ]
 }
